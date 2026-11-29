@@ -31,10 +31,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     let cancelled = false;
     const boot = async () => {
       try {
-        await fetch(`${process.env.NEXT_PUBLIC_KBC_BOOKING_API_URL ?? 'http://localhost:4000/api'}/health`, {
+        const healthUrl = `${process.env.NEXT_PUBLIC_KBC_BOOKING_API_URL ?? 'http://localhost:4000/api'}/health`;
+        const health = await fetch(healthUrl, {
           cache: 'no-store',
+          signal: AbortSignal.timeout(5000),
         });
-        if (!cancelled) setApiOnline(true);
+        if (!cancelled) setApiOnline(health.ok);
       } catch {
         if (!cancelled) setApiOnline(false);
       }
