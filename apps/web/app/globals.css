@@ -1438,3 +1438,22 @@
 /* Sign in buttons — Porter blue on every page */
 .login-button, .auth-chip { background: #0745d9 !important; color: #fff !important; }
 .login-button:hover, .auth-chip:hover { background: #0636b0 !important; }
+
+
+/* ===== KBC assistant avatar: alive (float, blink, antenna ping) ===== */
+.kbc-bot { overflow: visible; }
+.kbc-bot-float { animation: kbc-bot-bob 3.2s ease-in-out infinite; transform-origin: 32px 56px; }
+.kbc-bot-shadow { animation: kbc-bot-shadow 3.2s ease-in-out infinite; transform-origin: 32px 60px; }
+.kbc-bot-eye { animation: kbc-bot-blink 4.6s infinite; transform-box: fill-box; transform-origin: center; }
+.kbc-bot-smile { animation: kbc-bot-smile 4.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.kbc-bot-dot { animation: kbc-bot-dot 1.8s ease-in-out infinite; }
+.kbc-bot-ping { animation: kbc-bot-ping 1.8s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes kbc-bot-bob { 0%, 100% { transform: translateY(1.5px) rotate(-2deg); } 50% { transform: translateY(-2.5px) rotate(2deg); } }
+@keyframes kbc-bot-shadow { 0%, 100% { transform: scaleX(1); opacity: 0.28; } 50% { transform: scaleX(0.78); opacity: 0.16; } }
+@keyframes kbc-bot-blink { 0%, 90%, 100% { transform: scaleY(1); } 93%, 96% { transform: scaleY(0.08); } }
+@keyframes kbc-bot-smile { 0%, 40%, 100% { transform: scaleX(1) translateY(0); } 55%, 75% { transform: scaleX(1.18) translateY(0.6px); } }
+@keyframes kbc-bot-dot { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
+@keyframes kbc-bot-ping { 0% { transform: scale(1); opacity: 0.55; } 100% { transform: scale(2.6); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .kbc-bot-float, .kbc-bot-shadow, .kbc-bot-eye, .kbc-bot-smile, .kbc-bot-dot, .kbc-bot-ping { animation: none; }
+}
