@@ -45,25 +45,25 @@ function FilterMenu({
   const [open, setOpen] = useState(defaultOpen);
 
   return (
-    <section className="border-b border-[#e8e8e8] py-3 last:border-b-0">
+    <section className="border-b border-[#e9eefb] py-4 last:border-b-0">
       <button
         type="button"
         className="flex w-full items-center justify-between gap-3 text-left"
         aria-expanded={open}
         onClick={() => setOpen((current) => !current)}
       >
-        <span className="flex min-w-0 items-center gap-2 text-[13px] font-bold text-slate-900">
-          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+        <span className="flex min-w-0 items-center gap-2 text-[14px] font-extrabold tracking-tight text-slate-900">
+          <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-[#eef3ff] text-[#0745d9]">
             <Icon className="h-3.5 w-3.5" aria-hidden />
           </span>
           <span className="truncate">{title}</span>
         </span>
         <ChevronDown
-          className={cn("h-4 w-4 shrink-0 text-slate-400 transition", open && "rotate-180")}
+          className={cn("h-4 w-4 shrink-0 text-slate-400 transition", open && "rotate-180 text-[#0745d9]")}
           aria-hidden
         />
       </button>
-      {open ? <div className="mt-2.5 space-y-0.5">{children}</div> : null}
+      {open ? <div className="mt-3 space-y-1">{children}</div> : null}
     </section>
   );
 }
@@ -80,18 +80,18 @@ function FilterChoice({
   return (
     <label
       className={cn(
-        "flex cursor-pointer items-center gap-2.5 rounded-lg px-1.5 py-1.5 text-[13px] leading-snug text-slate-700 hover:bg-slate-50",
-        checked && "bg-primary/5 font-semibold text-slate-900",
+        "flex cursor-pointer items-center gap-3 rounded-xl border border-transparent px-3 py-2.5 text-[14px] leading-snug text-slate-700 transition hover:bg-[#f4f7ff]",
+        checked && "border-[#0745d9]/25 bg-[#eef3ff] font-bold text-[#0745d9]",
       )}
     >
       <input
         type="checkbox"
         checked={checked}
         onChange={onChange}
-        className="h-4 w-4 shrink-0 rounded border-slate-300 accent-primary"
+        className="h-[18px] w-[18px] shrink-0 rounded border-slate-300 accent-[#0745d9]"
       />
       <span className="min-w-0 flex-1">{option.label}</span>
-      <span className="shrink-0 text-[11px] font-medium tabular-nums text-slate-400">{option.count}</span>
+      <span className={cn("shrink-0 rounded-full px-2 py-0.5 text-[11px] font-bold tabular-nums", checked ? "bg-white text-[#0745d9]" : "bg-slate-100 text-slate-500")}>{option.count}</span>
     </label>
   );
 }
@@ -122,10 +122,10 @@ function PackageFilterSidebarInner({ tours }: { tours: TourPackage[] }) {
   const reset = () => pushFilters(EMPTY_LISTING_FILTERS);
 
   return (
-    <aside className="w-full rounded-2xl border border-[#e5e7eb] bg-white p-3 shadow-sm sm:p-4">
+    <aside className="w-full rounded-[20px] border border-[#e3e9f7] bg-white p-4 shadow-[0_14px_30px_-22px_rgba(6,26,77,0.35)] sm:p-5">
       <div className="flex items-center justify-between gap-3">
-        <h3 className="flex min-w-0 items-center gap-2 text-[13px] font-bold text-slate-900">
-          <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+        <h3 className="flex min-w-0 items-center gap-2 text-[16px] font-extrabold tracking-tight text-slate-900">
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#0745d9] to-[#2f66ee] text-white shadow-[0_8px_16px_-8px_rgba(7,69,217,0.7)]">
             <Filter className="h-4 w-4" aria-hidden />
           </span>
           <span className="truncate">Filter your tour</span>
@@ -135,7 +135,7 @@ function PackageFilterSidebarInner({ tours }: { tours: TourPackage[] }) {
             type="button"
             onClick={reset}
             disabled={!active}
-            className="inline-flex items-center gap-1 text-[11px] font-semibold text-primary hover:underline disabled:cursor-default disabled:text-slate-300 disabled:no-underline"
+            className="inline-flex items-center gap-1 rounded-full bg-[#eef3ff] px-3 py-1.5 text-xs font-bold text-[#0745d9] transition hover:bg-[#dbe6ff] disabled:cursor-default disabled:bg-slate-50 disabled:text-slate-300"
           >
             <RotateCcw className="h-3 w-3 shrink-0" aria-hidden />
             Reset
@@ -151,7 +151,7 @@ function PackageFilterSidebarInner({ tours }: { tours: TourPackage[] }) {
         </div>
       </div>
 
-      <div className={cn("mt-3 border-t border-[#e8e8e8]", mobileOpen ? "block" : "hidden sm:block")}>
+      <div className={cn("mt-4 border-t border-[#e9eefb]", mobileOpen ? "block" : "hidden sm:block")}>
         {sections.length === 0 ? (
           <p className="py-4 text-[12px] text-slate-500">Filters appear when packages are listed.</p>
         ) : (
