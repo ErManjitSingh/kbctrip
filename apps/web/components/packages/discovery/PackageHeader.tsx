@@ -78,7 +78,7 @@ export function PackageHeader({
 }: PackageHeaderProps) {
   return (
     <div className={cn("min-w-0", className)}>
-      <h3 className="text-[14px] font-bold leading-tight text-slate-900">
+      <h3 className="text-[17px] font-extrabold leading-snug tracking-tight text-slate-900">
         <Link href={href} className="line-clamp-2 hover:text-primary" onClick={(e) => e.stopPropagation()}>
           {title}
         </Link>
@@ -93,14 +93,14 @@ export function PackageHeader({
               the pricing block, and two sparkle marks on one tile read as
               sloppy. Pill, colours and text are otherwise unchanged. */}
           {typeLabel ? (
-            <span className="inline-flex shrink-0 items-center rounded-full border border-primary/20 bg-primary/5 px-2 py-0.5 text-[9px] font-semibold text-primary">
+            <span className="inline-flex shrink-0 items-center rounded-full border border-primary/20 bg-primary/5 px-2.5 py-1 text-[11px] font-bold text-primary">
               {typeLabel}
             </span>
           ) : null}
 
           {destination || durationLabel ? (
             <p
-              className="flex min-w-0 items-center gap-1 text-[10px] text-slate-500"
+              className="flex min-w-0 items-center gap-1 text-xs text-slate-500"
               title={destination}
             >
               <MapPinned className="h-3 w-3 shrink-0" aria-hidden />

@@ -46,7 +46,6 @@ import {
 } from "@/components/packages/pricing";
 
 import { PackageActions } from "./PackageActions";
-import { PackageCustomizeBadge } from "./PackageCustomizeBadge";
 import { PackageHeader } from "./PackageHeader";
 import { PackageImage } from "./PackageImage";
 import { PackageInfo } from "./PackageInfo";
@@ -74,7 +73,7 @@ export function PackageCard({ tour, showPopularTag, priority, className }: Packa
     <article
       onClick={() => router.push(href)}
       className={cn(
-        "group flex cursor-pointer flex-col overflow-hidden rounded-2xl border border-[#d5e0dc] bg-white shadow-[0_1px_3px_rgba(12,18,16,0.04)] transition duration-300 hover:-translate-y-0.5 hover:border-[#0745d9]/25 hover:shadow-[0_10px_28px_-14px_rgba(12,18,16,0.16)]",
+        "group flex cursor-pointer flex-col overflow-hidden rounded-[20px] border border-[#e3e9f7] bg-white shadow-[0_14px_30px_-22px_rgba(6,26,77,0.35)] transition duration-300 hover:-translate-y-1.5 hover:border-[#0745d9]/30 hover:shadow-[0_26px_44px_-22px_rgba(7,69,217,0.45)]",
         className,
       )}
     >
@@ -87,7 +86,7 @@ export function PackageCard({ tour, showPopularTag, priority, className }: Packa
         priority={priority}
       />
 
-      <div className="flex flex-1 flex-col p-2.5">
+      <div className="flex flex-1 flex-col p-4">
         {/* Grows so the price rail aligns across the row */}
         <div className="flex-1">
           <PackageHeader
@@ -109,7 +108,6 @@ export function PackageCard({ tour, showPopularTag, priority, className }: Packa
                pre-GST listing price, which is not what checkout charges, so it
                must not feed the Razorpay Affordability Widget. The widget runs
                on the detail and checkout pages against /fulfillment-price. */
-            highlightSlot={<PackageCustomizeBadge />}
             emiSlot={<PackageEmiNote variant="section" />}
             footerNote="Excl. GST"
           />

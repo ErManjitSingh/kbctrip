@@ -119,7 +119,7 @@ export function DestinationEaseHero({
             the eyebrow/title never disappear behind it. The bottom padding
             clears the search card AND the trust strip below it. */}
         <div className="relative z-10 hidden h-full translate-y-2 flex-col items-center justify-center px-4 pb-[212px] pt-[92px] text-center sm:flex">
-          <p className="mb-2 text-[10px] font-extrabold uppercase tracking-[0.38em] text-amber-300 drop-shadow-[0_2px_8px_rgba(0,0,0,0.65)] sm:text-xs">
+          <p className="mb-3 inline-flex rounded-full border border-white/35 bg-white/15 px-4 py-1.5 text-xs font-bold tracking-normal text-white backdrop-blur-md sm:text-sm">
             Holiday Packages
           </p>
           <h1 className="max-w-4xl font-display text-3xl font-extrabold leading-tight tracking-[-0.025em] text-white drop-shadow-[0_4px_18px_rgba(0,0,0,0.78)] sm:text-4xl md:text-5xl lg:text-[3.75rem]">
@@ -144,7 +144,7 @@ export function DestinationEaseHero({
               slab. Capping the card at phone width keeps every element in
               proportion there. No effect at 375 (card is 351px anyway) and the
               900px desktop measure is untouched. */}
-          <div className="relative z-30 w-full max-w-[420px] overflow-visible rounded-[26px] border border-white/50 bg-[rgba(255,248,241,0.92)] shadow-[0_20px_60px_-12px_rgba(0,0,0,0.35),0_8px_28px_-10px_rgba(234,88,12,0.22)] backdrop-blur-md sm:max-w-[900px]">
+          <div className="relative z-30 w-full max-w-[420px] overflow-visible rounded-[26px] border border-white/50 bg-white shadow-[0_20px_60px_-12px_rgba(0,0,0,0.35),0_8px_28px_-10px_rgba(7,69,217,0.35)] backdrop-blur-md sm:max-w-[900px]">
             {/* No `divide-y` on mobile. It compiles to
                 `& > :not([hidden]) ~ :not([hidden])`, which keys on the hidden
                 ATTRIBUTE — the "Traveling From" cell is hidden by the `hidden`
@@ -163,7 +163,7 @@ export function DestinationEaseHero({
                   <MapPin className="h-[18px] w-[18px] text-primary" strokeWidth={2} />
                 </span>
                 <div className="min-w-0">
-                  <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400">Traveling From</p>
+                  <p className="text-[11px] font-semibold tracking-normal text-slate-500">Traveling From</p>
                   <p className="truncate text-[15px] font-bold text-slate-800">{fromCity}</p>
                 </div>
               </div>
@@ -177,7 +177,7 @@ export function DestinationEaseHero({
                   <Search className="h-[18px] w-[18px] text-primary" strokeWidth={2} />
                 </span>
                 <div className="min-w-0 flex-1">
-                  <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400">Destination</p>
+                  <p className="text-[11px] font-semibold tracking-normal text-slate-500">Destination</p>
                   <div className="flex items-center gap-1">
                     <input
                       value={to}
@@ -233,7 +233,7 @@ export function DestinationEaseHero({
                     <Calendar className="h-[18px] w-[18px] text-primary" strokeWidth={2} />
                   </span>
                   <span className="min-w-0">
-                    <span className="block text-[10px] font-bold uppercase tracking-widest text-slate-400">
+                    <span className="block text-[11px] font-semibold tracking-normal text-slate-500">
                       Travel Date
                     </span>
                     <span className="block truncate text-[15px] font-bold text-slate-800">
@@ -266,7 +266,7 @@ export function DestinationEaseHero({
                 <button
                   type="button"
                   onClick={onSubmit}
-                  className="mx-auto flex w-[76%] items-center justify-center gap-2 rounded-xl bg-primary px-6 py-3 text-[13px] font-black uppercase tracking-wider text-white shadow-[0_6px_20px_-4px_rgba(7, 69, 217,0.45)] transition hover:bg-primary/90 sm:mx-0 sm:w-auto sm:rounded-xl sm:px-7 sm:py-3.5 sm:text-sm"
+                  className="mx-auto flex w-[76%] items-center justify-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-extrabold tracking-wide text-white shadow-[0_6px_20px_-4px_rgba(7, 69, 217,0.45)] transition hover:bg-primary/90 sm:mx-0 sm:w-auto sm:rounded-xl sm:px-7 sm:py-3.5 sm:text-sm"
                 >
                   <Search className="h-4 w-4" strokeWidth={2.5} />
                   Search

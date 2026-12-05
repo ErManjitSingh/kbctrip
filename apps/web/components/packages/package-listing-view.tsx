@@ -126,7 +126,7 @@ export function PackageListingView({
   return (
     <QuickEnquiryProvider>
       {easeHero ? <DestinationEaseHero {...easeHero} /> : null}
-      <div className="min-h-screen bg-[#f2f5f4]">
+      <div className="min-h-screen bg-[#f4f7ff]">
         {/* Centered column + viewport gutters once (avoid edge-to-edge + avoid double padding) */}
         <div
           className={cn(
@@ -199,7 +199,7 @@ export function PackageListingView({
           >
             <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
               <div className="space-y-2">
-                <p className="text-lg font-bold text-slate-900 sm:text-xl">
+                <p className="text-xl font-extrabold tracking-tight text-slate-900 sm:text-2xl">
                   {countHeading ??
                     `${count} Holiday ${count === 1 ? "Package" : "Packages"}`}
                 </p>
@@ -209,8 +209,7 @@ export function PackageListingView({
                   </p>
                 ) : count > 0 ? (
                   <p className="text-xs text-slate-600 sm:text-sm">
-                    {count} package{count === 1 ? "" : "s"} — 9 per page with
-                    pagination below
+                    Hand-picked itineraries with stays, transfers and sightseeing.
                   </p>
                 ) : null}
               </div>

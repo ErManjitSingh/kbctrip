@@ -81,7 +81,7 @@ export function PackageInfo({ tour, maxVisible = 3, className }: PackageInfoProp
         <span
           key={label}
           role="listitem"
-          className="flex items-center gap-0.5 whitespace-nowrap rounded-full border border-slate-100 bg-slate-50 px-1.5 py-0.5 text-[10px] font-medium text-slate-600"
+          className="flex items-center gap-0.5 whitespace-nowrap rounded-full border border-slate-100 bg-slate-50 px-2.5 py-1 text-[11px] font-medium text-slate-600"
         >
           <Icon className="h-2.5 w-2.5 shrink-0 text-primary" strokeWidth={2} aria-hidden />
           {label}
@@ -91,7 +91,7 @@ export function PackageInfo({ tour, maxVisible = 3, className }: PackageInfoProp
         <span
           role="listitem"
           title={hidden.map((h) => h.label).join(", ")}
-          className="flex items-center rounded-full border border-slate-100 bg-slate-50 px-1.5 py-0.5 text-[10px] font-semibold text-slate-500"
+          className="flex items-center rounded-full border border-slate-100 bg-slate-50 px-2.5 py-1 text-[11px] font-semibold text-slate-500"
         >
           +{overflow}
         </span>
