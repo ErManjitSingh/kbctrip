@@ -2,32 +2,39 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import {
+  ArrowRight, Building2, Camera, Car, ChevronLeft, ChevronRight, Crown, Footprints, Heart, Home, Landmark,
+  Mountain, Ship, ShoppingBag, Star, Sun, TreePine, Utensils, Waves,
+  type LucideIcon,
+} from 'lucide-react';
+
+type Feature = { icon: LucideIcon; label: string };
 
 type Slide = {
-  src: string;
+  photo: string;
   alt: string;
   href: string;
-  width: number;
-  height: number;
+  kicker: string;
+  tagline: string;
+  features: [Feature, Feature, Feature];
 };
 
 const INTERNATIONAL: Slide[] = [
-  { src: '/images/home/slides/intl-dubai.jpg', alt: 'Dubai', href: '/packages?q=Dubai', width: 1600, height: 378 },
-  { src: '/images/home/slides/intl-thailand.jpg', alt: 'Thailand', href: '/packages?q=Thailand', width: 1600, height: 379 },
-  { src: '/images/home/slides/intl-singapore.jpg', alt: 'Singapore', href: '/packages?q=Singapore', width: 1600, height: 366 },
-  { src: '/images/home/slides/intl-malaysia.jpg', alt: 'Malaysia', href: '/packages?q=Malaysia', width: 1600, height: 368 },
-  { src: '/images/home/slides/intl-bali.jpg', alt: 'Bali', href: '/packages?q=Bali', width: 1600, height: 356 },
-  { src: '/images/home/slides/intl-vietnam.jpg', alt: 'Vietnam', href: '/packages?q=Vietnam', width: 1600, height: 363 },
+  { photo: '/images/home/promo/dubai.jpg', alt: 'Dubai', href: '/packages?q=Dubai', kicker: 'International', tagline: 'Skyline, deserts & shopping', features: [{ icon: Building2, label: 'Luxury Stays' }, { icon: ShoppingBag, label: 'Shopping & Malls' }, { icon: Star, label: 'Top Attractions' }] },
+  { photo: '/images/home/promo/thailand.jpg', alt: 'Thailand', href: '/packages?q=Thailand', kicker: 'International', tagline: 'Islands, beaches & nightlife', features: [{ icon: Waves, label: 'Island Hopping' }, { icon: Sun, label: 'Beaches' }, { icon: Utensils, label: 'Street Food' }] },
+  { photo: '/images/home/promo/singapore.jpg', alt: 'Singapore', href: '/packages?q=Singapore', kicker: 'International', tagline: 'City of gardens & lights', features: [{ icon: Building2, label: 'City Tours' }, { icon: ShoppingBag, label: 'Shopping' }, { icon: Star, label: 'Attractions' }] },
+  { photo: '/images/home/promo/malaysia.jpg', alt: 'Malaysia', href: '/packages?q=Malaysia', kicker: 'International', tagline: 'Towers, islands & rainforest', features: [{ icon: Building2, label: 'Kuala Lumpur' }, { icon: Waves, label: 'Langkawi' }, { icon: TreePine, label: 'Nature' }] },
+  { photo: '/images/home/promo/bali.jpg', alt: 'Bali', href: '/packages?q=Bali', kicker: 'International', tagline: 'Temples, surf & serenity', features: [{ icon: Landmark, label: 'Temples' }, { icon: Waves, label: 'Beaches' }, { icon: Heart, label: 'Honeymoon' }] },
+  { photo: '/images/home/promo/vietnam.jpg', alt: 'Vietnam', href: '/packages?q=Vietnam', kicker: 'International', tagline: 'Bays, culture & cuisine', features: [{ icon: Waves, label: 'Ha Long Bay' }, { icon: Landmark, label: 'Culture' }, { icon: Utensils, label: 'Local Food' }] },
 ];
 
 const DOMESTIC: Slide[] = [
-  { src: '/images/home/slides/dom-himachal.jpg', alt: 'Himachal', href: '/packages?q=Himachal', width: 1286, height: 380 },
-  { src: '/images/home/slides/dom-kashmir.jpg', alt: 'Kashmir', href: '/hotels?city=Kashmir', width: 1290, height: 380 },
-  { src: '/images/home/slides/dom-rajasthan.jpg', alt: 'Rajasthan', href: '/packages?q=Rajasthan', width: 1282, height: 380 },
-  { src: '/images/home/slides/dom-uttarakhand.jpg', alt: 'Uttarakhand', href: '/hotels?city=Uttarakhand', width: 1286, height: 390 },
-  { src: '/images/home/slides/dom-goa.jpg', alt: 'Goa', href: '/hotels?city=Goa', width: 1290, height: 390 },
-  { src: '/images/home/slides/dom-kerala.jpg', alt: 'Kerala', href: '/hotels?city=Kerala', width: 1282, height: 390 },
+  { photo: '/images/home/promo/himachal.jpg', alt: 'Himachal', href: '/packages?q=Himachal', kicker: 'Domestic', tagline: 'Mountains, Adventure & Peace', features: [{ icon: Mountain, label: 'Stays' }, { icon: Footprints, label: 'Treks' }, { icon: Car, label: 'Cabs' }] },
+  { photo: '/images/home/promo/kashmir.jpg', alt: 'Kashmir', href: '/hotels?city=Kashmir', kicker: 'Domestic', tagline: 'Heaven on Earth', features: [{ icon: Home, label: 'Stays' }, { icon: Ship, label: 'Houseboats' }, { icon: Camera, label: 'Sightseeing' }] },
+  { photo: '/images/home/promo/rajasthan.jpg', alt: 'Rajasthan', href: '/packages?q=Rajasthan', kicker: 'Domestic', tagline: 'Royal Heritage & Culture', features: [{ icon: Landmark, label: 'Forts' }, { icon: Sun, label: 'Desert Safari' }, { icon: Crown, label: 'Luxury Stays' }] },
+  { photo: '/images/home/promo/uttarakhand.jpg', alt: 'Uttarakhand', href: '/hotels?city=Uttarakhand', kicker: 'Domestic', tagline: 'Temples, Treks & Tranquility', features: [{ icon: Landmark, label: 'Char Dham' }, { icon: Mountain, label: 'Adventure' }, { icon: TreePine, label: 'Nature' }] },
+  { photo: '/images/home/promo/goa.jpg', alt: 'Goa', href: '/hotels?city=Goa', kicker: 'Domestic', tagline: 'Sun, Sand & Nightlife', features: [{ icon: Sun, label: 'Beaches' }, { icon: Home, label: 'Resorts' }, { icon: Utensils, label: 'Seafood' }] },
+  { photo: '/images/home/promo/kerala.jpg', alt: 'Kerala', href: '/hotels?city=Kerala', kicker: 'Domestic', tagline: 'Backwaters & Greenery', features: [{ icon: Ship, label: 'Houseboats' }, { icon: TreePine, label: 'Hill Stations' }, { icon: Heart, label: 'Ayurveda' }] },
 ];
 
 function PromoSlider({
@@ -91,7 +98,7 @@ function PromoSlider({
             );
             const current = slideIndex === index;
             return (
-              <div className="home-promo-slide" key={slide.src} aria-hidden={!current}>
+              <div className="home-promo-slide" key={slide.photo} aria-hidden={!current}>
                 <Link
                   href={slide.href}
                   tabIndex={current ? 0 : -1}
@@ -99,17 +106,29 @@ function PromoSlider({
                     if (Math.abs(drag.current) > 48) event.preventDefault();
                   }}
                 >
-                  {distance <= 1 ? (
-                    <img
-                      src={slide.src}
-                      alt={slide.alt}
-                      width={slide.width}
-                      height={slide.height}
-                      loading={current ? 'eager' : 'lazy'}
-                      decoding="async"
-                      fetchPriority={current ? 'high' : 'low'}
-                    />
-                  ) : null}
+                  <span className="promo-card">
+                    {distance <= 1 ? (
+                      <img
+                        className="promo-photo"
+                        src={slide.photo}
+                        alt=""
+                        loading={current ? 'eager' : 'lazy'}
+                        decoding="async"
+                        fetchPriority={current ? 'high' : 'low'}
+                      />
+                    ) : null}
+                    <span className="promo-copy">
+                      <b className="promo-kicker">{slide.kicker}</b>
+                      <strong className="promo-title">{slide.alt}</strong>
+                      <em className="promo-tag">{slide.tagline}</em>
+                      <span className="promo-feats">
+                        {slide.features.map(({ icon: Icon, label }) => (
+                          <span key={label}><Icon size={18} aria-hidden />{label}</span>
+                        ))}
+                      </span>
+                    </span>
+                    <span className="promo-go" aria-hidden><ArrowRight size={20} /></span>
+                  </span>
                 </Link>
               </div>
             );
@@ -127,7 +146,7 @@ function PromoSlider({
       <div className="home-promo-dots" role="tablist" aria-label={`${label} slides`}>
         {slides.map((slide, slideIndex) => (
           <button
-            key={slide.src}
+            key={slide.photo}
             type="button"
             role="tab"
             aria-label={`${slide.alt}`}

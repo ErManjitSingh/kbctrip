@@ -263,6 +263,9 @@ export function DestinationShowcase() {
                     <span>{dayLabel(card)}</span>
                     <em>From {formatPrice(card.minPrice, card.currency)}</em>
                   </span>
+                  <span className="where-next-go" aria-hidden>
+                    <ArrowRight size={16} />
+                  </span>
                 </Link>
               ))
               : skeletons.map((item) => <span key={item} className="where-next-card is-loading" />)}

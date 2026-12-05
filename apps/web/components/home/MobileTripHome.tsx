@@ -64,7 +64,7 @@ export function MobileTripHome() {
   return (
     <section className="mtrip" aria-label="Mobile home">
       <Link className="mtrip-app" href="/app">
-        <span className="mtrip-app-mark" aria-hidden>K</span>
+        <img className="mtrip-app-mark" src="/apple-touch-icon.png" alt="" width={36} height={36} aria-hidden />
         <span className="mtrip-app-copy">
           <strong>Download the KBC Trip</strong>
           <small>App and find exclusive deals</small>

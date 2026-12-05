@@ -227,10 +227,12 @@ export function HomePackagesSection() {
             const facts = packageFacts(pack);
             return (
               <Link key={pack.id} href={`/packages/${pack.slug}`} className="home-trip-card">
-                <TripPhoto urls={packageCoverUrls(pack.destination, pack.photos)} />
-                <span className="home-trip-shade" aria-hidden />
-                <span className="home-trip-days">
-                  {pack.days}D / {pack.nights}N
+                <span className="home-trip-media">
+                  <TripPhoto urls={packageCoverUrls(pack.destination, pack.photos)} />
+                  <span className="home-trip-shade" aria-hidden />
+                  <span className="home-trip-days">
+                    {pack.days}D / {pack.nights}N
+                  </span>
                 </span>
                 <span className="home-trip-copy">
                   <span className="home-trip-place">
@@ -240,15 +242,25 @@ export function HomePackagesSection() {
                   <strong>{pack.title}</strong>
                   {facts.length ? (
                     <span className="home-trip-facts">
-                      {facts.map(({ label }) => (
-                        <span key={label}>{label}</span>
+                      {facts.map(({ label, Icon }) => (
+                        <span key={label}>
+                          <Icon size={13} aria-hidden />
+                          {label}
+                        </span>
                       ))}
                     </span>
                   ) : null}
-                  <em>
-                    From {formatPrice(pack.pricePerPersonMinor, pack.currency)}
-                    <small>/ person</small>
-                  </em>
+                  <span className="home-trip-foot">
+                    <em>
+                      <small>From</small>
+                      {formatPrice(pack.pricePerPersonMinor, pack.currency)}
+                      <small>/ person</small>
+                    </em>
+                    <span className="home-trip-cta">
+                      View trip
+                      <ArrowRight size={15} aria-hidden />
+                    </span>
+                  </span>
                 </span>
               </Link>
             );
@@ -354,12 +366,20 @@ export function HomeStaysSection() {
                     </span>
                   ) : null}
                   {blurb ? <span className="home-product-blurb">{blurb}</span> : null}
-                  <b>
-                    {stay.startingPriceMinor != null ? <small>From</small> : null}
-                    {stay.startingPriceMinor != null
-                      ? formatPrice(stay.startingPriceMinor, stay.currency)
-                      : 'View rates'}
-                    {stay.startingPriceMinor != null ? <small>/ night</small> : null}
+                  <b className="home-stay-foot">
+                    <span className="home-stay-price">
+                      {stay.startingPriceMinor != null ? <small>From</small> : null}
+                      <i>
+                        {stay.startingPriceMinor != null
+                          ? formatPrice(stay.startingPriceMinor, stay.currency)
+                          : 'View rates'}
+                      </i>
+                      {stay.startingPriceMinor != null ? <small>/ night</small> : null}
+                    </span>
+                    <span className="home-stay-cta">
+                      Book stay
+                      <ArrowRight size={15} aria-hidden />
+                    </span>
                   </b>
                 </span>
               </Link>

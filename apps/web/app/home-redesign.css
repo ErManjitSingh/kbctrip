@@ -1644,11 +1644,8 @@
   height: 36px;
   flex: none;
   place-items: center;
-  border-radius: 8px;
-  background: #0c1210;
-  color: #fff;
-  font-size: 18px;
-  font-weight: 800;
+  border-radius: 9px;
+  object-fit: cover;
 }
 
 .kbc-home-v2 .mtrip-app-copy {
@@ -3043,3 +3040,362 @@
 /* Sign in buttons — Porter blue */
 .login-button, .auth-chip { background: #0745d9 !important; color: #fff !important; }
 .login-button:hover, .auth-chip:hover { background: #0636b0 !important; }
+
+/* ===== Where to next — richer cards (desktop) ===== */
+.kbc-home-v2 .where-next-go { display: none; }
+@media (min-width: 900px) {
+  .kbc-home-v2 .where-next .section-heading h2 { font-size: 34px; letter-spacing: -0.03em; }
+  .kbc-home-v2 .where-next-track { gap: 16px; padding: 10px 4px 22px; align-items: stretch; }
+  .kbc-home-v2 .where-next-card {
+    flex-basis: calc((100cqi - 80px) / 5.3);
+    width: calc((100cqi - 80px) / 5.3);
+    aspect-ratio: 4 / 4.6;
+    border-radius: 18px;
+    box-shadow: 0 16px 34px -14px rgba(6, 26, 77, 0.45);
+    transition: transform .35s cubic-bezier(.22,1,.36,1), box-shadow .35s;
+  }
+  .kbc-home-v2 .where-next-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 28px 48px -16px rgba(7, 69, 217, 0.55);
+  }
+  .kbc-home-v2 .where-next-shade {
+    background:
+      linear-gradient(180deg, rgba(4, 22, 70, 0.35) 0%, rgba(4, 22, 70, 0) 30%),
+      linear-gradient(180deg, rgba(4, 22, 70, 0) 38%, rgba(4, 22, 70, 0.9) 100%);
+  }
+  .kbc-home-v2 .where-next-count {
+    top: 10px; left: 10px;
+    padding: 4px 10px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    color: #fff;
+    font-size: 12px;
+  }
+  .kbc-home-v2 .where-next-copy { right: 14px; bottom: 14px; left: 14px; gap: 4px; }
+  .kbc-home-v2 .where-next-copy strong { font-size: 22px; line-height: 1; letter-spacing: -0.03em; }
+  .kbc-home-v2 .where-next-copy span { font-size: 14px; }
+  .kbc-home-v2 .where-next-copy em {
+    align-self: flex-start;
+    margin-top: 6px;
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: #fff;
+    color: #0745d9;
+    font-size: 13px;
+    font-weight: 800;
+  }
+  .kbc-home-v2 .where-next-go {
+    position: absolute;
+    right: 12px; bottom: 14px; z-index: 2;
+    display: grid;
+    width: 32px; height: 32px;
+    place-items: center;
+    border-radius: 50%;
+    background: #0745d9;
+    color: #fff;
+    opacity: 0;
+    transform: translateX(-8px) scale(.9);
+    transition: opacity .3s, transform .3s;
+  }
+  .kbc-home-v2 .where-next-card:hover .where-next-go { opacity: 1; transform: none; }
+}
+
+/* ===== Promo sliders — built as real cards (no baked-in images) ===== */
+.kbc-home-v2 .home-promo-slide a { display: block; }
+.kbc-home-v2 .promo-card {
+  position: relative;
+  display: block;
+  height: 100%;
+  min-height: 150px;
+  overflow: hidden;
+  background: #fff;
+}
+.kbc-home-v2 .home-promo.home-promo .home-promo-slide img.promo-photo {
+  position: absolute;
+  top: 0; right: 0; bottom: 0;
+  width: 68%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  background: #dbe6ff;
+}
+.kbc-home-v2 .promo-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(90deg, #fff 0%, #fff 32%, rgba(255,255,255,.88) 44%, rgba(255,255,255,0) 72%);
+}
+.kbc-home-v2 .promo-copy {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  padding: 14px 22px;
+  max-width: 62%;
+}
+.kbc-home-v2 .promo-kicker {
+  align-self: flex-start;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #e8efff;
+  color: #0745d9;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.kbc-home-v2 .promo-title {
+  margin-top: 4px;
+  color: #0f172a;
+  font-size: clamp(22px, 2.1vw, 32px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+.kbc-home-v2 .promo-tag {
+  color: #475569;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+}
+.kbc-home-v2 .promo-feats { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 8px; }
+.kbc-home-v2 .promo-feats span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #1b2a4a;
+  font-size: 12px;
+  font-weight: 600;
+}
+.kbc-home-v2 .promo-feats svg { color: #0745d9; flex: none; }
+.kbc-home-v2 .promo-go {
+  position: absolute;
+  right: 16px; bottom: 16px; z-index: 3;
+  display: grid;
+  width: 42px; height: 42px;
+  place-items: center;
+  border-radius: 50%;
+  background: #0745d9;
+  color: #fff;
+  box-shadow: 0 8px 18px -6px rgba(7, 69, 217, .7);
+  transition: transform .25s;
+}
+.kbc-home-v2 .home-promo-slide a:hover .promo-go { transform: translateX(4px); }
+@media (max-width: 760px) {
+  .kbc-home-v2 .promo-feats span:nth-child(3) { display: none; }
+  .kbc-home-v2 .promo-copy { padding: 10px 14px; max-width: 66%; }
+  .kbc-home-v2 .promo-tag { display: none; }
+}
+
+/* ===== Curated trips — photo card with a clear price + action ===== */
+.kbc-home-v2 .home-trip-media { position: absolute; inset: 0; display: block; }
+.kbc-home-v2 .home-trip-foot { display: contents; }
+.kbc-home-v2 .home-trip-cta { display: none; }
+.kbc-home-v2 .home-trip-facts svg { display: none; }
+@media (min-width: 0px) {
+  .kbc-home-v2 .home-band-packages { background: linear-gradient(180deg, #f4f7ff 0%, #fff 100%); }
+  .kbc-home-v2 .home-band-packages h2 { font-size: 34px; letter-spacing: -0.03em; }
+  .kbc-home-v2 .home-trip-grid { gap: 20px; }
+  .kbc-home-v2 .home-trip-card {
+    display: flex;
+    flex-direction: column;
+    aspect-ratio: auto;
+    border: 1px solid #e3e9f7;
+    border-radius: 20px;
+    background: #fff;
+    color: #0f172a;
+    box-shadow: 0 14px 30px -20px rgba(6, 26, 77, 0.35);
+    transition: transform .3s cubic-bezier(.22,1,.36,1), box-shadow .3s;
+  }
+  .kbc-home-v2 .home-trip-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 26px 44px -20px rgba(7, 69, 217, 0.45);
+  }
+  .kbc-home-v2 .home-trip-media {
+    position: relative;
+    inset: auto;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: 19px 19px 0 0;
+    background: #dbe6ff;
+  }
+  .kbc-home-v2 .home-trip-shade {
+    background: linear-gradient(180deg, rgba(4, 22, 70, 0.35) 0%, rgba(4, 22, 70, 0) 35%);
+  }
+  .kbc-home-v2 .home-trip-days {
+    top: 12px; left: 12px;
+    padding: 6px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    background: rgba(6, 26, 77, 0.55);
+    backdrop-filter: blur(8px);
+    color: #fff;
+    font-size: 12px;
+  }
+  .kbc-home-v2 .home-trip-copy {
+    position: static;
+    flex: 1;
+    gap: 8px;
+    padding: 16px 18px 18px;
+  }
+  .kbc-home-v2 .home-trip-place { color: #0745d9; font-size: 12px; font-weight: 700; }
+  .kbc-home-v2 .home-trip-copy strong {
+    display: -webkit-box;
+    min-height: 2.5em;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    color: #0f172a;
+    font-size: 18px;
+    line-height: 1.25;
+  }
+  .kbc-home-v2 .home-trip-facts { gap: 6px; }
+  .kbc-home-v2 .home-trip-facts span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 10px;
+    background: #eef3ff;
+    color: #1b2a4a;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .kbc-home-v2 .home-trip-facts svg { display: block; color: #0745d9; flex: none; }
+  .kbc-home-v2 .home-trip-foot {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px dashed #d5dff5;
+  }
+  .kbc-home-v2 .home-trip-copy em {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    color: #0745d9;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+  .kbc-home-v2 .home-trip-copy em small {
+    margin: 0;
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0;
+    opacity: 1;
+  }
+  .kbc-home-v2 .home-trip-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 14px;
+    border-radius: 999px;
+    background: #0745d9;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    transition: gap .25s, background .25s;
+  }
+  .kbc-home-v2 .home-trip-card:hover .home-trip-cta { gap: 10px; background: #0636b0; }
+}
+
+@media (max-width: 899px) {
+  .kbc-home-v2 .home-band-packages h2 { font-size: 24px; }
+  .kbc-home-v2 .home-trip-card { aspect-ratio: auto; }
+  .kbc-home-v2 .home-trip-media { aspect-ratio: 16 / 11; }
+  .kbc-home-v2 .home-trip-copy { padding: 12px 14px 14px; gap: 6px; }
+  .kbc-home-v2 .home-trip-copy strong { font-size: 16px; }
+  .kbc-home-v2 .home-trip-copy em { font-size: 19px; }
+  .kbc-home-v2 .home-trip-cta { padding: 8px 12px; font-size: 12px; }
+}
+@media (max-width: 760px) {
+  .kbc-home-v2 .home-trip-card { flex-basis: 82%; width: 82%; }
+  .kbc-home-v2 .home-promo.is-international,
+  .kbc-home-v2 .home-promo.is-domestic { aspect-ratio: 2.35 / 1; min-height: 150px; border-radius: 18px; }
+  .kbc-home-v2 .home-promo-slide img.promo-photo { width: 62%; }
+  .kbc-home-v2 .promo-card::before { background: linear-gradient(90deg, #fff 0%, #fff 36%, rgba(255,255,255,.9) 48%, rgba(255,255,255,0) 78%); }
+  .kbc-home-v2 .promo-copy { max-width: 70%; padding: 10px 14px; gap: 2px; }
+  .kbc-home-v2 .promo-kicker { padding: 3px 9px; font-size: 10px; }
+  .kbc-home-v2 .promo-title { font-size: 22px; margin-top: 2px; }
+  .kbc-home-v2 .promo-tag { display: block; font-size: 11px; }
+  .kbc-home-v2 .promo-feats { margin-top: 4px; gap: 2px 10px; }
+  .kbc-home-v2 .promo-feats span { font-size: 11px; }
+  .kbc-home-v2 .promo-feats span:nth-child(3) { display: none; }
+  .kbc-home-v2 .promo-go { width: 34px; height: 34px; right: 12px; bottom: 12px; }
+}
+
+/* ===== Hotels & stays — larger photo, clear price + action ===== */
+.kbc-home-v2 .home-band-stays { background: #fff; }
+.kbc-home-v2 .home-band-stays h2 { font-size: 34px; letter-spacing: -0.03em; }
+.kbc-home-v2 .home-band-stays .home-card-grid { gap: 20px; }
+.kbc-home-v2 .home-band-stays .home-product-card {
+  border: 1px solid #e3e9f7;
+  border-radius: 20px;
+  box-shadow: 0 14px 30px -20px rgba(6, 26, 77, 0.35);
+  transition: transform .3s cubic-bezier(.22,1,.36,1), box-shadow .3s;
+}
+.kbc-home-v2 .home-band-stays .home-product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 26px 44px -20px rgba(7, 69, 217, 0.45);
+}
+.kbc-home-v2 .home-band-stays .home-product-media { aspect-ratio: 4 / 3; background: #dbe6ff; }
+.kbc-home-v2 .home-band-stays .home-product-media img { transition: transform .6s cubic-bezier(.22,1,.36,1); }
+.kbc-home-v2 .home-band-stays .home-product-card:hover .home-product-media img { transform: scale(1.06); }
+.kbc-home-v2 .home-band-stays .home-product-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(4, 22, 70, 0.28) 0%, rgba(4, 22, 70, 0) 30%);
+  pointer-events: none;
+}
+.kbc-home-v2 .home-band-stays .home-product-body { gap: 8px; padding: 16px 18px 18px; }
+.kbc-home-v2 .home-band-stays .home-product-meta { color: #0745d9; font-weight: 700; }
+.kbc-home-v2 .home-band-stays .home-product-meta svg { color: #0745d9; }
+.kbc-home-v2 .home-band-stays .home-product-body strong { font-size: 18px; line-height: 1.25; }
+.kbc-home-v2 .home-band-stays .home-chip { background: #eef3ff; color: #1b2a4a; padding: 4px 10px; font-size: 12px; }
+.kbc-home-v2 .home-band-stays .home-chip svg,
+.kbc-home-v2 .home-band-stays .home-product-facts svg { color: #0745d9; }
+.kbc-home-v2 .home-band-stays .home-product-body b.home-stay-foot {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px dashed #d5dff5;
+}
+.kbc-home-v2 .home-stay-price { display: flex; flex-direction: column; line-height: 1.15; }
+.kbc-home-v2 .home-stay-price i { color: #0745d9; font-size: 22px; font-style: normal; font-weight: 800; letter-spacing: -0.02em; }
+.kbc-home-v2 .home-stay-price small,
+.kbc-home-v2 .home-band-stays .home-stay-price small:last-child { margin: 0; color: #64748b; font-size: 11px; font-weight: 600; }
+.kbc-home-v2 .home-stay-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 14px;
+  border-radius: 999px;
+  background: #0745d9;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  transition: gap .25s, background .25s;
+}
+.kbc-home-v2 .home-band-stays .home-product-card:hover .home-stay-cta { gap: 10px; background: #0636b0; }
+@media (max-width: 899px) {
+  .kbc-home-v2 .home-band-stays h2 { font-size: 24px; }
+  .kbc-home-v2 .home-band-stays .home-product-card { aspect-ratio: auto; }
+  .kbc-home-v2 .home-band-stays .home-product-media { aspect-ratio: 16 / 11; }
+  .kbc-home-v2 .home-band-stays .home-product-body { padding: 12px 14px 14px; }
+  .kbc-home-v2 .home-band-stays .home-product-body strong { font-size: 16px; }
+  .kbc-home-v2 .home-stay-price i { font-size: 19px; }
+  .kbc-home-v2 .home-stay-cta { padding: 8px 12px; font-size: 12px; }
+}
