@@ -65,7 +65,7 @@ function FilterCheckbox({
       <span className="flex flex-wrap items-center gap-1.5 leading-snug">
         {label}
         {badge ? (
-          <span className="rounded bg-[#E53935] px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wide text-white">
+          <span className="rounded-full bg-[#0745d9] px-2 py-0.5 text-[9px] font-bold uppercase tracking-wide text-white">
             {badge}
           </span>
         ) : null}
@@ -150,7 +150,7 @@ export function HotelsResultsFilters({
   const tagOptions = topFacetCounts(hotels.flatMap((h) => h.tags), 8);
 
   return (
-    <aside className={cn("w-full rounded-md border border-[#e0e0e0] bg-white shadow-sm", className)}>
+    <aside className={cn("w-full overflow-hidden rounded-2xl border border-[#e3e9f7] bg-white shadow-[0_10px_30px_-22px_rgba(7,69,217,0.35)]", className)}>
       <div className="flex items-center justify-between border-b border-[#e8e8e8] px-4 py-3">
         <button
           type="button"

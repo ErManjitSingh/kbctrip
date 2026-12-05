@@ -39,12 +39,12 @@ function HotelResultsEmpty({
   action: React.ReactNode;
 }) {
   return (
-    <div className="flex flex-col items-center rounded-xl border border-[#d5e0dc] bg-white px-6 py-12 text-center shadow-[0_1px_3px_rgba(12,18,16,0.04)]">
-      <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#f3f7f5] text-[#0745d9]">
+    <div className="flex flex-col items-center rounded-2xl border border-[#e3e9f7] bg-white px-6 py-12 text-center shadow-[0_1px_3px_rgba(12,18,16,0.04)]">
+      <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#f4f7ff] text-[#0745d9]">
         <Building2 className="h-6 w-6" strokeWidth={1.75} aria-hidden />
       </span>
-      <p className="mt-4 text-base font-bold text-[#0c1210]">{title}</p>
-      <p className="mt-1.5 max-w-sm text-sm leading-relaxed text-[#5a6560]">{description}</p>
+      <p className="mt-4 text-base font-bold text-[#0f172a]">{title}</p>
+      <p className="mt-1.5 max-w-sm text-sm leading-relaxed text-[#475569]">{description}</p>
       <div className="mt-5">{action}</div>
     </div>
   );
@@ -52,19 +52,19 @@ function HotelResultsEmpty({
 
 function HotelResultCardSkeleton() {
   return (
-    <div className="overflow-hidden rounded-xl border border-[#d5e0dc] bg-white" aria-hidden>
+    <div className="overflow-hidden rounded-xl border border-[#e3e9f7] bg-white" aria-hidden>
       <div className="flex flex-col lg:flex-row">
-        <Skeleton className="h-[200px] w-full rounded-none bg-[#e8eeec] lg:h-auto lg:w-[260px]" />
+        <Skeleton className="h-[200px] w-full rounded-none bg-[#e8eefb] lg:h-auto lg:w-[260px]" />
         <div className="flex-1 space-y-3 p-4">
-          <Skeleton className="h-5 w-2/3 bg-[#e8eeec]" />
-          <Skeleton className="h-3.5 w-1/2 bg-[#e8eeec]" />
-          <Skeleton className="h-3.5 w-3/4 bg-[#e8eeec]" />
-          <Skeleton className="h-16 w-full bg-[#e8eeec]" />
+          <Skeleton className="h-5 w-2/3 bg-[#e8eefb]" />
+          <Skeleton className="h-3.5 w-1/2 bg-[#e8eefb]" />
+          <Skeleton className="h-3.5 w-3/4 bg-[#e8eefb]" />
+          <Skeleton className="h-16 w-full bg-[#e8eefb]" />
         </div>
-        <div className="flex w-full flex-col gap-2 border-t border-[#e8eeec] bg-[#f3f7f5]/60 p-4 lg:w-[200px] lg:border-l lg:border-t-0">
-          <Skeleton className="ml-auto h-6 w-16 bg-[#e8eeec]" />
-          <Skeleton className="ml-auto h-8 w-24 bg-[#e8eeec]" />
-          <Skeleton className="h-10 w-full bg-[#e8eeec]" />
+        <div className="flex w-full flex-col gap-2 border-t border-[#e8eefb] bg-[#f4f7ff]/60 p-4 lg:w-[200px] lg:border-l lg:border-t-0">
+          <Skeleton className="ml-auto h-6 w-16 bg-[#e8eefb]" />
+          <Skeleton className="ml-auto h-8 w-24 bg-[#e8eefb]" />
+          <Skeleton className="h-10 w-full bg-[#e8eefb]" />
         </div>
       </div>
     </div>
@@ -294,7 +294,7 @@ export function HotelsCityResultsView({
 
   return (
     <>
-      <main className="min-h-screen bg-[#f3f7f5] text-[#0c1210] antialiased">
+      <main className="min-h-screen bg-[#f4f7ff] text-[#0f172a] antialiased">
         <Suspense fallback={null}>
           <HotelsResultsSearchStrip
             city={city}
@@ -306,7 +306,7 @@ export function HotelsCityResultsView({
 
         <div className="mx-auto w-full max-w-[1320px] px-3 py-4 sm:px-4 sm:py-5 lg:px-6">
           {/* Sticky filter / search bar (especially useful on mobile) */}
-          <div className="sticky top-0 z-30 -mx-3 border-b border-[#d5e0dc] bg-white/95 px-3 py-3 shadow-[0_4px_16px_-12px_rgba(12,18,16,0.18)] backdrop-blur-md sm:static sm:mx-0 sm:rounded-xl sm:border sm:px-4 sm:shadow-[0_1px_3px_rgba(12,18,16,0.04)] sm:backdrop-blur-none">
+          <div className="sticky top-0 z-30 -mx-3 border-b border-[#e3e9f7] bg-white/95 px-3 py-3 shadow-[0_4px_16px_-12px_rgba(12,18,16,0.18)] backdrop-blur-md sm:static sm:mx-0 sm:rounded-2xl sm:border sm:px-4 sm:shadow-[0_1px_3px_rgba(12,18,16,0.04)] sm:backdrop-blur-none">
             <nav
               className="mb-2.5 flex flex-wrap items-center gap-1 text-[12px] text-[#0745d9] sm:mb-3 sm:text-[13px]"
               aria-label="Breadcrumb"
@@ -315,17 +315,17 @@ export function HotelsCityResultsView({
                 Home
               </Link>
               <ChevronRight
-                className="h-3.5 w-3.5 text-[#8a948e]"
+                className="h-3.5 w-3.5 text-[#94a3b8]"
                 aria-hidden
               />
               <Link href="/hotels" className="hover:underline">
                 Hotels
               </Link>
               <ChevronRight
-                className="h-3.5 w-3.5 text-[#8a948e]"
+                className="h-3.5 w-3.5 text-[#94a3b8]"
                 aria-hidden
               />
-              <span className="font-medium text-[#0c1210]">
+              <span className="font-medium text-[#0f172a]">
                 Hotels in {city.name}
               </span>
             </nav>
@@ -333,7 +333,7 @@ export function HotelsCityResultsView({
             <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
               <label className="relative flex min-w-0 flex-1 items-center">
                 <Search
-                  className="pointer-events-none absolute left-3 h-4 w-4 text-[#8a948e]"
+                  className="pointer-events-none absolute left-3 h-4 w-4 text-[#94a3b8]"
                   aria-hidden
                 />
                 <input
@@ -341,13 +341,13 @@ export function HotelsCityResultsView({
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   placeholder="Enter hotel name or location"
-                  className="h-10 w-full rounded-lg border border-[#d5e0dc] bg-white pl-9 pr-3 text-[13px] text-[#0c1210] outline-none focus:border-[#0745d9] focus:ring-1 focus:ring-[#0745d9]/25"
+                  className="h-10 w-full rounded-lg border border-[#e3e9f7] bg-white pl-9 pr-3 text-[13px] text-[#0f172a] outline-none focus:border-[#0745d9] focus:ring-1 focus:ring-[#0745d9]/25"
                 />
               </label>
               <div className="flex items-center gap-2">
                 <a
                   href="#hotel-filters"
-                  className="inline-flex h-10 shrink-0 items-center gap-1.5 rounded-lg border border-[#d5e0dc] bg-[#f3f7f5] px-3 text-[13px] font-semibold text-[#0c1210] lg:hidden"
+                  className="inline-flex h-10 shrink-0 items-center gap-1.5 rounded-lg border border-[#e3e9f7] bg-[#f4f7ff] px-3 text-[13px] font-semibold text-[#0f172a] lg:hidden"
                 >
                   <SlidersHorizontal className="h-3.5 w-3.5 text-[#0745d9]" aria-hidden />
                   Filters
@@ -355,7 +355,7 @@ export function HotelsCityResultsView({
                 <select
                   value={sort}
                   onChange={(e) => setSort(e.target.value as HotelSortOption)}
-                  className="h-10 min-w-0 flex-1 rounded-lg border border-[#d5e0dc] bg-white px-3 text-[13px] font-medium text-[#0c1210] outline-none focus:border-[#0745d9] sm:flex-none"
+                  className="h-10 min-w-0 flex-1 rounded-lg border border-[#e3e9f7] bg-white px-3 text-[13px] font-medium text-[#0f172a] outline-none focus:border-[#0745d9] sm:flex-none"
                   aria-label="Sort hotels"
                 >
                   <option value="popularity">Popularity</option>
@@ -378,7 +378,7 @@ export function HotelsCityResultsView({
             </div>
 
             <div id="hotel-results" className="min-w-0 flex-1 scroll-mt-28">
-              <label className="mb-3 flex cursor-pointer items-center gap-2 rounded-lg border border-[#d5e0dc] bg-white px-3 py-2.5 text-[13px] font-medium text-[#0c1210] shadow-[0_1px_3px_rgba(12,18,16,0.04)]">
+              <label className="mb-3 flex cursor-pointer items-center gap-2 rounded-lg border border-[#e3e9f7] bg-white px-3 py-2.5 text-[13px] font-medium text-[#0f172a] shadow-[0_1px_3px_rgba(12,18,16,0.04)]">
                 <input
                   type="checkbox"
                   checked={lastMinuteOnly}
@@ -389,7 +389,7 @@ export function HotelsCityResultsView({
                 Last Minute Deals
               </label>
 
-              <p className="mb-3 text-[13px] text-[#5a6560]">
+              <p className="mb-3 text-[13px] text-[#475569]">
                 {searching ? (
                   <>Updating results…</>
                 ) : hotels.length === 0 ? (
@@ -399,11 +399,11 @@ export function HotelsCityResultsView({
                 ) : (
                   <>
                     Showing{" "}
-                    <span className="font-semibold text-[#0c1210]">
+                    <span className="font-semibold text-[#0f172a]">
                       {start + 1}–{end}
                     </span>{" "}
                     of{" "}
-                    <span className="font-semibold text-[#0c1210]">
+                    <span className="font-semibold text-[#0f172a]">
                       {total}
                     </span>{" "}
                     properties in {city.name}
@@ -442,7 +442,7 @@ export function HotelsCityResultsView({
                           setLastMinuteOnly(false);
                           setPage(1);
                         }}
-                        className="inline-flex rounded-lg border border-[#d5e0dc] bg-white px-4 py-2.5 text-sm font-semibold text-[#0745d9] hover:border-[#0745d9]/40"
+                        className="inline-flex rounded-lg border border-[#e3e9f7] bg-white px-4 py-2.5 text-sm font-semibold text-[#0745d9] hover:border-[#0745d9]/40"
                       >
                         Reset filters
                       </button>
@@ -456,16 +456,16 @@ export function HotelsCityResultsView({
 
                     {totalPages > 1 ? (
                       <nav
-                        className="mt-4 flex flex-col items-center gap-3 rounded-xl border border-[#d5e0dc] bg-white px-3 py-4 sm:flex-row sm:justify-between sm:px-4"
+                        className="mt-4 flex flex-col items-center gap-3 rounded-xl border border-[#e3e9f7] bg-white px-3 py-4 sm:flex-row sm:justify-between sm:px-4"
                         aria-label="Hotel list pagination"
                       >
-                        <p className="order-2 text-center text-xs text-[#5a6560] sm:order-1 sm:text-left">
+                        <p className="order-2 text-center text-xs text-[#475569] sm:order-1 sm:text-left">
                           Showing{" "}
-                          <span className="font-semibold text-[#0c1210]">
+                          <span className="font-semibold text-[#0f172a]">
                             {start + 1}–{end}
                           </span>{" "}
                           of{" "}
-                          <span className="font-semibold text-[#0c1210]">
+                          <span className="font-semibold text-[#0f172a]">
                             {total}
                           </span>{" "}
                           properties · Page {safePage} of {totalPages}
@@ -475,7 +475,7 @@ export function HotelsCityResultsView({
                             type="button"
                             disabled={safePage <= 1}
                             onClick={() => goToPage(safePage - 1)}
-                            className="inline-flex h-9 items-center gap-1 rounded-md border border-[#d5e0dc] bg-white px-3 text-xs font-semibold text-[#0c1210] transition hover:border-[#0745d9]/40 disabled:cursor-not-allowed disabled:opacity-50"
+                            className="inline-flex h-9 items-center gap-1 rounded-md border border-[#e3e9f7] bg-white px-3 text-xs font-semibold text-[#0f172a] transition hover:border-[#0745d9]/40 disabled:cursor-not-allowed disabled:opacity-50"
                           >
                             <ChevronLeft className="h-4 w-4" aria-hidden />
                             Prev
@@ -493,7 +493,7 @@ export function HotelsCityResultsView({
                                   "flex h-9 min-w-9 items-center justify-center rounded-md border text-xs font-semibold transition",
                                   n === safePage
                                     ? "border-[#0745d9] bg-[#0745d9] text-white shadow-sm"
-                                    : "border-[#d5e0dc] bg-white text-[#5a6560] hover:border-[#0745d9]/40 hover:text-[#0745d9]",
+                                    : "border-[#e3e9f7] bg-white text-[#475569] hover:border-[#0745d9]/40 hover:text-[#0745d9]",
                                 )}
                                 aria-label={`Page ${n}`}
                                 aria-current={
@@ -508,7 +508,7 @@ export function HotelsCityResultsView({
                             type="button"
                             disabled={safePage >= totalPages}
                             onClick={() => goToPage(safePage + 1)}
-                            className="inline-flex h-9 items-center gap-1 rounded-md border border-[#d5e0dc] bg-white px-3 text-xs font-semibold text-[#0c1210] transition hover:border-[#0745d9]/40 disabled:cursor-not-allowed disabled:opacity-50"
+                            className="inline-flex h-9 items-center gap-1 rounded-md border border-[#e3e9f7] bg-white px-3 text-xs font-semibold text-[#0f172a] transition hover:border-[#0745d9]/40 disabled:cursor-not-allowed disabled:opacity-50"
                           >
                             Next
                             <ChevronRight className="h-4 w-4" aria-hidden />

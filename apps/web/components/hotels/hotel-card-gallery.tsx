@@ -65,7 +65,7 @@ export function HotelCardGallery({ hotelId, hotelName, images, dealOfDay, classN
   );
 
   const navBtnClass =
-    "absolute top-1/2 z-10 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full bg-white/95 text-[#0c1210] shadow-md transition hover:bg-white";
+    "absolute top-1/2 z-10 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full bg-white/95 text-[#0f172a] shadow-md transition hover:bg-white";
 
   const thumbSlots = [0, 1, 2] as const;
 
@@ -90,7 +90,7 @@ export function HotelCardGallery({ hotelId, hotelName, images, dealOfDay, classN
             onError={() => markFailed(activeSrc)}
           />
         ) : (
-          <div className="flex h-full w-full flex-col items-center justify-center gap-2 bg-[#1a2420] text-white/50">
+          <div className="flex h-full w-full flex-col items-center justify-center gap-2 bg-gradient-to-br from-[#eef3ff] to-[#dbe6ff] text-[#0745d9]/60">
             <Building2 className="h-10 w-10 opacity-60" strokeWidth={1.5} aria-hidden />
             <span className="text-xs font-medium">Photo unavailable</span>
           </div>
@@ -175,7 +175,7 @@ export function HotelCardGallery({ hotelId, hotelName, images, dealOfDay, classN
             disabled={!canSlide}
             className={cn(
               "relative flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded text-[10px] font-semibold text-white transition",
-              canSlide ? "bg-[#1a2420]/85 hover:bg-[#0c1210]" : "cursor-default bg-[#1a2420]/50 text-white/40",
+              canSlide ? "bg-[#1a2420]/85 hover:bg-[#0f172a]" : "cursor-default bg-[#1a2420]/50 text-white/40",
             )}
           >
             {canSlide ? "View All" : `${slideCount} Photo`}

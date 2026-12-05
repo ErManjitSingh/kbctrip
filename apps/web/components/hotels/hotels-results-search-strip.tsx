@@ -314,7 +314,7 @@ export function HotelsResultsSearchStrip({
         <div className="mb-6">
           <h1 className="text-3xl font-black leading-[1.18] tracking-tight text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.6)] sm:text-4xl md:text-[2.75rem]">
             Find the perfect stay<br />
-            <span className="text-amber-400">in {city.name}</span>
+            <span className="text-[#9db9ee]">in {city.name}</span>
           </h1>
           <p className="mt-2 text-sm font-medium text-white/75 drop-shadow-md sm:text-[15px]">
             Comfortable stays. Best prices. Verified hotels.
