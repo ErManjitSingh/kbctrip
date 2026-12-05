@@ -1457,3 +1457,31 @@
 @media (prefers-reduced-motion: reduce) {
   .kbc-bot-float, .kbc-bot-shadow, .kbc-bot-eye, .kbc-bot-smile, .kbc-bot-dot, .kbc-bot-ping { animation: none; }
 }
+
+
+/* Header sign-in: text on desktop, avatar on mobile */
+.login-button .signin-avatar { display: none; }
+@media (max-width: 899px) {
+  .login-button .signin-text { display: none; }
+  .login-button {
+    position: relative;
+    display: inline-grid;
+    place-items: center;
+    flex: none;
+    width: 36px !important;
+    min-width: 36px;
+    max-width: 36px;
+    height: 36px !important;
+    padding: 0 !important;
+    overflow: hidden;
+    border-radius: 999px;
+    background: linear-gradient(145deg, #3d6be8 0%, #0745d9 55%, #0636b0 100%) !important;
+    box-shadow: 0 0 0 1.5px #fff, 0 0 0 3px #c5d4ff, 0 8px 14px -8px rgba(7, 69, 217, 0.7);
+  }
+  .login-button .signin-avatar {
+    display: block;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+  }
+}
