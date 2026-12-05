@@ -804,9 +804,11 @@ export function GlacialStylePackageDetail({
                                   <span>{cab.seats} seater</span>
                                 ) : null}
                                 {cab?.desc ? <span>{cab.desc}</span> : null}
-                                <span className="text-[#0745d9]">
-                                  Private transfer
-                                </span>
+                                {!/private transfer/i.test(cab?.desc ?? "") && (
+                                  <span className="text-[#0745d9]">
+                                    Private transfer
+                                  </span>
+                                )}
                               </div>
                             </div>
                           </div>

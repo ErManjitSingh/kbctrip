@@ -1,3 +1,4 @@
+import { vehicleImageFor } from "@/lib/vehicle-image";
 /**
  * src/lib/uno-package-adapter.ts
  * Map KBC marketplace holiday packages → Unotrips-shaped TourPackage UI models.
@@ -137,7 +138,7 @@ export function cabOptionsFromTour(tour: TourPackage): CabOption[] {
       extra: 0,
       price: 0,
       pop: true,
-      img: tour.galleryImages?.[1] ?? tour.image,
+      img: vehicleImageFor("Sedan", 4),
     },
     {
       id: "suv",
@@ -147,7 +148,7 @@ export function cabOptionsFromTour(tour: TourPackage): CabOption[] {
       extra: 2500,
       price: 2500,
       pop: false,
-      img: tour.galleryImages?.[2] ?? tour.image,
+      img: vehicleImageFor("SUV", 6),
     },
   ];
 }

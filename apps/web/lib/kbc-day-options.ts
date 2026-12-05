@@ -1,3 +1,4 @@
+import { vehicleImageFor } from "@/lib/vehicle-image";
 /**
  * Build Unotrips-shaped day-options / customizer data from a KBC marketplace
  * holiday package — no Unotrips API.
@@ -437,7 +438,7 @@ export function cabOptionsFromDayOptions(data: KbcDayOptionsData): CabOption[] {
       extra: c.upgrade_price ?? 0,
       price: c.price_delta,
       pop: c.is_popular,
-      img: c.image_url ?? undefined,
+      img: vehicleImageFor(c.name, c.seats, c.image_url),
     }));
 }
 
