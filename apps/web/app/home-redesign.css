@@ -3016,8 +3016,10 @@
     margin-top: 0;
     border: 1.5px solid #dbe3f3;
     border-radius: 16px;
-    overflow: hidden;
+    overflow: visible;
   }
+  .kbc-home-v2 .home-search-wrap .search-fields > .search-control:first-child { border-radius: 14px 0 0 14px; }
+  .kbc-home-v2 .home-search-wrap .search-fields > .search-submit:last-child { border-radius: 0 14px 14px 0; }
   .kbc-home-v2 .home-search-wrap .search-control { min-height: 72px; border-right: 1px solid #e6ecf7; }
   .kbc-home-v2 .home-search-wrap .search-control:hover,
   .kbc-home-v2 .home-search-wrap .search-control:focus-within { background: #f1f5ff; }
@@ -3399,3 +3401,10 @@
   .kbc-home-v2 .home-stay-price i { font-size: 19px; }
   .kbc-home-v2 .home-stay-cta { padding: 8px 12px; font-size: 12px; }
 }
+
+/* Search popovers: Done button in Porter blue */
+.kbc-home-v2 .home-search-wrap .popover-done {
+  background: linear-gradient(135deg, #0745d9, #3d6be8);
+  color: #fff;
+}
+.kbc-home-v2 .home-search-wrap .popover-done:hover { background: #0636b0; }
