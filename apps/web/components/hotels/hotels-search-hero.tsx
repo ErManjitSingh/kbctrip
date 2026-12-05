@@ -57,7 +57,7 @@ function SplitDateField({
   const checkOutFmt = formatHotelDateFromIso(checkOutIso);
 
   return (
-    <div className="relative flex min-w-0 flex-1 divide-x divide-[#e8e8e8]">
+    <div className="relative flex min-w-0 flex-[1.5] divide-x divide-[#e8e8e8]">
       <button
         type="button"
         onClick={() => setOpen((v) => (v === "in" ? null : "in"))}
@@ -68,7 +68,7 @@ function SplitDateField({
         <CalendarDays className="mt-0.5 h-4 w-4 shrink-0 text-[#757575]" strokeWidth={1.7} aria-hidden />
         <span className="min-w-0">
           <span className="block text-[11px] font-medium text-[#9E9E9E]">Check-In</span>
-          <span className="mt-0.5 block truncate text-[16px] font-bold leading-tight text-[#212121] sm:text-[17px]">
+          <span className="mt-0.5 block whitespace-nowrap text-[15px] font-bold leading-tight text-[#212121] sm:text-[16px]">
             {checkInFmt.main}
           </span>
           <span className="mt-0.5 block text-[12px] text-[#757575]">{checkInFmt.sub || "Start date"}</span>
@@ -84,7 +84,7 @@ function SplitDateField({
         <CalendarDays className="mt-0.5 h-4 w-4 shrink-0 text-[#757575]" strokeWidth={1.7} aria-hidden />
         <span className="min-w-0">
           <span className="block text-[11px] font-medium text-[#9E9E9E]">Check-Out</span>
-          <span className="mt-0.5 block truncate text-[16px] font-bold leading-tight text-[#212121] sm:text-[17px]">
+          <span className="mt-0.5 block whitespace-nowrap text-[15px] font-bold leading-tight text-[#212121] sm:text-[16px]">
             {checkOutFmt.main}
           </span>
           <span className="mt-0.5 block text-[12px] text-[#757575]">{checkOutFmt.sub || "End date"}</span>
@@ -320,14 +320,22 @@ export function HotelsSearchHero({
   };
 
   return (
-    <section id="hotel-search" className={cn("relative w-full bg-[#0745d9]", className)}>
-      <div className="mx-auto w-full max-w-[1180px] px-3 pb-5 pt-6 sm:px-4 sm:pb-6 sm:pt-8 lg:px-6">
-        <h1 className="text-center text-[22px] font-bold leading-tight tracking-tight text-white sm:text-[28px] lg:text-[32px]">
+    <section id="hotel-search" className={cn("relative w-full overflow-visible bg-[#0636b0]", className)}>
+      <div className="absolute inset-0 overflow-hidden" aria-hidden>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/images/home/lite/hero-desktop.jpg" alt="" className="h-full w-full object-cover opacity-60" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#0745d9]/85 via-[#0745d9]/70 to-[#0636b0]/95" />
+      </div>
+      <div className="relative mx-auto w-full max-w-[1180px] px-3 pb-8 pt-9 sm:px-4 sm:pb-10 sm:pt-12 lg:px-6">
+        <h1 className="text-center text-[26px] font-extrabold leading-tight tracking-tight text-white sm:text-[34px] lg:text-[40px]">
           Same hotel, Cheapest price. Guaranteed!
         </h1>
+        <p className="mx-auto mt-2 max-w-xl text-center text-[14px] text-white/85 sm:text-[16px]">
+          Compare stays across India and book at the lowest price, with free cancellation on most hotels.
+        </p>
 
         <form
-          className="relative z-20 mt-5 overflow-visible rounded-xl bg-white shadow-[0_8px_28px_rgba(0,0,0,0.18)] sm:mt-6"
+          className="relative z-20 mt-5 overflow-visible rounded-2xl bg-white shadow-[0_24px_60px_-18px_rgba(3,20,80,0.55)] ring-4 ring-white/25 sm:mt-7"
           role="search"
           aria-busy={isSearching}
           onSubmit={(e) => {
@@ -367,7 +375,7 @@ export function HotelsSearchHero({
                 onChange={handleDateRangeChange}
               />
               <HotelRoomsGuestsField
-                className="min-w-0 flex-[0.85]"
+                className="min-w-0 flex-[1.05] lg:min-w-[190px]"
                 rooms={rooms}
                 guests={guests}
                 onRoomsChange={setRooms}
@@ -381,7 +389,7 @@ export function HotelsSearchHero({
               <button
                 type="submit"
                 disabled={isSearching}
-                className="flex h-[52px] w-full items-center justify-center rounded-lg bg-[#ef6c00] px-8 text-[15px] font-extrabold uppercase tracking-wide text-white transition hover:bg-[#e65100] disabled:cursor-wait disabled:opacity-80 lg:h-auto lg:min-w-[128px]"
+                className="flex h-[52px] w-full items-center justify-center rounded-xl bg-gradient-to-br from-[#0745d9] to-[#3d6be8] px-8 text-[15px] font-extrabold tracking-wide text-white shadow-[0_10px_22px_-8px_rgba(7,69,217,0.7)] transition hover:from-[#0636b0] hover:to-[#0745d9] disabled:cursor-wait disabled:opacity-80 lg:h-auto lg:min-w-[140px]"
               >
                 {isSearching ? "…" : "Search"}
               </button>

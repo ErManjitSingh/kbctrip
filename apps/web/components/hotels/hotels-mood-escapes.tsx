@@ -9,22 +9,22 @@ const MOODS = [
   {
     title: "Mountains Calling",
     href: hotelResultsHref("manali"),
-    image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=900&q=80",
+    image: "/images/home/lite/dest-manali.jpg",
   },
   {
     title: "Beach Vacations",
     href: hotelResultsHref("goa"),
-    image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900&q=80",
+    image: "/images/home/lite/dest-goa.jpg",
   },
   {
     title: "Weekend Getaways",
     href: hotelResultsHref("shimla"),
-    image: "https://images.unsplash.com/photo-1566073771259-6a850609ee90?w=900&q=80",
+    image: "/images/home/lite/dest-shimla.jpg",
   },
   {
     title: "Wildlife Adventure",
     href: hotelResultsHref("rishikesh"),
-    image: "https://images.unsplash.com/photo-1456926631375-92c8ce872def?w=900&q=80",
+    image: "/images/home/promo/uttarakhand.jpg",
   },
 ] as const;
 
@@ -46,7 +46,7 @@ export function HotelsMoodEscapes() {
             <Link
               key={mood.title}
               href={mood.href}
-              className="group relative h-[200px] overflow-hidden rounded-xl sm:h-[230px]"
+              className="group relative h-[200px] overflow-hidden rounded-2xl sm:h-[230px]"
             >
               <Image
                 src={mood.image}

@@ -13,7 +13,7 @@ function OfferCard({ title, subtitle, href, image, badge }: Omit<ExclusiveOffer,
   return (
     <Link
       href={href}
-      className="group relative flex h-[180px] w-full overflow-hidden rounded-xl border border-[#e8e8e8] shadow-[0_4px_16px_rgba(0,0,0,0.08)] sm:h-[200px]"
+      className="group relative flex h-[180px] w-full overflow-hidden rounded-2xl border border-[#e3e9f7] shadow-[0_10px_28px_-14px_rgba(7,69,217,0.35)] sm:h-[200px]"
     >
       <Image
         src={image}
@@ -25,7 +25,7 @@ function OfferCard({ title, subtitle, href, image, badge }: Omit<ExclusiveOffer,
       />
       <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/35 to-transparent" />
       <div className="absolute inset-0 flex flex-col justify-between p-4 text-white">
-        <span className="w-fit rounded bg-[#ef6c00] px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide">
+        <span className="w-fit rounded-full bg-[#0745d9] px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide">
           {badge}
         </span>
         <div>
@@ -45,7 +45,7 @@ export function HotelsExclusiveOffers({ offers }: { offers: ExclusiveOffer[] }) 
   if (offers.length === 0) return null;
 
   return (
-    <section className="bg-[#f5f7fa] py-8 sm:py-10">
+    <section className="bg-[#f4f7ff] py-8 sm:py-10">
       <div className="mx-auto w-full max-w-[1180px] px-3 sm:px-4 lg:px-6">
         <div className="relative">
           <Swiper
