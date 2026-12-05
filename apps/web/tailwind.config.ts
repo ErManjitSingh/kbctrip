@@ -14,12 +14,12 @@ const config: Config = {
     extend: {
       colors: {
         /** KBC Trip teal — CTAs, links, focus (distinct from Unotrips orange) */
-        primary: "#0f766e",
+        primary: "#0745d9",
         /** Cool supporting accent */
-        accent: "#134e4a",
-        surface: "#f0f4f3",
+        accent: "#0636b0",
+        surface: "#f4f7ff",
         ink: "#0f172a",
-        success: "#16A34A",
+        success: "#0745d9",
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",

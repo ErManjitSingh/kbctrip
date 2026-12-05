@@ -335,7 +335,7 @@ export function GlacialStylePackageDetail({
     setImageIndex((next + heroImages.length) % heroImages.length);
 
   return (
-    <main className="min-h-screen bg-[#f6f7f9] pb-28 pt-0 text-[#172033] md:pt-[92px] xl:pb-16">
+    <main className="min-h-screen bg-[#f4f7ff] pb-28 pt-0 text-[#172033] md:pt-3 xl:pb-16">
       <section className="relative z-30 hidden pb-2.5 pt-2 sm:block">
         <div className="mx-auto w-full max-w-[1240px] px-4 lg:px-0">
           <div className="flex flex-wrap items-stretch overflow-visible rounded-b-2xl rounded-t-none border border-[#e4e8ee] bg-white shadow-[0_10px_30px_-22px_rgba(15,23,42,0.35)]">
@@ -440,7 +440,7 @@ export function GlacialStylePackageDetail({
         </nav>
         <div className="grid gap-5 xl:grid-cols-[minmax(0,1fr)_400px]">
           <div className="min-w-0 space-y-5">
-            <section className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
+            <section className="overflow-hidden rounded-2xl border border-[#e3e9f7] bg-white shadow-[0_14px_30px_-22px_rgba(6,26,77,0.35)]">
               <div className="grid gap-3 p-4 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-end sm:gap-6 sm:px-5 sm:py-4">
                 <div className="min-w-0">
                   <div className="flex flex-wrap items-center gap-2">
@@ -454,7 +454,7 @@ export function GlacialStylePackageDetail({
                       Curated holiday package
                     </span>
                   </div>
-                  <h1 className="mt-2 text-2xl font-extrabold leading-tight tracking-[-0.035em] text-[#162034] sm:text-[1.8rem]">
+                  <h1 className="mt-2 text-2xl font-extrabold leading-tight tracking-[-0.035em] text-[#162034] sm:text-[1.8rem] sm:text-[1.95rem]">
                     {packageTitle}
                   </h1>
                 </div>
@@ -485,7 +485,7 @@ export function GlacialStylePackageDetail({
                   )}
                 </div>
               </div>
-              <div className="relative aspect-[1.48/1] overflow-hidden bg-slate-200 sm:aspect-[2.75/1]">
+              <div className="relative aspect-[1.48/1] overflow-hidden bg-slate-200 sm:aspect-[2.25/1]">
                 {heroImage && (
                   <Image
                     src={heroImage}
@@ -500,17 +500,17 @@ export function GlacialStylePackageDetail({
                 <button
                   type="button"
                   onClick={onViewBrochure}
-                  className="absolute right-3 top-3 rounded-full bg-white/95 px-3 py-2 text-xs font-bold text-slate-800 shadow-sm transition hover:-translate-y-0.5 hover:bg-[#eef3ff] hover:text-primary sm:right-4 sm:top-4"
+                  className="absolute right-3 top-3 rounded-full bg-white/95 px-3 py-2 text-xs font-bold text-slate-800 shadow-[0_14px_30px_-22px_rgba(6,26,77,0.35)] transition hover:-translate-y-0.5 hover:bg-[#eef3ff] hover:text-primary sm:right-4 sm:top-4"
                 >
                   <BookOpen className="mr-1.5 inline h-3.5 w-3.5" />
                   View Trip Brochure
                 </button>
-                <div className="absolute inset-x-0 bottom-0 flex items-end justify-between bg-gradient-to-t from-black/75 via-black/15 to-transparent p-4 text-white">
-                  <span className="flex max-w-[78%] items-center gap-2 rounded-lg bg-black/55 px-3 py-2 text-[11px] font-semibold sm:max-w-[80%]">
+                <div className="absolute inset-x-0 bottom-0 flex items-end justify-between bg-gradient-to-t from-[#041646]/80 via-[#041646]/10 to-transparent p-5 text-white">
+                  <span className="flex max-w-[78%] items-center gap-2 rounded-full border border-white/30 bg-white/15 px-4 py-2 text-xs font-semibold backdrop-blur-md sm:max-w-[80%]">
                     <MapPin className="h-4 w-4" />
                     {tour.location || "Himachal Pradesh, India"}
                   </span>
-                  <span className="rounded bg-black/55 px-3 py-2 text-[11px] font-bold">
+                  <span className="rounded-full border border-white/30 bg-white/15 px-3.5 py-2 text-xs font-bold backdrop-blur-md">
                     {imageIndex + 1} / {heroImages.length}
                   </span>
                 </div>
@@ -545,7 +545,7 @@ export function GlacialStylePackageDetail({
                   <button
                     type="button"
                     onClick={() => setDateOpen(true)}
-                    className="flex min-h-14 w-full items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-3 text-left"
+                    className="flex min-h-14 w-full items-center gap-2 rounded-2xl border border-[#e3e9f7] bg-slate-50 px-3 text-left"
                   >
                     <CalendarDays className="h-4 w-4 shrink-0 text-primary" />
                     <span className="min-w-0">
@@ -573,7 +573,7 @@ export function GlacialStylePackageDetail({
               <p className="mt-3 flex items-center gap-1.5 text-[11px] font-medium text-[#0745d9]"><ShieldCheck className="h-4 w-4" /> Free date changes before confirmation</p>
             </section>
 
-            <section className="grid grid-cols-2 gap-2 rounded-xl border border-slate-200 bg-white p-3 shadow-sm sm:gap-3 sm:px-5 sm:py-4 lg:grid-cols-4">
+            <section className="grid grid-cols-2 gap-2 rounded-2xl border border-[#e3e9f7] bg-white p-3 shadow-[0_14px_30px_-22px_rgba(6,26,77,0.35)] sm:gap-3 sm:px-5 sm:py-4 lg:grid-cols-4">
               {inclusions.map(({ Icon, text, sub }) => (
                 <div
                   key={text}
@@ -588,7 +588,7 @@ export function GlacialStylePackageDetail({
               ))}
             </section>
 
-            <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+            <section className="rounded-2xl border border-[#e3e9f7] bg-white p-5 shadow-[0_14px_30px_-22px_rgba(6,26,77,0.35)]">
               <h2 className="mb-4 text-sm font-extrabold">
                 <span className="mr-2 text-primary">✦</span>Package Highlights
               </h2>
@@ -633,7 +633,7 @@ export function GlacialStylePackageDetail({
                 <div className="absolute inset-0 z-20 grid place-items-start overflow-hidden bg-white pt-11 sm:pt-14">
                   <div className="absolute inset-0 bg-[radial-gradient(circle_at_15%_20%,rgba(255,122,0,0.16),transparent_34%),radial-gradient(circle_at_85%_80%,rgba(7, 69, 217,0.13),transparent_36%)]" />
                   <div className="relative flex w-full max-w-md justify-self-center flex-col items-center px-6 text-center">
-                    <div className="relative grid h-16 w-16 place-items-center rounded-[22px] bg-gradient-to-br from-[#fff3e8] to-[#fff9f4] shadow-[0_14px_32px_rgba(255,107,0,0.18)]">
+                    <div className="relative grid h-16 w-16 place-items-center rounded-[22px] bg-gradient-to-br from-[#eef3ff] to-[#f5f8ff] shadow-[0_14px_32px_rgba(255,107,0,0.18)]">
                       <Plane className="h-9 w-9 animate-[bounce_1.7s_ease-in-out_infinite] text-primary" />
                       <span className="absolute -bottom-2 h-2 w-9 rounded-full bg-primary/15 blur-sm" />
                     </div>
@@ -651,7 +651,7 @@ export function GlacialStylePackageDetail({
                       {["Route", "Stays", "Transfers"].map((step, index) => (
                         <div
                           key={step}
-                          className="rounded-xl border border-slate-100 bg-white px-2 py-3 shadow-sm"
+                          className="rounded-xl border border-slate-100 bg-white px-2 py-3 shadow-[0_14px_30px_-22px_rgba(6,26,77,0.35)]"
                         >
                           <span className="mx-auto grid h-6 w-6 place-items-center rounded-full bg-primary text-[10px] font-extrabold text-white">
                             0{index + 1}
@@ -682,13 +682,13 @@ export function GlacialStylePackageDetail({
                       transfers and memorable experiences.
                     </p>
                   </div>
-                  <div className="rounded-2xl bg-[#FFF8F2] px-4 py-3 text-right">
+                  <div className="rounded-2xl bg-[#f2f6ff] px-4 py-3 text-right">
                     <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#98A2B3]">
                       Your escape
                     </p>
                     <p className="mt-1 text-sm font-extrabold text-[#172033]">
                       {itinerary.length} days{" "}
-                      <span className="mx-1 text-[#FFB27A]">·</span> curated
+                      <span className="mx-1 text-[#9db9ee]">·</span> curated
                     </p>
                   </div>
                 </div>
@@ -740,8 +740,8 @@ export function GlacialStylePackageDetail({
                         key={item.day}
                         className="relative pl-8 sm:pl-10"
                       >
-                        <div className="absolute bottom-[-32px] left-[10px] top-8 w-px bg-gradient-to-b from-[#FF6B00] via-slate-200 to-transparent sm:left-[13px]" />
-                        <div className="absolute left-0 top-0 grid h-6 w-6 place-items-center rounded-full bg-primary shadow-[0_0_0_5px_#FFF3EB] sm:h-7 sm:w-7">
+                        <div className="absolute bottom-[-32px] left-[10px] top-8 w-px bg-gradient-to-b from-[#0745d9] via-slate-200 to-transparent sm:left-[13px]" />
+                        <div className="absolute left-0 top-0 grid h-6 w-6 place-items-center rounded-full bg-primary shadow-[0_0_0_5px_#eef3ff] sm:h-7 sm:w-7">
                           <span className="text-[10px] font-extrabold text-white">
                             {String(index + 1).padStart(2, "0")}
                           </span>
@@ -752,7 +752,7 @@ export function GlacialStylePackageDetail({
                               <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-primary">
                                 Day {item.day}
                               </span>
-                              <span className="h-1 w-1 rounded-full bg-[#FFB27A]" />
+                              <span className="h-1 w-1 rounded-full bg-[#9db9ee]" />
                               <span className="text-[10px] font-medium uppercase tracking-[0.12em] text-slate-400">
                                 On the itinerary
                               </span>
@@ -762,11 +762,11 @@ export function GlacialStylePackageDetail({
                             </h3>
                           </div>
                           {initialDate && (
-                            <div className="rounded-full border border-slate-100 bg-white px-3 py-1.5 text-[11px] font-semibold text-slate-500 shadow-sm">
+                            <div className="rounded-full border border-slate-100 bg-white px-3 py-1.5 text-[11px] font-semibold text-slate-500 shadow-[0_14px_30px_-22px_rgba(6,26,77,0.35)]">
                               {travelDate(initialDate)}
                             </div>
                           )}
-                          <div className="flex items-center gap-2 rounded-xl border border-slate-100 bg-white px-3 py-2 text-slate-500 shadow-sm">
+                          <div className="flex items-center gap-2 rounded-xl border border-slate-100 bg-white px-3 py-2 text-slate-500 shadow-[0_14px_30px_-22px_rgba(6,26,77,0.35)]">
                             <Car className="h-4 w-4 text-[#344054]" />
                             <div>
                               <p className="text-xs font-bold text-[#344054]">
@@ -778,7 +778,7 @@ export function GlacialStylePackageDetail({
                         </header>
                         <div className="mt-5 grid gap-2 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-4">
                           <div className="flex min-w-0 items-center gap-4 rounded-2xl bg-[#F8FAFC] p-3">
-                            <div className="relative grid h-16 w-44 shrink-0 place-items-center overflow-hidden rounded-xl bg-white text-primary shadow-sm">
+                            <div className="relative grid h-16 w-44 shrink-0 place-items-center overflow-hidden rounded-xl bg-white text-primary shadow-[0_14px_30px_-22px_rgba(6,26,77,0.35)]">
                               {cab?.img ? (
                                 <Image
                                   src={cab.img}
@@ -843,7 +843,7 @@ export function GlacialStylePackageDetail({
                                   [item.day]: !current[item.day],
                                 }))
                               }
-                              className="mt-2 text-xs font-bold text-primary transition hover:text-[#D94F00]"
+                              className="mt-2 text-xs font-bold text-primary transition hover:text-[#0636b0]"
                             >
                               {expandedDays[item.day]
                                 ? "Show less"
@@ -853,7 +853,7 @@ export function GlacialStylePackageDetail({
                           )}
                         </div>
                         {dayHotel && (
-                          <div className="mt-5 rounded-2xl border border-[#F2F4F7] bg-gradient-to-br from-[#FFFDFC] to-[#FFF8F2] p-3 sm:p-4">
+                          <div className="mt-5 rounded-2xl border border-[#F2F4F7] bg-gradient-to-br from-[#fbfdff] to-[#f2f6ff] p-3 sm:p-4">
                             <div className="flex flex-col gap-4 sm:flex-row sm:gap-5">
                               <div className="w-full shrink-0 sm:w-56">
                                 <div className="relative h-48 w-full overflow-hidden rounded-xl bg-slate-100 sm:h-36">
@@ -1047,13 +1047,13 @@ export function GlacialStylePackageDetail({
 
           <aside className="hidden w-full min-w-0 xl:sticky xl:top-[106px] xl:block xl:h-fit">
             <section className="overflow-hidden rounded-[12px] border border-[#D0D5DD] bg-white px-3 py-3 shadow-[0_10px_35px_rgba(16,24,40,.08)] sm:px-4 sm:py-4">
-              <div className="flex h-9 items-center overflow-hidden rounded-[12px] bg-[#f0fdfa] px-3 text-[10px] font-semibold text-[#FF5A00] sm:text-[11px]">
+              <div className="flex h-9 items-center overflow-hidden rounded-[12px] bg-[#eef3ff] px-3 text-[10px] font-semibold text-[#0745d9] sm:text-[11px]">
                 <span
                   key={noticeIndex}
                   className="flex items-center gap-2 animate-[notice-slide_500ms_ease-out]"
                 >
                   {noticeIndex !== 2 && (
-                    <span className="grid h-6 w-6 place-items-center rounded-[7px] bg-[#FF6B00] text-sm font-bold text-white">
+                    <span className="grid h-6 w-6 place-items-center rounded-[7px] bg-[#0745d9] text-sm font-bold text-white">
                       ϟ
                     </span>
                   )}
@@ -1071,7 +1071,7 @@ export function GlacialStylePackageDetail({
                     <p className="text-[11px] font-semibold uppercase tracking-wide text-[#667085]">
                       Package price
                     </p>
-                    <p className="mt-0.5 text-[2rem] font-extrabold leading-none tracking-tight text-[#FF5A00]">
+                    <p className="mt-0.5 text-[2rem] font-extrabold leading-none tracking-tight text-[#0745d9]">
                       ₹{formatMoney(totalPrice)}
                     </p>
                     <p className="mt-1.5 text-[11px] text-[#667085]">
@@ -1117,7 +1117,7 @@ export function GlacialStylePackageDetail({
                     <p className="text-[11px] font-semibold uppercase tracking-wide text-[#667085]">
                       Starts from
                     </p>
-                    <p className="mt-0.5 text-[2rem] font-extrabold leading-none tracking-tight text-[#FF5A00]">
+                    <p className="mt-0.5 text-[2rem] font-extrabold leading-none tracking-tight text-[#0745d9]">
                       ₹{formatMoney(Math.round(tour.priceINR / 2))}
                       <span className="ml-1 text-sm font-bold text-[#667085]">/Person</span>
                     </p>
@@ -1138,7 +1138,7 @@ export function GlacialStylePackageDetail({
                     <p className="text-[11px] font-semibold uppercase tracking-wide text-[#667085]">
                       Starts from
                     </p>
-                    <p className="mt-0.5 text-[2rem] font-extrabold leading-none tracking-tight text-[#FF5A00]">
+                    <p className="mt-0.5 text-[2rem] font-extrabold leading-none tracking-tight text-[#0745d9]">
                       ₹{formatMoney(Math.round(tour.priceINR / 2))}
                       <span className="ml-1 text-sm font-bold text-[#667085]">/Person</span>
                     </p>
@@ -1173,7 +1173,7 @@ export function GlacialStylePackageDetail({
 
               <div className="flex items-center gap-2 border-b border-[#F2F4F7] py-3">
                 <div className="flex w-[42%] shrink-0 items-center gap-2">
-                  <CalendarDays className="h-7 w-7 shrink-0 text-[#FF5A00]" />
+                  <CalendarDays className="h-7 w-7 shrink-0 text-[#0745d9]" />
                   <div className="min-w-0">
                     <p className="whitespace-nowrap text-sm font-bold text-[#172033]">
                       {tour.durationNights} Nights / {tour.durationDays} Days
@@ -1208,28 +1208,28 @@ export function GlacialStylePackageDetail({
               <div className="mt-5 grid grid-cols-2 gap-4">
                 <button
                   onClick={onEnquire}
-                  className="h-14 rounded-xl border border-[#FF5A00] bg-white text-base font-bold text-[#FF5A00] transition hover:bg-[#f0fdfa]"
+                  className="h-14 rounded-xl border border-[#0745d9] bg-white text-base font-bold text-[#0745d9] transition hover:bg-[#eef3ff]"
                 >
                   Enquire Now
                 </button>
                 <button
                   onClick={onBook}
-                  className="h-14 rounded-xl bg-gradient-to-r from-[#0745d9] to-[#FF5A00] text-base font-bold text-white shadow-[0_10px_22px_rgba(255,107,0,.2)] transition hover:-translate-y-0.5"
+                  className="h-14 rounded-xl bg-gradient-to-r from-[#0636b0] via-[#0745d9] to-[#2f66ee] text-base font-bold text-white shadow-[0_10px_22px_rgba(7,69,217,.35)] transition hover:-translate-y-0.5"
                 >
                   Book Now
                 </button>
               </div>
               <div className="mt-3 grid grid-cols-3 gap-2">
-                <div className="flex items-center justify-center gap-1 rounded-xl bg-[#FFFBF8] px-1.5 py-2 text-[9px] whitespace-nowrap text-[#344054]">
-                  <ShieldCheck className="h-5 w-5 shrink-0 text-[#FF5A00]" />
+                <div className="flex items-center justify-center gap-1 rounded-xl bg-[#f7faff] px-1.5 py-2 text-[9px] whitespace-nowrap text-[#344054]">
+                  <ShieldCheck className="h-5 w-5 shrink-0 text-[#0745d9]" />
                   <span>Best Price</span>
                 </div>
-                <div className="flex items-center justify-center gap-1 rounded-xl bg-[#FFFBF8] px-1.5 py-2 text-[9px] whitespace-nowrap text-[#344054]">
-                  <Headphones className="h-5 w-5 shrink-0 text-[#FF5A00]" />
+                <div className="flex items-center justify-center gap-1 rounded-xl bg-[#f7faff] px-1.5 py-2 text-[9px] whitespace-nowrap text-[#344054]">
+                  <Headphones className="h-5 w-5 shrink-0 text-[#0745d9]" />
                   <span>24×7 Support</span>
                 </div>
-                <div className="flex items-center justify-center gap-1 rounded-xl bg-[#FFFBF8] px-1.5 py-2 text-[9px] whitespace-nowrap text-[#344054]">
-                  <CircleCheck className="h-5 w-5 shrink-0 text-[#FF5A00]" />
+                <div className="flex items-center justify-center gap-1 rounded-xl bg-[#f7faff] px-1.5 py-2 text-[9px] whitespace-nowrap text-[#344054]">
+                  <CircleCheck className="h-5 w-5 shrink-0 text-[#0745d9]" />
                   <span>Secure Payments</span>
                 </div>
               </div>
@@ -1250,7 +1250,7 @@ export function GlacialStylePackageDetail({
           <button
             type="button"
             onClick={onBook}
-            className="flex h-12 shrink-0 items-center gap-2 rounded-xl bg-gradient-to-r from-[#0745d9] to-[#0745d9] px-5 text-sm font-extrabold text-white shadow-[0_8px_18px_-8px_rgba(7, 69, 217,0.75)] active:scale-[0.98]"
+            className="flex h-12 shrink-0 items-center gap-2 rounded-xl bg-gradient-to-r from-[#0745d9] to-[#2f66ee] px-5 text-sm font-extrabold text-white shadow-[0_8px_18px_-8px_rgba(7, 69, 217,0.75)] active:scale-[0.98]"
           >
             Book this trip <ChevronRight className="h-4 w-4" />
           </button>

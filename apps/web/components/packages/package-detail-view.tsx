@@ -205,8 +205,8 @@ function ItinerarySetupLoader({ tour }: { tour: TourPackage }) {
             <div className="mt-10 grid w-full max-w-3xl gap-3 sm:grid-cols-3">
               {stops.map((stop, index) => (
                 <div key={stop} className="relative overflow-hidden rounded-2xl border border-white/15 bg-white/[0.08] px-4 py-5 text-left backdrop-blur-sm">
-                  <div className="absolute inset-x-0 bottom-0 h-1 bg-white/10"><span className="block h-full bg-[#ff8a32] animate-[loader_1.9s_ease-in-out_infinite]" style={{ animationDelay: `${index * 180}ms` }} /></div>
-                  <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#ff8a32] text-xs font-extrabold text-white">0{index + 1}</span>
+                  <div className="absolute inset-x-0 bottom-0 h-1 bg-white/10"><span className="block h-full bg-[#3d6be8] animate-[loader_1.9s_ease-in-out_infinite]" style={{ animationDelay: `${index * 180}ms` }} /></div>
+                  <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#3d6be8] text-xs font-extrabold text-white">0{index + 1}</span>
                   <p className="mt-3 text-sm font-bold">{stop}</p>
                   <p className="mt-1 text-xs text-white/60">Please hold on a moment</p>
                 </div>

@@ -1434,3 +1434,7 @@
     display: none;
   }
 }
+
+/* Sign in buttons — Porter blue on every page */
+.login-button, .auth-chip { background: #0745d9 !important; color: #fff !important; }
+.login-button:hover, .auth-chip:hover { background: #0636b0 !important; }
