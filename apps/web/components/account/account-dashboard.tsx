@@ -238,7 +238,7 @@ function StatCard({
 }) {
   const className = cn(
     "group relative w-full overflow-hidden rounded-2xl border bg-white/90 p-5 text-left shadow-[0_8px_30px_rgba(15,23,42,0.06)] backdrop-blur-sm transition duration-300",
-    active ? "border-[#2196F3]/40 ring-2 ring-[#2196F3]/20" : "border-white/80 hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(33,150,243,0.12)]",
+    active ? "border-[#0745d9]/40 ring-2 ring-[#0745d9]/20" : "border-white/80 hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(7, 69, 217,0.12)]",
   );
   const inner = (
     <>
@@ -455,7 +455,7 @@ function BookingCard({
           </>
         ) : (
           <div className="flex h-full items-center justify-center bg-gradient-to-br from-[#E3F2FD] to-[#BBDEFB]">
-            <Hotel className="h-8 w-8 text-[#1976D2]/40" aria-hidden />
+            <Hotel className="h-8 w-8 text-[#0636b0]/40" aria-hidden />
           </div>
         )}
         <span
@@ -474,7 +474,7 @@ function BookingCard({
         {/* Top: name + price */}
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
-            <h3 className="truncate text-[15px] font-bold text-[#212121] transition-colors group-hover:text-[#1565C0]">
+            <h3 className="truncate text-[15px] font-bold text-[#212121] transition-colors group-hover:text-[#0636b0]">
               {booking.hotel_name}
             </h3>
             <p className="mt-0.5 flex items-center gap-1 text-[12px] text-[#757575]">
@@ -526,7 +526,7 @@ function BookingCard({
             ) : null}
             <Link
               href={hotelPath}
-              className="inline-flex items-center gap-1 rounded-md bg-[#2196F3] px-3 py-1.5 text-[11px] font-bold text-white transition hover:bg-[#1976D2]"
+              className="inline-flex items-center gap-1 rounded-md bg-[#0745d9] px-3 py-1.5 text-[11px] font-bold text-white transition hover:bg-[#0636b0]"
             >
               View hotel
               <ChevronRight className="h-3 w-3" aria-hidden />
@@ -694,7 +694,7 @@ export function AccountDashboard({ onLogout, initialTab = "bookings" }: AccountD
         <p className="text-sm font-medium text-red-700">{loadError}</p>
         <Button
           type="button"
-          className="mt-5 rounded-full bg-[#2196F3] px-6 hover:bg-[#1976D2]"
+          className="mt-5 rounded-full bg-[#0745d9] px-6 hover:bg-[#0636b0]"
           onClick={() => void loadDashboard()}
         >
           Try again
@@ -854,7 +854,7 @@ export function AccountDashboard({ onLogout, initialTab = "bookings" }: AccountD
         {/* Stats — single compact strip */}
         <div className="grid grid-cols-2 overflow-hidden rounded-2xl border border-[#e8e8e8] bg-white shadow-sm sm:grid-cols-4">
           {[
-            { label: "Trips", value: confirmedBookings.length, color: "text-[#2196F3]", bg: "bg-[#E3F2FD]", icon: Plane },
+            { label: "Trips", value: confirmedBookings.length, color: "text-[#0745d9]", bg: "bg-[#E3F2FD]", icon: Plane },
             { label: "Upcoming", value: upcomingCount, color: "text-emerald-700", bg: "bg-emerald-50", icon: TrendingUp },
             { label: "Pending", value: incompleteCount, color: "text-[#E65100]", bg: "bg-[#FFF3E0]", icon: AlertTriangle },
             { label: "Spent", value: confirmedBookings.length ? formatMoney(totalSpent, confirmedBookings[0]?.currency ?? "INR") : "—", color: "text-[#7B1FA2]", bg: "bg-purple-50", icon: Wallet },
@@ -1032,7 +1032,7 @@ export function AccountDashboard({ onLogout, initialTab = "bookings" }: AccountD
               ) : (
                 <div className="grid gap-3 sm:grid-cols-2">
                   {[
-                    { icon: Mail,  label: "Email",  value: displayUser.email, iconBg: "bg-[#E3F2FD]", iconColor: "text-[#1976D2]" },
+                    { icon: Mail,  label: "Email",  value: displayUser.email, iconBg: "bg-[#E3F2FD]", iconColor: "text-[#0636b0]" },
                     { icon: Phone, label: "Phone",  value: displayUser.phone ? `+91 ${displayUser.phone}` : "Not added", iconBg: "bg-[#FFF3E0]", iconColor: "text-[#E65100]" },
                   ].map((item) => (
                     <div key={item.label} className="flex gap-3 rounded-xl border border-[#f0f0f0] bg-[#fafafa] p-4">

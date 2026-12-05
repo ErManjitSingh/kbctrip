@@ -25,6 +25,7 @@ import {
   formatPrice,
   listHolidayPackages,
   listProperties,
+  resolveMediaUrl,
   type MarketplaceHolidayPackage,
   type MarketplaceProperty,
 } from '@/lib/booking-api';
@@ -35,10 +36,11 @@ import { packageCoverUrls } from '@/lib/package-cover';
 function photoOf(urls: string[] | undefined, fallback: string) {
   const first = urls?.find(Boolean);
   if (!first) return fallback;
-  if (first.includes('images.unsplash.com')) {
-    return first.replace(/([?&])w=\d+/, '$1w=800').replace(/([?&])q=\d+/, '$1q=70');
+  const resolved = resolveMediaUrl(first) || first;
+  if (resolved.includes('images.unsplash.com')) {
+    return resolved.replace(/([?&])w=\d+/, '$1w=800').replace(/([?&])q=\d+/, '$1q=70');
   }
-  return first;
+  return resolved;
 }
 
 function clip(text: string | null | undefined, max = 88) {

@@ -1827,7 +1827,7 @@ function DocumentsStep({
           </p>
         </div>
         <div className="flex max-w-xs items-center gap-2 rounded-xl border border-blue-100 bg-blue-50 px-3 py-2 text-xs leading-5 text-[#566478]">
-          <ShieldCheck className="h-5 w-5 shrink-0 text-blue-600" />
+          <ShieldCheck className="h-5 w-5 shrink-0 text-[#0745d9]" />
           <span>
             <strong className="block text-[#35445a]">
               Your data is safe with us
@@ -2136,7 +2136,7 @@ function VerificationStep({
       </div>
       <div className="mt-4 rounded-xl border border-blue-100 bg-blue-50 px-4 py-3 text-xs leading-5 text-blue-950">
         <strong className="flex items-center gap-2">
-          <span className="grid h-6 w-6 place-items-center rounded-full bg-white text-blue-600">
+          <span className="grid h-6 w-6 place-items-center rounded-full bg-white text-[#0745d9]">
             i
           </span>{" "}
           What happens next?

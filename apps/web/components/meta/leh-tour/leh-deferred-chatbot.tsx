@@ -47,7 +47,7 @@ export function LehDeferredChatbot() {
       destination="Leh Ladakh"
       chatTitle="Leh Ladakh Tour Expert"
       leadName="Leh Chatbot Lead"
-      greeting="Hello 👋 Welcome to Uno Trips Leh Ladakh tours. Let’s find your perfect route."
+      greeting="Hello 👋 Welcome to KBC Trip Leh Ladakh tours. Let’s find your perfect route."
       questions={[
         {
           id: "route",

@@ -40,7 +40,7 @@ function ActivityCard({ activity }: { activity: PackageItineraryActivity }) {
     <article className="overflow-hidden rounded-lg border border-[#e8e8e8] bg-white shadow-sm">
       <div className="flex items-center justify-between gap-2 border-b border-[#f0f0f0] bg-[#fafafa] px-3 py-2 sm:px-4">
         <div className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-wide text-[#424242]">
-          <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#E3F2FD] text-[#1976D2]">
+          <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#E3F2FD] text-[#0636b0]">
             <ActivityIcon kind={activity.kind} />
           </span>
           <span>{label}</span>
@@ -121,7 +121,7 @@ function ActivityCard({ activity }: { activity: PackageItineraryActivity }) {
       </div>
 
       {activity.kind === "transfer" ? (
-        <div className="border-t border-[#E3F2FD] bg-[#E3F2FD]/40 px-3 py-2 text-[11px] text-[#1565C0] sm:px-4">
+        <div className="border-t border-[#E3F2FD] bg-[#E3F2FD]/40 px-3 py-2 text-[11px] text-[#0636b0] sm:px-4">
           There are more ways to reach your destination —{" "}
           <button type="button" className="font-semibold underline">
             VIEW TRANSPORT OPTION(S)
@@ -210,7 +210,7 @@ export function PackageDayItinerary({ plan, className }: PackageDayItineraryProp
             className={cn(
               "flex-1 border-b-2 px-3 py-3 text-center text-[11px] font-bold tracking-wide sm:text-xs",
               tab === t.id
-                ? "border-[#1976D2] text-[#1976D2]"
+                ? "border-[#0636b0] text-[#0636b0]"
                 : "border-transparent text-[#757575] hover:text-[#424242]",
             )}
           >
@@ -297,20 +297,20 @@ export function PackageDayItinerary({ plan, className }: PackageDayItineraryProp
           <h3 className="text-sm font-bold text-[#212121]">Package summary</h3>
           <ul className="mt-3 grid gap-2 sm:grid-cols-2">
             <li className="rounded-lg border border-[#eee] bg-[#fafafa] px-3 py-2 text-xs">
-              <span className="font-bold text-[#1976D2]">{plan.totals.days}</span> days plan
+              <span className="font-bold text-[#0636b0]">{plan.totals.days}</span> days plan
             </li>
             <li className="rounded-lg border border-[#eee] bg-[#fafafa] px-3 py-2 text-xs">
-              <span className="font-bold text-[#1976D2]">{plan.totals.transfers}</span> transfers
+              <span className="font-bold text-[#0636b0]">{plan.totals.transfers}</span> transfers
             </li>
             <li className="rounded-lg border border-[#eee] bg-[#fafafa] px-3 py-2 text-xs">
-              <span className="font-bold text-[#1976D2]">{plan.totals.hotels}</span> hotel stays
+              <span className="font-bold text-[#0636b0]">{plan.totals.hotels}</span> hotel stays
             </li>
             <li className="rounded-lg border border-[#eee] bg-[#fafafa] px-3 py-2 text-xs">
-              <span className="font-bold text-[#1976D2]">{plan.totals.activities}</span>{" "}
+              <span className="font-bold text-[#0636b0]">{plan.totals.activities}</span>{" "}
               sightseeing blocks
             </li>
             <li className="rounded-lg border border-[#eee] bg-[#fafafa] px-3 py-2 text-xs sm:col-span-2">
-              <span className="font-bold text-[#1976D2]">{plan.totals.meals}</span> meals included
+              <span className="font-bold text-[#0636b0]">{plan.totals.meals}</span> meals included
               across the trip
             </li>
           </ul>

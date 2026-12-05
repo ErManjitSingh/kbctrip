@@ -18,11 +18,11 @@ export function HimachalThankYouConversion() {
     if (fired.current) return;
     if (typeof window === "undefined" || typeof window.gtag !== "function") return;
 
-    const already = sessionStorage.getItem("uno_hs_conversion_fired");
+    const already = sessionStorage.getItem("kbc_hs_conversion_fired");
     if (already === "1") return;
 
     fired.current = true;
-    sessionStorage.setItem("uno_hs_conversion_fired", "1");
+    sessionStorage.setItem("kbc_hs_conversion_fired", "1");
 
     const user_data = readStashedHimachalConversionUserData();
     const payload: Record<string, unknown> = {

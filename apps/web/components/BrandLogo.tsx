@@ -16,20 +16,23 @@ const sizes = {
   lg: { box: 42, type: 22, gap: 12 },
 } as const;
 
-/** Ink plate + white K + teal rule. Footer inverts plate. */
+/** Pin-K mark: blue plate, white location pin with a K, ground shadow. Footer inverts plate. */
 function LogoMark({ tone }: { tone: 'ink' | 'light' }) {
-  const plate = tone === 'light' ? '#ffffff' : '#0c1210';
-  const letter = tone === 'light' ? '#0c1210' : '#ffffff';
-  const rule = tone === 'light' ? '#2dd4bf' : '#0f766e';
+  const plate = tone === 'light' ? '#ffffff' : '#0745d9';
+  const pin = tone === 'light' ? '#0745d9' : '#ffffff';
+  const letter = tone === 'light' ? '#ffffff' : '#0745d9';
+  const shadow = tone === 'light' ? '#0745d9' : '#ffffff';
 
   return (
-    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
-      <rect width="40" height="40" rx="9" fill={plate} />
+    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+      <rect width="100" height="100" rx="28" fill={plate} />
+      <ellipse cx="50" cy="80" rx="21" ry="5.5" fill={shadow} opacity="0.45" />
+      <path d="M50 14c-14 0-25 11-25 25 0 18 25 38 25 38s25-20 25-38c0-14-11-25-25-25z" fill={pin} />
       <path
+        transform="translate(26.4 16.8) scale(1.15)"
         fill={letter}
         d="M10.5 8h5.4v8.6L24.2 8h5.8L22 18.2 30.6 28.5H24.6L15.9 19.2V28.5h-5.4V8Z"
       />
-      <rect x="10.5" y="31.2" width="19" height="2.2" rx="1.1" fill={rule} />
     </svg>
   );
 }

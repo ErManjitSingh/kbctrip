@@ -54,7 +54,7 @@ export function AccountMyReviews() {
     return (
       <div className="rounded-2xl border border-red-200 bg-red-50 p-6 text-center">
         <p className="text-sm text-red-700">{error}</p>
-        <button type="button" onClick={() => void load()} className="mt-3 text-sm font-semibold text-[#2196F3] hover:underline">Try again</button>
+        <button type="button" onClick={() => void load()} className="mt-3 text-sm font-semibold text-[#0745d9] hover:underline">Try again</button>
       </div>
     );
   }
@@ -65,7 +65,7 @@ export function AccountMyReviews() {
         <MessageSquare className="mx-auto h-10 w-10 text-[#bdbdbd]" aria-hidden />
         <p className="mt-3 font-semibold text-[#212121]">No reviews yet</p>
         <p className="mt-1 text-sm text-[#757575]">After a completed stay, open the hotel page and write a review.</p>
-        <Link href="/hotels" className="mt-4 inline-flex rounded-xl bg-[#2196F3] px-5 py-2.5 text-sm font-bold text-white hover:bg-[#1976D2]">Browse hotels</Link>
+        <Link href="/hotels" className="mt-4 inline-flex rounded-xl bg-[#0745d9] px-5 py-2.5 text-sm font-bold text-white hover:bg-[#0636b0]">Browse hotels</Link>
       </div>
     );
   }

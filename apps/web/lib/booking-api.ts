@@ -3,6 +3,25 @@ export const bookingApiUrl = () =>
   process.env.KBC_BOOKING_API_URL ??
   'http://localhost:4000/api';
 
+/** Media is served from the booking host root (`/media/...`), not under `/api`. */
+export const bookingMediaHost = () =>
+  bookingApiUrl().replace(/\/$/, '').replace(/\/api$/, '');
+
+/** Turn `/media/...` (or relative) paths into absolute URLs for <img> / next/image. */
+export function resolveMediaUrl(path: string | null | undefined): string {
+  if (!path) return '';
+  const value = String(path).trim();
+  if (!value) return '';
+  if (/^https?:\/\//i.test(value) || value.startsWith('data:')) return value;
+  if (value.startsWith('//')) return `https:${value}`;
+  const host = bookingMediaHost();
+  return value.startsWith('/') ? `${host}${value}` : `${host}/${value}`;
+}
+
+export function resolveMediaUrls(paths: string[] | null | undefined): string[] {
+  return (paths ?? []).map(resolveMediaUrl).filter(Boolean);
+}
+
 export type MarketplaceProperty = {
   id: string;
   name: string;
@@ -291,10 +310,18 @@ const sendJson = async <T>(path: string, method: 'POST' | 'PATCH', payload: unkn
   return body.data;
 };
 
-export const listProperties = (city?: string, page = 1, limit = 12) => {
+export const listProperties = async (city?: string, page = 1, limit = 12) => {
   const params = new URLSearchParams({ limit: String(limit), page: String(page) });
   if (city?.trim()) params.set('city', city.trim());
-  return getJson<MarketplaceCatalog>(`/public/properties?${params}`);
+  const data = await getJson<MarketplaceCatalog>(`/public/properties?${params}`);
+  if (!data?.properties) return data;
+  return {
+    ...data,
+    properties: data.properties.map((p) => ({
+      ...p,
+      photos: resolveMediaUrls(p.photos),
+    })),
+  };
 };
 
 export type HolidayPackageQuery = {
@@ -310,7 +337,7 @@ export type HolidayPackageQuery = {
   limit?: number;
 };
 
-export const listHolidayPackages = (query: HolidayPackageQuery = {}) => {
+export const listHolidayPackages = async (query: HolidayPackageQuery = {}) => {
   const params = new URLSearchParams({
     limit: String(query.limit ?? 9),
     page: String(query.page ?? 1),
@@ -323,11 +350,22 @@ export const listHolidayPackages = (query: HolidayPackageQuery = {}) => {
   if (query.maxPrice) params.set('maxPrice', query.maxPrice);
   if (query.minDays) params.set('minDays', query.minDays);
   if (query.maxDays) params.set('maxDays', query.maxDays);
-  return getJson<MarketplaceHolidayCatalog>(`/public/marketplace-packages?${params}`);
+  const data = await getJson<MarketplaceHolidayCatalog>(`/public/marketplace-packages?${params}`);
+  if (!data?.packages) return data;
+  return {
+    ...data,
+    packages: data.packages.map((p) => ({
+      ...p,
+      photos: resolveMediaUrls(p.photos),
+    })),
+  };
 };
 
-export const getHolidayPackage = (slug: string) =>
-  getJson<MarketplaceHolidayPackage>(`/public/marketplace-packages/${slug}`);
+export const getHolidayPackage = async (slug: string) => {
+  const pack = await getJson<MarketplaceHolidayPackage>(`/public/marketplace-packages/${slug}`);
+  if (!pack) return pack;
+  return { ...pack, photos: resolveMediaUrls(pack.photos) };
+};
 
 export type PackageEnquirePayload = {
   name: string;
@@ -351,15 +389,47 @@ export const createPackageEnquiry = (slug: string, payload: PackageEnquirePayloa
   sendJson<PackageEnquireResult>(`/public/marketplace-packages/${encodeURIComponent(slug)}/enquire`, 'POST', payload);
 
 
-export const getPropertyDetail = (slug: string) => getJson<PropertyDetail>(`/public/${slug}/property`);
+export const getPropertyDetail = async (slug: string) => {
+  const detail = await getJson<PropertyDetail>(`/public/${slug}/property`);
+  if (!detail) return detail;
+  return {
+    ...detail,
+    photos: resolveMediaUrls(detail.photos),
+    logoUrl: detail.logoUrl ? resolveMediaUrl(detail.logoUrl) : detail.logoUrl,
+    bannerUrl: detail.bannerUrl ? resolveMediaUrl(detail.bannerUrl) : detail.bannerUrl,
+  };
+};
 
-export const getAvailability = (slug: string, checkIn: string, checkOut: string, adults = 2, children = 0) =>
-  getJson<{ nights: number; rooms: AvailableRoom[]; property: { name: string; slug: string; city: string | null; currency: string } }>(
-    `/public/${slug}/availability?checkIn=${checkIn}&checkOut=${checkOut}&adults=${adults}&children=${children}`
+export const getAvailability = async (
+  slug: string,
+  checkIn: string,
+  checkOut: string,
+  adults = 2,
+  children = 0,
+) => {
+  const data = await getJson<{
+    nights: number;
+    rooms: AvailableRoom[];
+    property: { name: string; slug: string; city: string | null; currency: string };
+  }>(
+    `/public/${slug}/availability?checkIn=${checkIn}&checkOut=${checkOut}&adults=${adults}&children=${children}`,
   );
+  if (!data?.rooms) return data;
+  return {
+    ...data,
+    rooms: data.rooms.map((room) => ({
+      ...room,
+      photos: resolveMediaUrls(room.photos),
+    })),
+  };
+};
 
 export const getPlaces = (slug: string) => getJson<NearbyPlace[]>(`/public/${slug}/places`);
-export const getRoomTypes = (slug: string) => getJson<CatalogRoom[]>(`/public/${slug}/rooms`);
+export const getRoomTypes = async (slug: string) => {
+  const rooms = await getJson<CatalogRoom[]>(`/public/${slug}/rooms`);
+  if (!rooms) return rooms;
+  return rooms.map((room) => ({ ...room, photos: resolveMediaUrls(room.photos) }));
+};
 export const getPackages = (slug: string) => getJson<CatalogPackage[]>(`/public/${slug}/packages`);
 export const getPaidServices = (slug: string) => getJson<CatalogAddon[]>(`/public/${slug}/paid-services`);
 export const getExperiences = (slug: string) => getJson<CatalogExperience[]>(`/public/${slug}/experiences`);

@@ -190,7 +190,7 @@ export function LehTourLanding() {
       <div className="leh-progress" ref={progressRef} aria-hidden />
       <header className="leh-header">
         <div className="leh-container leh-header-in">
-          <a href={LEH_ADS.path} className="leh-logo" aria-label="Uno Trips home">UNO <b>TRIPS</b></a>
+          <a href={LEH_ADS.path} className="leh-logo" aria-label="KBC Trip home">KBC <b>TRIP</b></a>
           <a className="leh-call" href={`tel:${LEH_ADS.phoneTel}`}>☎ Call {LEH_ADS.phoneDisplay}</a>
         </div>
       </header>
@@ -323,7 +323,7 @@ export function LehTourLanding() {
 
       <section className="leh-section leh-cv">
         <div className="leh-container">
-          <div className="leh-heading"><h2>Why travel with Uno Trips</h2><p>Expert planning before you leave and calm support while you are on the road.</p></div>
+          <div className="leh-heading"><h2>Why travel with KBC Trip</h2><p>Expert planning before you leave and calm support while you are on the road.</p></div>
           <div className="leh-why-grid">
             {LEH_WHY.map((item, i) => (
               <article className="leh-card leh-why" key={item.title}><span>0{i + 1}</span><h3>{item.title}</h3><p>{item.desc}</p></article>
@@ -385,7 +385,7 @@ export function LehTourLanding() {
             <a className="leh-btn leh-btn-outline" href={`tel:${LEH_ADS.phoneTel}`}>Call {LEH_ADS.phoneDisplay}</a>
           </div>
           <p className="leh-reg">Tourism Registration: {LEH_ADS.tourismReg} · GSTIN: {LEH_ADS.gstin}</p>
-          <p className="leh-reg">© {new Date().getFullYear()} Uno Trips. All prices subject to availability.</p>
+          <p className="leh-reg">© {new Date().getFullYear()} KBC Trip. All prices subject to availability.</p>
         </div>
       </footer>
 

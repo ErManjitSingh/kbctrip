@@ -104,10 +104,10 @@ export const LEH_FAQS: { q: string; a: string }[] = [
   { q: "Do you arrange flights?", a: "We can assist with flight suggestions and coordination. Airfare is usually quoted separately unless a flight-inclusive plan is requested." },
   { q: "Is oxygen support available?", a: "Oxygen cylinders / concentrator support can be arranged on request for high-altitude comfort, subject to availability." },
   { q: "Are meals included?", a: "Daily breakfast is standard. MAP / AP (lunch & dinner) can be added. Camps often include dinner & breakfast as per plan." },
-  { q: "How do I book with Uno Trips?", a: "Share your details via the form, WhatsApp or call. We confirm itinerary, hotels and cab, then share payment options for booking." },
+  { q: "How do I book with KBC Trip?", a: "Share your details via the form, WhatsApp or call. We confirm itinerary, hotels and cab, then share payment options for booking." },
   { q: "Is this suitable for seniors and kids?", a: "Yes - we customise pacing, hotel comfort and rest stops for families and senior travellers." },
   { q: "What about bike trips?", a: "We offer Ladakh bike adventures with backup vehicle and mechanic support. Ask for bike-specific packages." },
-  { q: "Why book with Uno Trips for Ladakh?", a: "Local Himalayan expertise, transparent pricing, verified stays, experienced high-pass drivers, and 24x7 trip assistance - built for Google Ads travellers who want clarity and trust." },
+  { q: "Why book with KBC Trip for Ladakh?", a: "Local Himalayan expertise, transparent pricing, verified stays, experienced high-pass drivers, and 24x7 trip assistance - built for Google Ads travellers who want clarity and trust." },
 ];
 
 export type EnrichedLehPackage = LehPackage & {

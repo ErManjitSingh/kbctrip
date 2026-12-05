@@ -292,7 +292,7 @@ export function TrainsResultsClient({ from, to, date, coachClass }: Props) {
 
       {loading && (
         <div className="flex items-center gap-2 rounded-2xl border border-[#e6ebf2] bg-white p-6 text-slate-600">
-          <Loader2 className="h-5 w-5 animate-spin text-[#3264ff]" />
+          <Loader2 className="h-5 w-5 animate-spin text-[#0745d9]" />
           Searching trains…
         </div>
       )}
@@ -310,8 +310,8 @@ export function TrainsResultsClient({ from, to, date, coachClass }: Props) {
               <div className="flex flex-col gap-4 p-4 sm:flex-row sm:items-center sm:justify-between">
                 <div className="min-w-0">
                   <div className="flex items-center gap-2">
-                    <TrainFront className="h-5 w-5 text-[#3264ff]" />
-                    <Link href={`/trains/${number}`} className="font-extrabold text-[#0f294d] hover:text-[#3264ff]">
+                    <TrainFront className="h-5 w-5 text-[#0745d9]" />
+                    <Link href={`/trains/${number}`} className="font-extrabold text-[#0f294d] hover:text-[#0745d9]">
                       {number} · {trainName(row)}
                     </Link>
                   </div>
@@ -328,7 +328,7 @@ export function TrainsResultsClient({ from, to, date, coachClass }: Props) {
                   <button
                     type="button"
                     onClick={() => void loadSeats(row)}
-                    className="rounded-xl border border-[#d7e0ee] px-3 py-2 text-sm font-semibold text-[#0f294d] hover:border-[#3264ff]"
+                    className="rounded-xl border border-[#d7e0ee] px-3 py-2 text-sm font-semibold text-[#0f294d] hover:border-[#0745d9]"
                   >
                     Check seats
                   </button>
@@ -363,7 +363,7 @@ export function TrainsResultsClient({ from, to, date, coachClass }: Props) {
                     <button
                       type="button"
                       onClick={() => void loadSeats(row)}
-                      className="rounded-lg bg-[#3264ff] px-3 py-1.5 text-sm font-semibold text-white"
+                      className="rounded-lg bg-[#0745d9] px-3 py-1.5 text-sm font-semibold text-white"
                     >
                       Refresh
                     </button>

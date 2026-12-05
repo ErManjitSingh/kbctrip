@@ -76,7 +76,7 @@ export function CheckoutGuestAuthPanel({
 
   return (
     <section className={cn("rounded-lg border border-[#BBDEFB] bg-[#E3F2FD] p-4", className)}>
-      <h2 className="text-sm font-bold text-[#1565C0]">Continue as Guest</h2>
+      <h2 className="text-sm font-bold text-[#0636b0]">Continue as Guest</h2>
       <p className="mt-1 text-[12px] leading-relaxed text-[#424242]">
         Verify your mobile with OTP to book without a password. We&apos;ll send OTP to{" "}
         <strong>+91 {normalizedPhone || "your number above"}</strong>.
@@ -86,7 +86,7 @@ export function CheckoutGuestAuthPanel({
           type="button"
           onClick={() => void handleSendOtp()}
           disabled={loading || normalizedPhone.length !== 10}
-          className="mt-3 flex items-center justify-center gap-2 rounded-md bg-[#2196F3] px-4 py-2.5 text-[12px] font-bold text-white hover:bg-[#1976D2] disabled:opacity-60"
+          className="mt-3 flex items-center justify-center gap-2 rounded-md bg-[#0745d9] px-4 py-2.5 text-[12px] font-bold text-white hover:bg-[#0636b0] disabled:opacity-60"
         >
           {loading ? <Loader2 className="h-4 w-4 animate-spin" aria-hidden /> : null}
           Send OTP to mobile
@@ -101,7 +101,7 @@ export function CheckoutGuestAuthPanel({
               maxLength={6}
               value={otp}
               onChange={(e) => setOtp(e.target.value.replace(/\D/g, "").slice(0, 6))}
-              className="mt-1 h-10 w-full max-w-[200px] rounded border border-[#e0e0e0] px-3 text-[13px] tracking-[0.25em] outline-none focus:border-[#2196F3]"
+              className="mt-1 h-10 w-full max-w-[200px] rounded border border-[#e0e0e0] px-3 text-[13px] tracking-[0.25em] outline-none focus:border-[#0745d9]"
               placeholder="6-digit OTP"
             />
           </label>
@@ -128,7 +128,7 @@ export function CheckoutGuestAuthPanel({
       {error ? <p className="mt-2 text-[12px] text-[#C62828]">{error}</p> : null}
       <p className="mt-3 text-[11px] text-[#616161]">
         Have an account?{" "}
-        <Link href={`/login?redirect=${encodeURIComponent(bookReturnUrl)}`} className="font-semibold text-[#2196F3] hover:underline">
+        <Link href={`/login?redirect=${encodeURIComponent(bookReturnUrl)}`} className="font-semibold text-[#0745d9] hover:underline">
           Login with email
         </Link>
       </p>

@@ -100,8 +100,8 @@ function AppScene() {
   return (
     <div className="app-scene" aria-hidden>
       <svg className="app-mountains" viewBox="0 0 640 420" preserveAspectRatio="xMaxYMax slice">
-        <path fill="#1d4ed8" d="M0 280 120 168l92 74 70-96 118 150 80-70 160 120v94H0Z" opacity="0.55" />
-        <path fill="#1e40af" d="M40 320 150 230l70 52 86-110 96 148h238v100H40Z" opacity="0.9" />
+        <path fill="#0636b0" d="M0 280 120 168l92 74 70-96 118 150 80-70 160 120v94H0Z" opacity="0.55" />
+        <path fill="#0636b0" d="M40 320 150 230l70 52 86-110 96 148h238v100H40Z" opacity="0.9" />
         <path fill="#dbeafe" d="M150 230 188 262l32-18Z" />
         <path fill="#dbeafe" d="M306 172 338 214l28-16Z" />
       </svg>

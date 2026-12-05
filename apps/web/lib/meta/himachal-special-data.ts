@@ -2,7 +2,7 @@ export const HIMACHAL_ADS = {
   phoneDisplay: "+91-7876505119",
   phoneTel: "+917876505119",
   whatsapp: "917876505119",
-  brand: "Uno Trips",
+  brand: "KBC Trip",
   defaultH1:
     "Best Himachal Tour Packages 2026 - Save up to 60% on Customized Trips",
   description:

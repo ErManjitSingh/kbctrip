@@ -89,7 +89,7 @@ function MiniCalendar({
                 "mx-auto flex h-8 w-8 items-center justify-center rounded-full text-[13px] font-medium transition-colors",
                 isDisabled  && "cursor-not-allowed text-[#BDBDBD]",
                 !isDisabled && !isSelected && "text-[#212121] hover:bg-[#E3F2FD]",
-                isSelected  && "bg-[#2196F3] font-bold text-white",
+                isSelected  && "bg-[#0745d9] font-bold text-white",
               )}>
               {day}
             </button>
@@ -288,7 +288,7 @@ export function BusSearchBar({ onSearch, searching = false, className }: BusSear
           {/* Swap button — sits on the divider */}
           <div className="relative flex items-center justify-center sm:self-center">
             <button type="button" onClick={swap} aria-label="Swap cities"
-              className="absolute left-1/2 z-10 flex h-9 w-9 -translate-x-1/2 items-center justify-center rounded-full border-2 border-[#EEEEEE] bg-white text-[#9E9E9E] shadow-sm transition-colors hover:border-[#2196F3] hover:text-[#2196F3] sm:relative sm:left-auto sm:translate-x-0 sm:mx-[-1px]">
+              className="absolute left-1/2 z-10 flex h-9 w-9 -translate-x-1/2 items-center justify-center rounded-full border-2 border-[#EEEEEE] bg-white text-[#9E9E9E] shadow-sm transition-colors hover:border-[#0745d9] hover:text-[#0745d9] sm:relative sm:left-auto sm:translate-x-0 sm:mx-[-1px]">
               <ArrowLeftRight className="h-4 w-4" strokeWidth={2} />
             </button>
             <div className="hidden h-[90px] w-[1px] sm:block sm:invisible" />
@@ -320,7 +320,7 @@ export function BusSearchBar({ onSearch, searching = false, className }: BusSear
           {/* SEARCH — blue pill button matching screenshot */}
           <div className="flex items-center justify-center border-t border-[#EEEEEE] p-4 sm:border-t-0 sm:px-5">
             <button type="button" disabled={searching} onClick={() => void handleSearch()}
-              className="h-[52px] w-full min-w-[140px] rounded-full bg-[#2196F3] px-8 text-[15px] font-bold tracking-[0.07em] text-white shadow-[0_4px_14px_-2px_rgba(33,150,243,0.5)] transition-colors hover:bg-[#1E88E5] disabled:cursor-wait disabled:opacity-70 sm:w-auto">
+              className="h-[52px] w-full min-w-[140px] rounded-full bg-[#0745d9] px-8 text-[15px] font-bold tracking-[0.07em] text-white shadow-[0_4px_14px_-2px_rgba(7, 69, 217,0.5)] transition-colors hover:bg-[#0745d9] disabled:cursor-wait disabled:opacity-70 sm:w-auto">
               {searching ? "Searching…" : "SEARCH"}
             </button>
           </div>

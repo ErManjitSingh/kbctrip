@@ -1674,7 +1674,7 @@
   flex: none;
   padding: 7px 12px;
   border-radius: 6px;
-  background: #3264ff;
+  background: #0745d9;
   color: #fff;
   font-size: 13px;
   font-weight: 700;
@@ -1709,13 +1709,13 @@
   height: 56px;
   place-items: center;
   border-radius: 999px;
-  background: #3264ff;
+  background: #0745d9;
   color: #fff;
 }
 
 .kbc-home-v2 .mtrip-service.is-soft .mtrip-bubble {
   background: #e8f1ff;
-  color: #3264ff;
+  color: #0745d9;
 }
 
 .kbc-home-v2 .mtrip-deals h2,
@@ -1733,7 +1733,7 @@
   min-height: 148px;
   overflow: hidden;
   border-radius: 16px;
-  background: linear-gradient(100deg, #2f6bff 0%, #3d7bff 58%, #5b93ff 100%);
+  background: linear-gradient(100deg, #0745d9 0%, #0745d9 58%, #3d6be8 100%);
   color: #fff;
 }
 
@@ -1772,7 +1772,7 @@
   padding: 6px 12px;
   border-radius: 999px;
   background: #fff;
-  color: #3264ff;
+  color: #0745d9;
   font-size: 12px;
   font-weight: 700;
 }
@@ -1801,7 +1801,7 @@
 
 .kbc-home-v2 .mtrip-dots button.is-on {
   width: 14px;
-  background: #3264ff;
+  background: #0745d9;
 }
 
 .kbc-home-v2 .mtrip-trust {
@@ -1944,18 +1944,18 @@
 .kbc-home-v2 .home-search-wrap .search-tabs button svg {
   width: 22px;
   height: 22px;
-  color: #3264ff;
+  color: #0745d9;
   opacity: 1;
 }
 
 .kbc-home-v2 .home-search-wrap .search-tabs button.active,
 .kbc-home-v2 .home-search-wrap .search-tabs button:hover:not(.active) {
   background: transparent;
-  color: #3264ff;
+  color: #0745d9;
 }
 
 .kbc-home-v2 .home-search-wrap .search-tabs button.active {
-  border-bottom-color: #3264ff;
+  border-bottom-color: #0745d9;
   font-weight: 600;
 }
 
@@ -1970,6 +1970,21 @@
   border: 1px solid #dadfe6;
   border-radius: 4px;
   background: #fff;
+}
+
+.kbc-home-v2 .home-search-wrap .search-fields-trains {
+  grid-template-columns: minmax(140px, 1fr) minmax(140px, 1fr) max-content auto;
+}
+
+.kbc-home-v2 .home-search-wrap .search-control-station .search-station-code {
+  margin-right: 6px;
+  color: #0f294d;
+  font-weight: 700;
+}
+
+.kbc-home-v2 .home-search-wrap .search-control-station .search-station-name {
+  color: #8592a6;
+  font-weight: 500;
 }
 
 .kbc-home-v2 .home-search-wrap .search-control {
@@ -2103,7 +2118,7 @@
   padding: 0 6px;
   border-radius: 2px;
   background: #f0f4ff;
-  color: #3264ff;
+  color: #0745d9;
   font-size: 12px;
   font-style: normal;
   font-weight: 400;
@@ -2117,13 +2132,13 @@
   margin: 8px;
   padding: 0 16px;
   border-radius: 4px;
-  background: #3264ff;
+  background: #0745d9;
   font-size: 16px;
   font-weight: 600;
 }
 
 .kbc-home-v2 .home-search-wrap .search-submit:hover {
-  background: #1d4fe0;
+  background: #0745d9;
 }
 
 .kbc-home-v2 .home-board {
@@ -2268,7 +2283,7 @@
 
 .kbc-home-v2 .home-promo-dots button.is-active {
   width: 16px;
-  background: #3264ff;
+  background: #0745d9;
 }
 
 @media (max-width: 760px) {
@@ -2463,9 +2478,21 @@
     background: transparent;
   }
 
+  .kbc-home-v2 .home-search-wrap .search-fields-trains {
+    grid-template-columns: 1fr 1fr;
+  }
+
   .kbc-home-v2 .home-search-wrap .search-control-location,
   .kbc-home-v2 .home-search-wrap .search-control-travellers,
   .kbc-home-v2 .home-search-wrap .search-submit {
+    grid-column: 1 / -1;
+  }
+
+  .kbc-home-v2 .home-search-wrap .search-fields-trains .search-control-station {
+    grid-column: auto;
+  }
+
+  .kbc-home-v2 .home-search-wrap .search-fields-trains .search-control-date {
     grid-column: 1 / -1;
   }
 
@@ -2520,7 +2547,7 @@
     padding: 0 8px;
     border-radius: 999px;
     background: #e7f0ff;
-    color: #2f6bff;
+    color: #0745d9;
     font-size: 12px;
     font-weight: 600;
   }

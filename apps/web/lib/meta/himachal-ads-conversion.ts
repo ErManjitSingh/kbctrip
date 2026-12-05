@@ -92,7 +92,7 @@ export function trackHimachalAdsConversion(input?: {
 
   window.gtag("event", "conversion", payload);
   try {
-    sessionStorage.setItem("uno_hs_conversion_fired", "1");
+    sessionStorage.setItem("kbc_hs_conversion_fired", "1");
   } catch {
     /* ignore */
   }

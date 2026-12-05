@@ -152,7 +152,7 @@ export function AuthNavActions({
             isOverlay
               ? "border-white/30 bg-black/25 text-white backdrop-blur-sm"
               : isEase
-                ? "border-[#E0E0E0] bg-white text-[#212121] hover:border-[#2196F3]/40"
+                ? "border-[#E0E0E0] bg-white text-[#212121] hover:border-[#0745d9]/40"
                 : "border-slate-200 bg-white text-slate-800 shadow-sm",
           )}
           aria-expanded={menuOpen}
@@ -161,7 +161,7 @@ export function AuthNavActions({
           <span
             className={cn(
               "flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-[10px] font-bold",
-              isEase ? "bg-[#E3F2FD] text-[#1976D2]" : "bg-primary/15 text-primary",
+              isEase ? "bg-[#E3F2FD] text-[#0636b0]" : "bg-primary/15 text-primary",
             )}
           >
             {displayName.charAt(0).toUpperCase()}
@@ -228,7 +228,7 @@ export function AuthNavActions({
         </Button>
         <Button
           asChild
-          className="h-8 rounded-full border-0 bg-[#2196F3] px-4 text-[11px] font-semibold text-white shadow-sm hover:bg-[#1E88E5] sm:h-9 sm:px-5 sm:text-xs"
+          className="h-8 rounded-full border-0 bg-[#0745d9] px-4 text-[11px] font-semibold text-white shadow-sm hover:bg-[#0745d9] sm:h-9 sm:px-5 sm:text-xs"
         >
           <Link href="/signup" onClick={onNavigate}>
             Sign up

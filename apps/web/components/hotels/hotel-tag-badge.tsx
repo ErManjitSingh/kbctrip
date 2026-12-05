@@ -20,7 +20,7 @@ const TAG_STYLES: Record<string, TagStyle> = {
     label: "Local IDs Accepted",
     icon: BadgeCheck,
     className:
-      "border-[#64b5f6] bg-gradient-to-r from-[#e3f2fd] via-[#bbdefb] to-[#90caf9]/50 text-[#0d47a1] shadow-[0_1px_3px_rgba(25,118,210,0.2)]",
+      "border-[#3d6be8] bg-gradient-to-r from-[#e3f2fd] via-[#bbdefb] to-[#90caf9]/50 text-[#0636b0] shadow-[0_1px_3px_rgba(6, 54, 176,0.2)]",
   },
 };
 

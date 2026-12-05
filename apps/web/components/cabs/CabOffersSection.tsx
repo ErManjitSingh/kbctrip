@@ -251,7 +251,7 @@ function OfferCard({ offer }: { offer: Offer }) {
             {offer.subtitle}
           </p>
         </div>
-        <p className="mt-2 text-[11px] font-bold tracking-wider text-[#2196F3] group-hover:text-[#1565C0]">
+        <p className="mt-2 text-[11px] font-bold tracking-wider text-[#0745d9] group-hover:text-[#0636b0]">
           BOOK NOW
         </p>
       </div>
@@ -309,7 +309,7 @@ export function CabOffersSection({ className }: CabOffersSectionProps) {
                 className={cn(
                   "shrink-0 whitespace-nowrap border-b-2 px-3 py-2 text-[13px] font-semibold transition-colors sm:text-[14px]",
                   activeTab === id
-                    ? "border-[#2196F3] text-[#2196F3]"
+                    ? "border-[#0745d9] text-[#0745d9]"
                     : "border-transparent text-[#616161] hover:text-[#212121]",
                 )}
               >

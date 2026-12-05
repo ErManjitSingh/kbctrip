@@ -60,7 +60,7 @@ function FilterCheckbox({
         type="checkbox"
         checked={checked}
         onChange={(e) => onChange(e.target.checked)}
-        className="mt-0.5 h-4 w-4 shrink-0 rounded border-[#BDBDBD] accent-[#2196F3]"
+        className="mt-0.5 h-4 w-4 shrink-0 rounded border-[#BDBDBD] accent-[#0745d9]"
       />
       <span className="flex flex-wrap items-center gap-1.5 leading-snug">
         {label}
@@ -166,7 +166,7 @@ export function HotelsResultsFilters({
         <button
           type="button"
           onClick={onReset}
-          className="text-[12px] font-semibold text-[#2196F3] hover:underline"
+          className="text-[12px] font-semibold text-[#0745d9] hover:underline"
         >
           Reset All
         </button>

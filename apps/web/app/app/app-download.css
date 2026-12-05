@@ -3,7 +3,7 @@
   background:
     radial-gradient(90% 70% at 78% 42%, rgba(255, 255, 255, 0.2), transparent 46%),
     radial-gradient(50% 40% at 18% 0%, rgba(125, 211, 252, 0.35), transparent 60%),
-    linear-gradient(180deg, #3b82f6 0%, #2f74f6 46%, #2563eb 100%);
+    linear-gradient(180deg, #0745d9 0%, #0745d9 46%, #0745d9 100%);
   color: #fff;
 }
 
@@ -207,7 +207,7 @@
   place-items: center;
   border-radius: 999px;
   background: #fff;
-  color: #2563eb;
+  color: #0745d9;
   box-shadow: 0 10px 24px rgba(15, 40, 110, 0.16);
 }
 
@@ -256,7 +256,7 @@
 
 .app-feature-icon.is-blue {
   background: #dbeafe;
-  color: #2563eb;
+  color: #0745d9;
 }
 
 @media (max-width: 980px) {

@@ -92,7 +92,7 @@ export function HotelsFeaturedDestinations({ hotels = [] }: HotelsFeaturedDestin
                     <span key={filter.label} className="inline-flex items-center">
                       <Link
                         href={hotelResultsHref(city.slug)}
-                        className="font-medium text-[#1976d2] hover:underline"
+                        className="font-medium text-[#0636b0] hover:underline"
                       >
                         {filter.label}
                       </Link>
@@ -113,7 +113,7 @@ export function HotelsFeaturedDestinations({ hotels = [] }: HotelsFeaturedDestin
               type="button"
               onClick={() => setShowAll((v) => !v)}
               className={cn(
-                "rounded-full border border-[#2196f3] px-6 py-2.5 text-[13px] font-bold text-[#2196f3] transition hover:bg-[#e3f2fd]",
+                "rounded-full border border-[#0745d9] px-6 py-2.5 text-[13px] font-bold text-[#0745d9] transition hover:bg-[#e3f2fd]",
               )}
             >
               {showAll ? "View Less" : "View More"}

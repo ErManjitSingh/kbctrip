@@ -36,7 +36,7 @@ export function HotelsWhyBook() {
               key={item.title}
               className="rounded-xl border border-[#e8e8e8] bg-white px-4 py-5 text-center shadow-[0_2px_8px_rgba(0,0,0,0.04)]"
             >
-              <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-[#e3f2fd] text-[#1976d2]">
+              <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-[#e3f2fd] text-[#0636b0]">
                 <item.icon className="h-5 w-5" aria-hidden />
               </span>
               <p className="mt-3 text-[15px] font-bold text-[#212121]">{item.title}</p>

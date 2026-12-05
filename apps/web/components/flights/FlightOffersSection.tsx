@@ -57,7 +57,7 @@ function OfferCard({ offer }: { offer: Offer }) {
           <div className="mt-1.5 h-[2px] w-8 bg-red-600" />
           <p className="mt-1.5 line-clamp-2 text-[11px] leading-snug text-[#616161] sm:text-[12px]">{offer.subtitle}</p>
         </div>
-        <p className="mt-2 text-[11px] font-bold tracking-wider text-[#2196F3] group-hover:text-[#1565C0]">BOOK NOW</p>
+        <p className="mt-2 text-[11px] font-bold tracking-wider text-[#0745d9] group-hover:text-[#0636b0]">BOOK NOW</p>
       </div>
     </a>
   );

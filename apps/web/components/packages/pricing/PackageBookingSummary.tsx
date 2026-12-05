@@ -155,8 +155,8 @@ export function PackageBookingSummary({
                  the Razorpay window, not by us — so state the method, not a
                  number we do not own. */
               <div className="rounded-lg border border-blue-100 bg-blue-50/60 p-3">
-                <p className="text-[11px] font-bold text-blue-900">Selected Payment Method</p>
-                <p className="mt-1 text-[15px] font-extrabold text-blue-900">EMI via Razorpay</p>
+                <p className="text-[11px] font-bold text-[#0636b0]">Selected Payment Method</p>
+                <p className="mt-1 text-[15px] font-extrabold text-[#0636b0]">EMI via Razorpay</p>
                 <p className="mt-1 text-[10px] leading-relaxed text-slate-500">
                   You&apos;ll pick your bank and tenure on the next step, inside the secure
                   Razorpay window.
@@ -169,7 +169,7 @@ export function PackageBookingSummary({
                     (benefit) => (
                       <li
                         key={benefit}
-                        className="rounded-full bg-white px-2 py-0.5 text-[10px] font-semibold text-blue-900 ring-1 ring-blue-100"
+                        className="rounded-full bg-white px-2 py-0.5 text-[10px] font-semibold text-[#0636b0] ring-1 ring-blue-100"
                       >
                         {benefit}
                       </li>

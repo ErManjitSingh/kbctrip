@@ -67,7 +67,7 @@ function getTopBadge(packageType: string): {
   if (t.includes("beach"))
     return { label: "Beach Escape", className: "bg-purple-500", showStar: false };
   if (t.includes("luxury") || t.includes("premium"))
-    return { label: "Best Seller", className: "bg-blue-600", showStar: false };
+    return { label: "Best Seller", className: "bg-[#0745d9]", showStar: false };
   if (t.includes("weekend"))
     return { label: "Weekend Escape", className: "bg-violet-500", showStar: false };
   if (t.includes("international"))

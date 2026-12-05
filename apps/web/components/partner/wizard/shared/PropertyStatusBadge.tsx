@@ -9,10 +9,10 @@ const CONFIG: Record<string, { label: string; bg: string; color: string; border:
   rejected:       { label: "Rejected",       bg: "#fef2f2", color: "#dc2626", border: "#fecaca", dot: "#dc2626" },
   inactive:       { label: "Inactive",       bg: "#f8f8f8", color: "#888",    border: "#e0e0e0", dot: "#aaa"    },
   pending:        { label: "Pending",        bg: "#fffbeb", color: "#b45309", border: "#fde68a", dot: "#d97706" },
-  kyc_submitted:  { label: "KYC Submitted",  bg: "#eff6ff", color: "#1d4ed8", border: "#bfdbfe", dot: "#3b82f6" },
+  kyc_submitted:  { label: "KYC Submitted",  bg: "#eff6ff", color: "#0636b0", border: "#bfdbfe", dot: "#0745d9" },
   suspended:      { label: "Suspended",      bg: "#fef2f2", color: "#dc2626", border: "#fecaca", dot: "#dc2626" },
   not_started:    { label: "Not Started",    bg: "#f8f8f8", color: "#888",    border: "#e0e0e0", dot: "#aaa"    },
-  submitted:      { label: "Submitted",      bg: "#eff6ff", color: "#1d4ed8", border: "#bfdbfe", dot: "#3b82f6" },
+  submitted:      { label: "Submitted",      bg: "#eff6ff", color: "#0636b0", border: "#bfdbfe", dot: "#0745d9" },
   verified:       { label: "Verified",       bg: "#f0fdf4", color: "#15803d", border: "#bbf7d0", dot: "#16a34a" },
 };
 

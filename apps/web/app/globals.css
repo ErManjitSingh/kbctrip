@@ -39,7 +39,7 @@
   }
 }
 
-/* KBC Trip logo — ink mark + teal rule + wordmark */
+/* KBC Trip logo — blue pin-K mark + wordmark */
 .kbc-logo {
   display: inline-flex;
   align-items: center;
@@ -53,7 +53,7 @@
   display: grid;
   place-items: center;
   flex: 0 0 auto;
-  border-radius: 9px;
+  border-radius: 28%;
   overflow: hidden;
 }
 .kbc-logo-mark svg {
@@ -73,14 +73,14 @@
 .kbc-logo-word b {
   font-family: inherit;
   font-weight: 800;
-  color: var(--ink, #0c1210);
+  color: #0745d9;
 }
 .kbc-logo-word span {
   font-family: inherit;
   font-style: normal;
   font-weight: 600;
   letter-spacing: -0.028em;
-  color: #0f766e;
+  color: var(--ink, #0c1210);
 }
 .kbc-logo-ink {
   color: var(--ink, #0c1210);
@@ -89,7 +89,7 @@
   color: #fff;
 }
 .kbc-logo-light .kbc-logo-word span {
-  color: #5eead4;
+  color: #9db9ee;
 }
 .kbc-logo-light .kbc-logo-mark {
   box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12);
@@ -919,7 +919,7 @@
 
   .dashboard-mesh {
     background-image:
-      radial-gradient(at 20% 30%, rgba(33, 150, 243, 0.18) 0, transparent 50%),
+      radial-gradient(at 20% 30%, rgba(7, 69, 217, 0.18) 0, transparent 50%),
       radial-gradient(at 80% 10%, rgba(239, 102, 20, 0.12) 0, transparent 45%),
       radial-gradient(at 60% 80%, rgba(123, 31, 162, 0.1) 0, transparent 40%);
   }

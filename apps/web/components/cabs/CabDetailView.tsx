@@ -92,7 +92,7 @@ export function CabDetailView({ cab, fare }: CabDetailViewProps) {
                 {category}
               </span>
               {cab.is_ac && (
-                <span className="absolute right-4 top-4 flex items-center gap-1 rounded-full bg-[#E3F2FD] px-2.5 py-0.5 text-xs font-semibold text-[#1565C0]">
+                <span className="absolute right-4 top-4 flex items-center gap-1 rounded-full bg-[#E3F2FD] px-2.5 py-0.5 text-xs font-semibold text-[#0636b0]">
                   <AirVent className="h-3 w-3" strokeWidth={2} /> AC
                 </span>
               )}

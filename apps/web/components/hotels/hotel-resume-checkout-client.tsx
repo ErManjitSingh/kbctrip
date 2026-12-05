@@ -16,7 +16,7 @@ function ResumeCheckoutSkeleton() {
   return (
     <main className="min-h-screen bg-[#f5f5f5] px-3 py-12">
       <div className="mx-auto flex w-full max-w-[1320px] items-center justify-center gap-3 px-3 py-16 sm:px-4 lg:px-6">
-        <Loader2 className="h-8 w-8 animate-spin text-[#2196F3]" aria-hidden />
+        <Loader2 className="h-8 w-8 animate-spin text-[#0745d9]" aria-hidden />
         <p className="text-sm font-medium text-[#616161]">Loading your checkout…</p>
       </div>
     </main>
@@ -130,7 +130,7 @@ export function HotelResumeCheckoutClient() {
             <h1 className="mt-4 text-xl font-bold text-[#212121]">Checkout unavailable</h1>
             <p className="mt-2 text-sm text-[#616161]">{error ?? "Hotel not found."}</p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
-              <Button asChild className="rounded-full bg-[#2196F3] hover:bg-[#1976D2]">
+              <Button asChild className="rounded-full bg-[#0745d9] hover:bg-[#0636b0]">
                 <Link href="/account">Back to account</Link>
               </Button>
               <Button asChild variant="outline" className="rounded-full">

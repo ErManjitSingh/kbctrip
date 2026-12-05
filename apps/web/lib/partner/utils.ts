@@ -48,7 +48,7 @@ export const BOOKING_STATUS_LABELS: Record<PartnerBookingStatus, string> = {
 
 export const BOOKING_STATUS_COLORS: Record<PartnerBookingStatus, { bg: string; text: string; border: string }> = {
   pending:   { bg: "bg-amber-50",  text: "text-amber-700",  border: "border-amber-200"  },
-  confirmed: { bg: "bg-blue-50",   text: "text-blue-700",   border: "border-blue-200"   },
+  confirmed: { bg: "bg-blue-50",   text: "text-[#0745d9]",   border: "border-blue-200"   },
   cancelled: { bg: "bg-red-50",    text: "text-red-700",    border: "border-red-200"    },
   completed: { bg: "bg-green-50",  text: "text-green-700",  border: "border-green-200"  },
   no_show:   { bg: "bg-slate-100", text: "text-slate-600",  border: "border-slate-200"  },
@@ -63,7 +63,7 @@ export const PAYOUT_STATUS_LABELS: Record<PayoutStatus, string> = {
 
 export const PAYOUT_STATUS_COLORS: Record<PayoutStatus, { bg: string; text: string; border: string }> = {
   pending:    { bg: "bg-amber-50",  text: "text-amber-700",  border: "border-amber-200"  },
-  processing: { bg: "bg-blue-50",   text: "text-blue-700",   border: "border-blue-200"   },
+  processing: { bg: "bg-blue-50",   text: "text-[#0745d9]",   border: "border-blue-200"   },
   paid:       { bg: "bg-green-50",  text: "text-green-700",  border: "border-green-200"  },
   failed:     { bg: "bg-red-50",    text: "text-red-700",    border: "border-red-200"    },
 };

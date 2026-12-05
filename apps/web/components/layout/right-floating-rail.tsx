@@ -9,8 +9,8 @@ import { cn } from "@/lib/utils";
 const WHATSAPP = `https://wa.me/${SITE.whatsappPhoneDigits}?text=${encodeURIComponent("Hi! I need help planning a trip.")}`;
 
 const SUGGESTIONS = [
-  { tag: "Packages", tone: "text-[#3264ff]", question: "Which holiday packages should I look at?" },
-  { tag: "Hotels", tone: "text-[#3264ff]", question: "How do I book a hotel?" },
+  { tag: "Packages", tone: "text-[#0745d9]", question: "Which holiday packages should I look at?" },
+  { tag: "Hotels", tone: "text-[#0745d9]", question: "How do I book a hotel?" },
   { tag: "Cabs", tone: "text-[#ff6a00]", question: "How do I get a cab quote?" },
   { tag: "Help", tone: "text-[#ff6a00]", question: "I need to talk to someone" },
 ];
@@ -99,7 +99,7 @@ export function RightFloatingRail() {
           </header>
           <div className="flex-1 space-y-4 overflow-y-auto px-4 py-5">
             <div>
-              <p className="text-[22px] font-semibold text-[#6d8cff]">Hi there!</p>
+              <p className="text-[22px] font-semibold text-[#3d6be8]">Hi there!</p>
               <h2 className="mt-1 text-[26px] font-bold leading-tight text-[#0f294d]">Get started with KBC</h2>
             </div>
             <p className="rounded-lg bg-[#f5f7fa] px-4 py-3 text-[14px] leading-6 text-[#0f294d]">
@@ -111,7 +111,7 @@ export function RightFloatingRail() {
                   key={item.question}
                   type="button"
                   onClick={() => ask(item.question)}
-                  className="rounded-lg border border-slate-200 px-3 py-3 text-left hover:border-[#3264ff]"
+                  className="rounded-lg border border-slate-200 px-3 py-3 text-left hover:border-[#0745d9]"
                 >
                   <span className={cn("text-[12px] font-semibold", item.tone)}>{item.tag}</span>
                   <span className="mt-1 block text-[14px] leading-5 text-[#0f294d]">{item.question}</span>
@@ -123,7 +123,7 @@ export function RightFloatingRail() {
                 key={`${message.from}-${index}`}
                 className={cn(
                   "max-w-[90%] rounded-lg px-3 py-2 text-[14px] leading-6",
-                  message.from === "user" ? "ml-auto bg-[#3264ff] text-white" : "bg-[#f5f7fa] text-[#0f294d]",
+                  message.from === "user" ? "ml-auto bg-[#0745d9] text-white" : "bg-[#f5f7fa] text-[#0f294d]",
                 )}
               >
                 {message.text}
@@ -146,7 +146,7 @@ export function RightFloatingRail() {
                 placeholder="Ask me anything about travel"
                 className="min-w-0 flex-1 bg-transparent text-[14px] text-[#0f294d] outline-none placeholder:text-slate-400"
               />
-              <button type="submit" className="grid h-8 w-8 place-items-center rounded-full text-slate-400 hover:text-[#3264ff]" aria-label="Send message">
+              <button type="submit" className="grid h-8 w-8 place-items-center rounded-full text-slate-400 hover:text-[#0745d9]" aria-label="Send message">
                 <Send className="h-4 w-4" />
               </button>
             </div>
@@ -202,7 +202,7 @@ export function RightFloatingRail() {
           ) : null}
           <span className="relative grid h-14 w-14 place-items-center">
             <AssistantFace />
-            <span className="absolute -bottom-1 rounded-full bg-[#123a9a] px-1.5 py-0.5 text-[8px] font-black tracking-wide text-white">
+            <span className="absolute -bottom-1 rounded-full bg-[#0636b0] px-1.5 py-0.5 text-[8px] font-black tracking-wide text-white">
               AI
             </span>
           </span>

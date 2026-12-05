@@ -29,7 +29,7 @@ export function HotelsCityNotFound({ searchTerm, available }: HotelsCityNotFound
                 <li key={c.slug}>
                   <Link
                     href={hotelResultsHref(c.slug, { q: c.city })}
-                    className="inline-block rounded-full border border-[#2196F3] bg-[#E3F2FD] px-4 py-2 text-sm font-semibold text-[#1565C0] transition-colors hover:bg-[#BBDEFB]"
+                    className="inline-block rounded-full border border-[#0745d9] bg-[#E3F2FD] px-4 py-2 text-sm font-semibold text-[#0636b0] transition-colors hover:bg-[#BBDEFB]"
                   >
                     {formatCityLabel(c.city)}
                   </Link>
@@ -39,7 +39,7 @@ export function HotelsCityNotFound({ searchTerm, available }: HotelsCityNotFound
           ) : null}
           <Link
             href="/hotels"
-            className="mt-6 inline-block text-sm font-semibold text-[#2196F3] hover:underline"
+            className="mt-6 inline-block text-sm font-semibold text-[#0745d9] hover:underline"
           >
             ← Back to Hotels
           </Link>

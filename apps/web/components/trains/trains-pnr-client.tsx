@@ -46,12 +46,12 @@ export function TrainsPnrClient() {
             onChange={(event) => setPnr(event.target.value.replace(/\D/g, '').slice(0, 10))}
             inputMode="numeric"
             placeholder="e.g. 5827194603"
-            className="min-w-0 flex-1 rounded-xl border border-[#d7e0ee] px-4 py-3 text-lg font-semibold tracking-wide text-[#0f294d] outline-none focus:border-[#3264ff]"
+            className="min-w-0 flex-1 rounded-xl border border-[#d7e0ee] px-4 py-3 text-lg font-semibold tracking-wide text-[#0f294d] outline-none focus:border-[#0745d9]"
           />
           <button
             type="submit"
             disabled={busy}
-            className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#3264ff] px-5 py-3 font-bold text-white disabled:opacity-60"
+            className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#0745d9] px-5 py-3 font-bold text-white disabled:opacity-60"
           >
             {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <Ticket className="h-4 w-4" />}
             Check

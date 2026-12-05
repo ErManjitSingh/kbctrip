@@ -69,7 +69,7 @@ export default function Step8Photos({ data, setField, pendingUploads, onPendingC
         const form = new FormData();
         form.append("file", file);
         form.append("category", categoryKey);
-        // Use /api/partner proxy — avoids CORS, works from unotrips.com
+        // Use /api/partner proxy — avoids CORS, works from kbctrip.com
         const res = await fetch("/api/partner/v1/partner/photos/upload", {
           method: "POST",
           headers: { Authorization: `Bearer ${token}` },
@@ -141,7 +141,7 @@ export default function Step8Photos({ data, setField, pendingUploads, onPendingC
       </div>
 
       {pendingUploads > 0 && (
-        <div className="rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-blue-700">
+        <div className="rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-[#0745d9]">
           ⏳ {pendingUploads} photo{pendingUploads > 1 ? "s" : ""} uploading — please wait before submitting.
         </div>
       )}

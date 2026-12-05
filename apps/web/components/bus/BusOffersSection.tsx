@@ -113,7 +113,7 @@ function OfferCard({ offer }: { offer: Offer }) {
           <div className="mt-1.5 h-[2px] w-8 bg-red-600" />
           <p className="mt-1.5 line-clamp-2 text-[11px] leading-snug text-[#616161] sm:text-[12px]">{offer.subtitle}</p>
         </div>
-        <p className="mt-2 text-[11px] font-bold tracking-wider text-[#2196F3] group-hover:text-[#1565C0]">BOOK NOW</p>
+        <p className="mt-2 text-[11px] font-bold tracking-wider text-[#0745d9] group-hover:text-[#0636b0]">BOOK NOW</p>
       </div>
     </a>
   );
@@ -141,14 +141,14 @@ export function BusOffersSection({ className }: { className?: string }) {
               <button key={id} type="button" onClick={() => handleTab(id)}
                 className={cn(
                   "shrink-0 whitespace-nowrap border-b-2 px-3 py-2 text-[13px] font-semibold transition-colors sm:text-[14px]",
-                  activeTab === id ? "border-[#2196F3] text-[#2196F3]" : "border-transparent text-[#616161] hover:text-[#212121]",
+                  activeTab === id ? "border-[#0745d9] text-[#0745d9]" : "border-transparent text-[#616161] hover:text-[#212121]",
                 )}>
                 {label}
               </button>
             ))}
           </div>
           <div className="ml-auto flex shrink-0 items-center gap-2">
-            <a href="/bus" className="flex items-center gap-1 text-[13px] font-bold text-[#212121] hover:text-[#2196F3]">
+            <a href="/bus" className="flex items-center gap-1 text-[13px] font-bold text-[#212121] hover:text-[#0745d9]">
               VIEW ALL <ArrowRight className="h-4 w-4" strokeWidth={2.5} />
             </a>
             <button type="button" disabled={page === 0} onClick={() => setPage((p) => p - 1)}
@@ -175,7 +175,7 @@ export function BusOffersSection({ className }: { className?: string }) {
           <div className="mt-4 flex justify-center gap-1.5">
             {Array.from({ length: totalPages }).map((_, i) => (
               <button key={i} type="button" onClick={() => setPage(i)} aria-label={`Page ${i + 1}`}
-                className={cn("h-1.5 rounded-full transition-all", page === i ? "w-5 bg-[#2196F3]" : "w-1.5 bg-[#BDBDBD]")} />
+                className={cn("h-1.5 rounded-full transition-all", page === i ? "w-5 bg-[#0745d9]" : "w-1.5 bg-[#BDBDBD]")} />
             ))}
           </div>
         )}

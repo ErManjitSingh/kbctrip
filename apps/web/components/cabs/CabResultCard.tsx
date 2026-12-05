@@ -75,7 +75,7 @@ export function CabResultCard({ cab, onBook, className }: CabResultCardProps) {
         </span>
         {/* AC badge */}
         {cab.is_ac ? (
-          <span className="absolute right-3 top-3 flex items-center gap-1 rounded-full bg-[#E3F2FD] px-2 py-0.5 text-[11px] font-semibold text-[#1565C0]">
+          <span className="absolute right-3 top-3 flex items-center gap-1 rounded-full bg-[#E3F2FD] px-2 py-0.5 text-[11px] font-semibold text-[#0636b0]">
             <AirVent className="h-3 w-3" strokeWidth={2} /> AC
           </span>
         ) : null}

@@ -37,7 +37,7 @@ const NAV_ITEMS: NavItem[] = [
   { id: "bus",        label: "Bus",        href: "/bus",        icon: Bus },
 ];
 
-const SOON_IDS = new Set(["flights", "trains", "bus"]);
+const SOON_IDS = new Set(["flights", "bus"]);
 
 export type HeroGlassNavbarProps = {
   activeId?: string;

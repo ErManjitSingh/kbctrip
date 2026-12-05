@@ -273,7 +273,7 @@ function Frame({
     >
       <div className="flex items-start gap-2.5">
         <span
-          className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-[#2563EB] text-white"
+          className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-[#0745d9] text-white"
           aria-hidden
         >
           <CreditCard className="h-[18px] w-[18px]" />

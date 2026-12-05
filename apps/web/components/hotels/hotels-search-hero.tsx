@@ -320,7 +320,7 @@ export function HotelsSearchHero({
   };
 
   return (
-    <section id="hotel-search" className={cn("relative w-full bg-[#2196f3]", className)}>
+    <section id="hotel-search" className={cn("relative w-full bg-[#0745d9]", className)}>
       <div className="mx-auto w-full max-w-[1180px] px-3 pb-5 pt-6 sm:px-4 sm:pb-6 sm:pt-8 lg:px-6">
         <h1 className="text-center text-[22px] font-bold leading-tight tracking-tight text-white sm:text-[28px] lg:text-[32px]">
           Same hotel, Cheapest price. Guaranteed!
@@ -397,7 +397,7 @@ export function HotelsSearchHero({
               <span
                 className={cn(
                   "ml-1 flex h-4 w-4 items-center justify-center rounded border",
-                  lastMinute ? "border-white bg-white text-[#2196f3]" : "border-white/70 bg-transparent",
+                  lastMinute ? "border-white bg-white text-[#0745d9]" : "border-white/70 bg-transparent",
                 )}
               >
                 {lastMinute ? <Check className="h-3 w-3" strokeWidth={3} aria-hidden /> : null}
@@ -415,7 +415,7 @@ export function HotelsSearchHero({
               <span
                 className={cn(
                   "ml-1 flex h-4 w-4 items-center justify-center rounded border",
-                  priceGuarantee ? "border-white bg-white text-[#2196f3]" : "border-white/70 bg-transparent",
+                  priceGuarantee ? "border-white bg-white text-[#0745d9]" : "border-white/70 bg-transparent",
                 )}
               >
                 {priceGuarantee ? <Check className="h-3 w-3" strokeWidth={3} aria-hidden /> : null}

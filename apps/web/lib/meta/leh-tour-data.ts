@@ -2,11 +2,11 @@ export const LEH_ADS = {
   phoneDisplay: "+91-7876505119",
   phoneTel: "+917876505119",
   whatsapp: "917876505119",
-  brand: "Uno Trips",
+  brand: "KBC Trip",
   defaultH1:
     "Best Leh Ladakh Tour Packages 2026 - Save up to 40% on Curated Trips",
   description:
-    "Explore Leh Ladakh with curated family and adventure packages. Save up to 40% and request a quick callback from UNO Trips experts. Hotels, meals, transfers & trip assistance.",
+    "Explore Leh Ladakh with curated family and adventure packages. Save up to 40% and request a quick callback from KBC Trip experts. Hotels, meals, transfers & trip assistance.",
   landingPage: "Leh Tour Package Ads Landing",
   path: "/meta/leh_tour_package",
   img: "/meta/leh_tour_package",
@@ -531,7 +531,7 @@ export const LEH_TESTIMONIALS = [
     name: "Sharma Family",
     tag: "Family - Ladakh",
     quote:
-      "We customized the Ladakh plan for kids and elders. Private cab, flexible days, zero stress - highly recommend Uno Trips.",
+      "We customized the Ladakh plan for kids and elders. Private cab, flexible days, zero stress - highly recommend KBC Trip.",
     rating: 5,
   },
   {

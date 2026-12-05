@@ -141,7 +141,7 @@ export function Navbar({
                 rel="noopener noreferrer"
                 className="group hidden items-center gap-2 rounded-lg border border-transparent px-2 py-1.5 transition-colors hover:border-[#FFE0B2] hover:bg-[#FFF8F0] lg:inline-flex"
               >
-                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#E3F2FD] text-[#1976D2] transition-colors group-hover:bg-[#BBDEFB]">
+                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#E3F2FD] text-[#0636b0] transition-colors group-hover:bg-[#BBDEFB]">
                   <Building2
                     className="h-4 w-4"
                     strokeWidth={iconStroke}
@@ -216,7 +216,7 @@ export function Navbar({
                   className="flex w-full items-center gap-3 rounded-lg border border-[#FFE0B2] bg-[#FFF8F0] px-3 py-3 text-[#212121] transition-colors hover:bg-[#FFF3E0]"
                   onClick={() => setOpen(false)}
                 >
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#E3F2FD] text-[#1976D2]">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#E3F2FD] text-[#0636b0]">
                     <Building2 className="h-4 w-4" aria-hidden />
                   </span>
                   <span className="min-w-0 flex-1 text-left">

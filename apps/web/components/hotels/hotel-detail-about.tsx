@@ -13,10 +13,10 @@ type HotelDetailAboutProps = {
 };
 
 const PHOTO_CATEGORY_COLORS: Record<string, string> = {
-  exterior:  "bg-[#e8f4fd] text-[#1565C0]",
+  exterior:  "bg-[#e8f4fd] text-[#0636b0]",
   rooms:     "bg-[#fff3eb] text-[#115e59]",
   dining:    "bg-[#e8f5e9] text-[#2E7D32]",
-  pool:      "bg-[#e3f2fd] text-[#0277BD]",
+  pool:      "bg-[#e3f2fd] text-[#0636b0]",
   spa:       "bg-[#f3e5f5] text-[#6A1B9A]",
   lobby:     "bg-[#fff8e1] text-[#F57F17]",
 };

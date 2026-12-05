@@ -3,7 +3,7 @@
 /**
  * src/components/packages/discovery/PackageCustomizeBadge.tsx
  *
- * Uno Trips' core differentiator, stated on every tile — and it costs the card
+ * KBC Trip's core differentiator, stated on every tile — and it costs the card
  * no height, because it lives in the empty space to the RIGHT of the price:
  *
  *   ₹22,318 /Person      ┌──────────────────────┐

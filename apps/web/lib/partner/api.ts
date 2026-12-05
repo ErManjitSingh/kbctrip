@@ -1,6 +1,6 @@
 /**
  * src/lib/partner/api.ts
- * Partner API client for unotrips.com — same backend endpoints as partner portal.
+ * Partner API client for kbctrip.com — same backend endpoints as partner portal.
  * Uses the existing /api/hotels proxy (browser) → direct backend (SSR).
  */
 
@@ -10,7 +10,7 @@ import { getServerApiBase } from "@/lib/api";
  * partnerPath — routing logic:
  *
  * Browser:  /api/partner/v1/partner/...  (same-origin Next.js proxy)
- *           → avoids CORS, hides backend URL, works from unotrips.com
+ *           → avoids CORS, hides backend URL, works from kbctrip.com
  *
  * Server:   https://backend.com/v1/partner/...  (direct, no CORS issue)
  *           → used for any future RSC data fetching

@@ -138,21 +138,21 @@ function InstagramPromoSlide() {
             <h2 className="text-[21px] font-black leading-[.95] tracking-[-.045em] text-white sm:text-[25px] md:text-[29px]">Travel isn&apos;t a feed.<br /><em className="font-serif font-semibold text-[#ff9a42]">It&apos;s a feeling.</em></h2>
           </div>
           <p className="max-w-sm text-[10px] font-medium leading-snug text-white/80 sm:text-[11px]">Follow the places, people and little detours that make every trip yours.</p>
-          <a href="https://www.instagram.com/uno_trips/" target="_blank" rel="noreferrer" className="inline-flex w-fit items-center gap-2 rounded-full bg-gradient-to-r from-[#ff8a20] to-[#ee3e87] px-3.5 py-2 text-[10px] font-extrabold text-white shadow-[0_12px_28px_-10px_rgba(0,0,0,.8)] sm:px-4 sm:text-[11px]">Find KBC Trip everywhere <span aria-hidden>↗</span></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" className="inline-flex w-fit items-center gap-2 rounded-full bg-gradient-to-r from-[#ff8a20] to-[#ee3e87] px-3.5 py-2 text-[10px] font-extrabold text-white shadow-[0_12px_28px_-10px_rgba(0,0,0,.8)] sm:px-4 sm:text-[11px]">Find KBC Trip everywhere <span aria-hidden>↗</span></a>
         </div>
 
         <div className="absolute bottom-2.5 right-3 top-2.5 hidden w-[45%] flex-col rounded-[18px] border border-white/20 bg-[#10142f]/72 p-3 shadow-[0_20px_45px_-18px_rgba(0,0,0,.9)] backdrop-blur-md sm:flex">
           <div className="flex items-center gap-3">
-            <div className="relative grid h-12 w-12 place-items-center rounded-full bg-[conic-gradient(#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5,#feda75)] p-[3px]"><div className="grid h-full w-full place-items-center rounded-full bg-[#090b11] text-[22px] font-black text-[#ff9b2f]">U</div><span className="absolute -bottom-1 -right-1 grid h-5 w-5 place-items-center rounded-full bg-[#2997f2] text-[10px] font-black text-white">✓</span></div>
-            <div><p className="text-[15px] font-black text-white">uno_trips <span className="text-white/55">· 16K explorers</span></p><p className="mt-1 text-[10px] font-medium text-white/65">Safar khoobsurat hai ✈️</p></div>
+            <div className="relative grid h-12 w-12 place-items-center rounded-full bg-[conic-gradient(#feda75,#fa7e1e,#d62976,#962fbf,#0745d9,#feda75)] p-[3px]"><div className="grid h-full w-full place-items-center rounded-full bg-[#090b11] text-[18px] font-black text-[#ff9b2f]">KBC</div><span className="absolute -bottom-1 -right-1 grid h-5 w-5 place-items-center rounded-full bg-[#0745d9] text-[10px] font-black text-white">✓</span></div>
+            <div><p className="text-[15px] font-black text-white">kbc_trip <span className="text-white/55">· explorers</span></p><p className="mt-1 text-[10px] font-medium text-white/65">Safar khoobsurat hai ✈️</p></div>
           </div>
           <div className="mt-auto border-t border-white/15 pt-2.5">
             <div className="flex items-center justify-between">
-              <a href="https://www.instagram.com/uno_trips/" target="_blank" rel="noreferrer" aria-label="KBC Trip on Instagram" className="grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/10 text-[#ffb454] transition hover:bg-white/20"><Instagram className="h-5 w-5" /></a>
-              <a href="https://www.facebook.com/profile.php?id=61585094895115" target="_blank" rel="noreferrer" aria-label="KBC Trip on Facebook" className="grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/10 text-[#79aaff] transition hover:bg-white/20"><Facebook className="h-5 w-5" /></a>
-              <a href="https://www.linkedin.com/in/uno-trips-4b05833b1" target="_blank" rel="noreferrer" aria-label="KBC Trip on LinkedIn" className="grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/10 text-[#6bc8ff] transition hover:bg-white/20"><Linkedin className="h-5 w-5" /></a>
-              <a href="https://www.youtube.com/@UnoTrips" target="_blank" rel="noreferrer" aria-label="KBC Trip on YouTube" className="grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/10 text-[#ff7e77] transition hover:bg-white/20"><Youtube className="h-5 w-5" /></a>
-              <span className="ml-2 text-[10px] font-black tracking-[.08em] text-white/85">@UNO_TRIPS</span>
+              <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="KBC Trip on Instagram" className="grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/10 text-[#ffb454] transition hover:bg-white/20"><Instagram className="h-5 w-5" /></a>
+              <a href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="KBC Trip on Facebook" className="grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/10 text-[#3d6be8] transition hover:bg-white/20"><Facebook className="h-5 w-5" /></a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="KBC Trip on LinkedIn" className="grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/10 text-[#6bc8ff] transition hover:bg-white/20"><Linkedin className="h-5 w-5" /></a>
+              <a href="https://www.youtube.com/" target="_blank" rel="noreferrer" aria-label="KBC Trip on YouTube" className="grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/10 text-[#ff7e77] transition hover:bg-white/20"><Youtube className="h-5 w-5" /></a>
+              <span className="ml-2 text-[10px] font-black tracking-[.08em] text-white/85">@KBC_TRIP</span>
             </div>
           </div>
         </div>

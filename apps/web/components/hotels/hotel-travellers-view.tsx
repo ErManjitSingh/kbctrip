@@ -493,7 +493,7 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
         <p className="font-semibold text-[#212121]">No rooms available for booking.</p>
         <Link
           href={hotelDetailHref(bundle.city.slug, hotelListingKey(bundle.hotel))}
-          className="mt-3 inline-block text-[#2196F3] hover:underline"
+          className="mt-3 inline-block text-[#0745d9] hover:underline"
         >
           Back to hotel
         </Link>
@@ -1234,7 +1234,7 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                         {formError}
                       </div>
                     ) : null}
-                    <div className="mb-5 flex items-center gap-2 rounded-lg border border-[#e3f2fd] bg-[#f3f9ff] px-3.5 py-2.5 text-[12px] text-[#1565C0]">
+                    <div className="mb-5 flex items-center gap-2 rounded-lg border border-[#e3f2fd] bg-[#f3f9ff] px-3.5 py-2.5 text-[12px] text-[#0636b0]">
                       <span className="text-base">ℹ️</span>
                       Booking confirmation and e-voucher will be sent to your email and mobile number.
                     </div>

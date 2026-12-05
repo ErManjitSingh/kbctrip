@@ -631,7 +631,7 @@ export function GlacialStylePackageDetail({
             >
               {showJourneyLoader && (
                 <div className="absolute inset-0 z-20 grid place-items-start overflow-hidden bg-white pt-11 sm:pt-14">
-                  <div className="absolute inset-0 bg-[radial-gradient(circle_at_15%_20%,rgba(255,122,0,0.16),transparent_34%),radial-gradient(circle_at_85%_80%,rgba(59,130,246,0.13),transparent_36%)]" />
+                  <div className="absolute inset-0 bg-[radial-gradient(circle_at_15%_20%,rgba(255,122,0,0.16),transparent_34%),radial-gradient(circle_at_85%_80%,rgba(7, 69, 217,0.13),transparent_36%)]" />
                   <div className="relative flex w-full max-w-md justify-self-center flex-col items-center px-6 text-center">
                     <div className="relative grid h-16 w-16 place-items-center rounded-[22px] bg-gradient-to-br from-[#fff3e8] to-[#fff9f4] shadow-[0_14px_32px_rgba(255,107,0,0.18)]">
                       <Plane className="h-9 w-9 animate-[bounce_1.7s_ease-in-out_infinite] text-primary" />
@@ -935,7 +935,7 @@ export function GlacialStylePackageDetail({
                                           for every hotel today. */}
                                       {dayHotel.rating ? (
                                         <span className="inline-flex items-center gap-1.5">
-                                          <span className="rounded bg-[#1668E3] px-1.5 py-0.5 text-[11px] font-extrabold text-white">
+                                          <span className="rounded bg-[#0745d9] px-1.5 py-0.5 text-[11px] font-extrabold text-white">
                                             {Number(dayHotel.rating).toFixed(1)}
                                           </span>
                                           {(dayHotel.reviewCount ?? 0) > 0 && (

@@ -1,7 +1,7 @@
 /**
  * src/lib/hotels-api.ts
  * ─────────────────────────────────────────────────────────────────────────────
- * UNO Trips Hotels API — all hotel data comes from the Python backend only.
+ * KBC Trip Hotels API — marketplace properties from the booking backend.
  *
  * PERFORMANCE REWRITE — getHotelDetailBundle()
  * ─────────────────────────────────────────────
@@ -69,6 +69,7 @@ import {
   getPropertyDetail,
   getAvailability,
   getRoomTypes,
+  resolveMediaUrls,
   type MarketplaceProperty,
 } from "@/lib/booking-api";
 
@@ -589,7 +590,7 @@ export function mapMarketplacePropertyToListing(p: MarketplaceProperty): HotelLi
   const citySlug = citySlugFromName(city);
   const price = Math.max(0, Math.round((p.startingPriceMinor ?? 0) / 100));
   const original = price > 0 ? Math.round(price * 1.12) : 0;
-  const images = (p.photos ?? []).filter(Boolean);
+  const images = resolveMediaUrls(p.photos);
   const amenities = (p.amenities ?? []).map((a) => a.toLowerCase());
   const area = p.state?.trim() || city;
 
@@ -635,14 +636,30 @@ export function mapApiRoomsToHotelRoomTypes(
   hotel: HotelListing,
   rooms: ApiRoomType[],
 ): HotelRoomType[] {
-  return rooms
+  const preferred = new Map<string, ApiRoomType>();
+  for (const room of rooms) {
+    const key = room.name.trim().toLowerCase();
+    const existing = preferred.get(key);
+    if (!existing) {
+      preferred.set(key, room);
+      continue;
+    }
+    const existingPhotos = existing.images?.length ?? 0;
+    const nextPhotos = room.images?.length ?? 0;
+    if (nextPhotos > existingPhotos) preferred.set(key, room);
+  }
+
+  return [...preferred.values()]
     .filter((r) => {
       const hasKbc = Boolean(r._kbcRatePlans?.length);
       const hasPrice = r.price_per_night > 0 || (r.rates?.website?.room?.ep ?? 0) > 0;
       return (r.available || hasKbc) && (hasPrice || hasKbc);
     })
     .map((room) => {
-      const image = room.images[0] ?? hotel.images[0] ?? "";
+      const image =
+        resolveMediaUrls(room.images)[0] ||
+        hotel.images[0] ||
+        "";
       const tags  = [
         room.bed_type  ? `${room.bed_type} bed`    : "Bed",
         room.size_sqft ? `${room.size_sqft} Sq Ft` : null,
@@ -959,7 +976,7 @@ function mapKbcRoomsToApiRoomTypes(
         id: room.roomTypeId,
         name: room.name,
         description: room.description ?? "",
-        images: room.photos ?? [],
+        images: resolveMediaUrls(room.photos),
         amenities: room.amenities ?? [],
         max_occupancy: room.maxOccupancy,
         available: (room.available ?? 0) > 0,

@@ -67,8 +67,8 @@ const CATEGORIES: AmenityCategory[] = [
   },
   {
     label: "Recreation",
-    chipClass: "border-[#bbdefb] bg-[#e8f4fd] text-[#1565C0]",
-    iconClass: "text-[#1565C0]",
+    chipClass: "border-[#bbdefb] bg-[#e8f4fd] text-[#0636b0]",
+    iconClass: "text-[#0636b0]",
     match: (k) => /gym|fitness|spa|massage|pool|game|sport/.test(k),
   },
   {

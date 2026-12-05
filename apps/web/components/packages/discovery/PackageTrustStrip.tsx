@@ -79,7 +79,7 @@ export type PackageTrustStripProps = {
 export function PackageTrustStrip({ className }: PackageTrustStripProps) {
   return (
     <div
-      aria-label="Why book with Uno Trips"
+      aria-label="Why book with KBC Trip"
       role="group"
       className={cn(
         "w-full rounded-2xl border border-white/20 bg-white/10 px-2.5 py-2 shadow-[0_8px_32px_-12px_rgba(0,0,0,0.45)] backdrop-blur-md sm:px-5 sm:py-3.5",

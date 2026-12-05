@@ -77,7 +77,7 @@ export function TrainsLiveClient() {
               value={station}
               onChange={(event) => setStation(event.target.value.toUpperCase())}
               placeholder="NDLS"
-              className="rounded-xl border border-[#d7e0ee] px-3 py-2.5 font-semibold uppercase outline-none focus:border-[#3264ff]"
+              className="rounded-xl border border-[#d7e0ee] px-3 py-2.5 font-semibold uppercase outline-none focus:border-[#0745d9]"
             />
             <select
               value={hours}
@@ -101,7 +101,7 @@ export function TrainsLiveClient() {
 
         <form onSubmit={loadTrack} className="rounded-2xl border border-[#e6ebf2] bg-white p-5 shadow-sm">
           <div className="flex items-center gap-2 font-bold text-[#0f294d]">
-            <TrainFront className="h-5 w-5 text-[#3264ff]" />
+            <TrainFront className="h-5 w-5 text-[#0745d9]" />
             Track train
           </div>
           <div className="mt-4 grid gap-3">
@@ -109,19 +109,19 @@ export function TrainsLiveClient() {
               value={trainNo}
               onChange={(event) => setTrainNo(event.target.value.replace(/\D/g, '').slice(0, 5))}
               placeholder="12301"
-              className="rounded-xl border border-[#d7e0ee] px-3 py-2.5 font-semibold outline-none focus:border-[#3264ff]"
+              className="rounded-xl border border-[#d7e0ee] px-3 py-2.5 font-semibold outline-none focus:border-[#0745d9]"
             />
             <input
               type="date"
               value={date}
               onChange={(event) => setDate(event.target.value)}
-              className="rounded-xl border border-[#d7e0ee] px-3 py-2.5 outline-none focus:border-[#3264ff]"
+              className="rounded-xl border border-[#d7e0ee] px-3 py-2.5 outline-none focus:border-[#0745d9]"
             />
-            <button type="submit" disabled={busy} className="rounded-xl bg-[#3264ff] px-4 py-2.5 font-bold text-white disabled:opacity-60">
+            <button type="submit" disabled={busy} className="rounded-xl bg-[#0745d9] px-4 py-2.5 font-bold text-white disabled:opacity-60">
               {busy ? <Loader2 className="mx-auto h-4 w-4 animate-spin" /> : 'Track'}
             </button>
             {trainNo.length === 5 && (
-              <Link href={`/trains/${trainNo}`} className="text-sm font-semibold text-[#3264ff]">
+              <Link href={`/trains/${trainNo}`} className="text-sm font-semibold text-[#0745d9]">
                 Open train details →
               </Link>
             )}

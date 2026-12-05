@@ -77,7 +77,7 @@ export function BlogPostShare({
           shareBtn,
           iconSize,
           pillExtra,
-          "border-blue-200/80 bg-blue-50/80 text-blue-800 hover:bg-blue-100",
+          "border-blue-200/80 bg-blue-50/80 text-[#0636b0] hover:bg-blue-100",
         )}
       >
         <Facebook className="h-4 w-4 shrink-0" />

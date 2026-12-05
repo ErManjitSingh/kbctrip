@@ -511,11 +511,11 @@ export function HimachalSpecialLanding({ h1 }: Props) {
     <div className="hs1-root">
       <header className="hs1-header">
         <div className="hs1-header-inner">
-          <a href={ADS.path} className="hs1-logo" aria-label="Uno Trips">
+          <a href={ADS.path} className="hs1-logo" aria-label="KBC Trip">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={`${ADS.img}/logo.png`}
-              alt="Uno Trips Logo"
+              alt="KBC Trip Logo"
               width={120}
               height={40}
               decoding="async"
@@ -703,7 +703,7 @@ export function HimachalSpecialLanding({ h1 }: Props) {
             </a>
           </div>
           <p style={{ marginTop: "1rem", opacity: 0.7, fontSize: "0.78rem" }}>
-            {"\u00A9"} {new Date().getFullYear()} Uno Trips · Himachal tour packages
+            {"\u00A9"} {new Date().getFullYear()} KBC Trip · Himachal tour packages
           </p>
         </div>
       </footer>

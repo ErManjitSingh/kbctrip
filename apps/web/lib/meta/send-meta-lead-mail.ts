@@ -2,10 +2,10 @@ import nodemailer from "nodemailer";
 
 const SMTP_HOST = process.env.META_SMTP_HOST || "smtp.gmail.com";
 const SMTP_PORT = Number(process.env.META_SMTP_PORT || 587);
-const SMTP_USER = process.env.META_SMTP_USER || "unotripsit@gmail.com";
-const SMTP_PASS = process.env.META_SMTP_PASS || "srwg qxtj izrw kcmw";
-const MAIL_FROM = process.env.META_MAIL_FROM || "query@ptwhotels.com";
-const MAIL_TO = (process.env.META_MAIL_TO || "unotripsit@gmail.com,manjitsingh012345@gmail.com")
+const SMTP_USER = process.env.META_SMTP_USER || "";
+const SMTP_PASS = process.env.META_SMTP_PASS || "";
+const MAIL_FROM = process.env.META_MAIL_FROM || "query@kbctrip.com";
+const MAIL_TO = (process.env.META_MAIL_TO || "manjitsingh012345@gmail.com")
   .split(",")
   .map((s) => s.trim())
   .filter(Boolean);
@@ -60,7 +60,7 @@ export async function sendMetaLeadMail(input: MetaLeadMailInput): Promise<boolea
   if (input.message) {
     lines.push("", "Message / Chat:", input.message);
   }
-  lines.push("", "--- Sent from Uno Trips meta landing (Next.js)");
+  lines.push("", "--- Sent from KBC Trip meta landing (Next.js)");
 
   const plain = lines.join("\n");
 
@@ -91,11 +91,11 @@ export async function sendMetaLeadMail(input: MetaLeadMailInput): Promise<boolea
 <table width="600" cellpadding="0" cellspacing="0" style="background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.08);">
 <tr><td style="background:#075e54;color:#fff;padding:16px 24px;font-size:18px;font-weight:bold;">${escapeHtml(subject)}</td></tr>
 <tr><td style="padding:20px 24px;"><table width="100%" cellpadding="0" cellspacing="0" style="font-size:14px;color:#1e293b;">${detailHtml}${messageHtml}</table></td></tr>
-<tr><td style="padding:12px 24px;font-size:11px;color:#94a3b8;border-top:1px solid #e5e7eb;">Sent from Uno Trips meta landing (Next.js)</td></tr>
+<tr><td style="padding:12px 24px;font-size:11px;color:#94a3b8;border-top:1px solid #e5e7eb;">Sent from KBC Trip meta landing (Next.js)</td></tr>
 </table></td></tr></table></body></html>`;
 
   await transporter.sendMail({
-    from: `"Uno Trips" <${MAIL_FROM}>`,
+    from: `"KBC Trip" <${MAIL_FROM}>`,
     to: MAIL_TO,
     subject,
     text: plain,

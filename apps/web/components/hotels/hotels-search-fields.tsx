@@ -300,7 +300,7 @@ export function HotelRoomsGuestsField({
                           next[idx] = Number.parseInt(e.target.value, 10);
                           onChildrenAgesChange(next);
                         }}
-                        className="h-7 w-20 rounded border border-[#e0e0e0] px-1.5 text-[11px] font-semibold text-[#212121] outline-none focus:border-[#2196F3]"
+                        className="h-7 w-20 rounded border border-[#e0e0e0] px-1.5 text-[11px] font-semibold text-[#212121] outline-none focus:border-[#0745d9]"
                       >
                         {Array.from({ length: 18 }, (_, i) => (
                           <option key={i} value={i}>
@@ -317,7 +317,7 @@ export function HotelRoomsGuestsField({
 
           <Button
             type="button"
-            className="mt-4 h-10 w-full rounded-lg bg-[#2196F3] text-sm font-semibold text-white hover:bg-[#1E88E5]"
+            className="mt-4 h-10 w-full rounded-lg bg-[#0745d9] text-sm font-semibold text-white hover:bg-[#0745d9]"
             onClick={() => setOpen(false)}
           >
             Done

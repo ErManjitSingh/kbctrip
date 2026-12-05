@@ -288,7 +288,7 @@ export function HotelLocationField({
                   setOpen(false);
                 }}
               >
-                <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#2196F3]" aria-hidden />
+                <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0745d9]" aria-hidden />
                 <span className="min-w-0">
                   <span className="block font-bold">
                     <span className="font-bold">{l.city}</span>
@@ -317,11 +317,11 @@ export function HotelLocationField({
             nearMeLoading && "cursor-wait opacity-80",
           )}
         >
-          <LocateFixed className="h-5 w-5 text-[#2196F3]" strokeWidth={2} aria-hidden />
+          <LocateFixed className="h-5 w-5 text-[#0745d9]" strokeWidth={2} aria-hidden />
           <span
             className={cn(
               "text-center text-[10px] font-semibold leading-tight sm:text-[11px]",
-              nearMeActive ? "text-[#1976D2]" : "text-[#2196F3]",
+              nearMeActive ? "text-[#0636b0]" : "text-[#0745d9]",
             )}
           >
             {nearMeLoading ? "Locating…" : "Near Me"}

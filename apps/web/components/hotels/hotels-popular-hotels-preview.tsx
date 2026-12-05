@@ -35,7 +35,7 @@ export function HotelsPopularHotelsPreview({ hotels, viewMoreHref }: HotelsPopul
           </div>
           <Link
             href={viewMoreHref}
-            className="inline-flex w-fit items-center gap-1.5 text-[13px] font-bold text-[#1976d2] hover:underline"
+            className="inline-flex w-fit items-center gap-1.5 text-[13px] font-bold text-[#0636b0] hover:underline"
           >
             View more
             <ArrowRight className="h-4 w-4" aria-hidden />

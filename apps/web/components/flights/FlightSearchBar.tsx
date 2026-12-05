@@ -166,7 +166,7 @@ function AirportField({
               <button type="button"
                 onMouseDown={() => { onChange(a); setOpen(false); setQuery(""); }}
                 className="flex w-full items-center gap-3 px-4 py-2.5 text-left hover:bg-[#F0F6FF]">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#E3F2FD] text-[13px] font-bold text-[#1565C0]">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#E3F2FD] text-[13px] font-bold text-[#0636b0]">
                   {a.code}
                 </span>
                 <span className="min-w-0 flex-1">
