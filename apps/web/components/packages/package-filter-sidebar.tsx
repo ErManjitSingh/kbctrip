@@ -105,12 +105,11 @@ function PackageFilterSidebarInner({ tours }: { tours: TourPackage[] }) {
   const active = listingFiltersActive(filters);
 
   const sections = useMemo(() => {
-    const hasDeparture = tours.some((tour) => tour.departureCity?.trim());
     return [
       { key: "price", title: "Price", icon: IndianRupee, options: priceOptions(tours), selected: filters.prices, field: "prices" as const },
       { key: "type", title: "Package type", icon: Tag, options: typeOptions(tours), selected: filters.types, field: "types" as const },
       { key: "days", title: "Duration", icon: CalendarRange, options: durationOptions(tours), selected: filters.durations, field: "durations" as const },
-      { key: "place", title: hasDeparture ? "Departure city" : "Destination", icon: MapPin, options: placeOptions(tours), selected: filters.places, field: "places" as const },
+      { key: "place", title: "Destination", icon: MapPin, options: placeOptions(tours), selected: filters.places, field: "places" as const },
     ].filter((section) => section.options.length > 0);
   }, [tours, filters.prices, filters.types, filters.durations, filters.places]);
 

@@ -71,11 +71,26 @@ export function withListingFilters(current: URLSearchParams, filters: ListingFil
   return query ? `?${query}` : "";
 }
 
+const DESTINATION_KEYWORDS: Array<[string, RegExp]> = [
+  ["Shimla", /shim[al]+a?\b/i], ["Manali", /manali/i], ["Kasol", /kasol/i], ["Manikaran", /manikaran/i],
+  ["Dharamshala", /dharamsh?ala/i], ["Dalhousie", /dalh?ousie/i], ["Amritsar", /amritsar/i],
+  ["Kashmir", /kashmir|srinagar|gulmarg|pahalgam/i], ["Leh Ladakh", /\bleh\b|ladakh/i],
+  ["Sikkim", /sikkim|gangtok/i], ["Darjeeling", /darjeeling/i], ["Rajasthan", /rajasthan|jaipur|jodhpur|udaipur/i],
+  ["Kerala", /kerala|munnar|alleppey|kochi/i], ["Goa", /\bgoa\b/i], ["Uttarakhand", /uttarakhand|nainital|mussoorie|rishikesh/i],
+  ["Gujarat", /somnath|diu|gujarat|dwarka/i], ["Andaman", /andaman/i], ["Dubai", /dubai/i],
+  ["Thailand", /thailand|bangkok|phuket|pattaya/i], ["Bali", /\bbali\b/i],
+];
+
+export function packageDestinations(tour: TourPackage): string[] {
+  const text = `${tour.location ?? ""} ${tour.title ?? ""}`;
+  const found = DESTINATION_KEYWORDS.filter(([, re]) => re.test(text)).map(([name]) => name);
+  if (found.length > 0) return found;
+  const fallback = tour.location?.split(/[,\d(]/)[0]?.trim();
+  return fallback ? [fallback.replace(/\b\w/g, (c) => c.toUpperCase())] : [];
+}
+
 export function packagePlace(tour: TourPackage): string | null {
-  const departure = tour.departureCity?.trim();
-  if (departure) return departure;
-  const destination = tour.location?.split(",")[0]?.trim();
-  return destination || null;
+  return packageDestinations(tour)[0] ?? null;
 }
 
 export function packageTypeLabel(tour: TourPackage): string {
@@ -117,7 +132,15 @@ export function typeOptions(tours: TourPackage[]): FilterOption[] {
 }
 
 export function placeOptions(tours: TourPackage[]): FilterOption[] {
-  return countLabels(tours, packagePlace);
+  const counts = new Map<string, FilterOption>();
+  for (const tour of tours) {
+    for (const label of packageDestinations(tour)) {
+      const cur = counts.get(label);
+      if (cur) cur.count += 1;
+      else counts.set(label, { id: label, label, count: 1 });
+    }
+  }
+  return Array.from(counts.values()).sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
 }
 
 export function tourMatchesListingFilters(tour: TourPackage, filters: ListingFilters): boolean {
@@ -131,8 +154,8 @@ export function tourMatchesListingFilters(tour: TourPackage, filters: ListingFil
     if (!matched) return false;
   }
   if (filters.places.length > 0) {
-    const place = packagePlace(tour);
-    if (!place || !filters.places.includes(place)) return false;
+    const dests = packageDestinations(tour);
+    if (!dests.some((d) => filters.places.includes(d))) return false;
   }
   return true;
 }
