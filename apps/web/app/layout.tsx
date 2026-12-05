@@ -8,6 +8,7 @@ import { RightFloatingRail } from "@/components/layout/right-floating-rail";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { MarketingTracking } from "@/components/marketing/MarketingTracking";
 import { HERO_SLIDES, SITE } from "@/lib/constants";
+import { ButtonShine } from "@/components/ButtonShine";
 import "./kbc-tokens.css";
 import "./globals.css";
 
@@ -141,6 +142,7 @@ export default function RootLayout({
           <KbcSiteHeader />
           {children}
           <RightFloatingRail />
+          <ButtonShine />
         </AppProviders>
         {/* Temporarily disabled: the consent dialog was obstructing mobile CTA controls. */}
         {/* <CookieConsentBanner /> */}
