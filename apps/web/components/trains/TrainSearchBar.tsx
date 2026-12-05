@@ -22,7 +22,7 @@ import { ArrowLeftRight, CalendarDays, ChevronDown, Train } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 // ── Popular stations ──────────────────────────────────────────────────────────
-const POPULAR_STATIONS = [
+export const POPULAR_STATIONS = [
   { code: "NDLS", name: "New Delhi",        city: "Delhi"       },
   { code: "BCT",  name: "Mumbai Central",   city: "Mumbai"      },
   { code: "HWH",  name: "Howrah Junction",  city: "Kolkata"     },
@@ -45,7 +45,7 @@ const POPULAR_STATIONS = [
   { code: "BSB",  name: "Varanasi Jn",      city: "Varanasi"    },
 ];
 
-const CLASSES = [
+export const CLASSES = [
   { value: "ALL", label: "All Classes"            },
   { value: "SL",  label: "Sleeper (SL)"           },
   { value: "3A",  label: "3rd AC (3A)"            },
@@ -114,7 +114,7 @@ function StationInput({ label, value, onChange, placeholder, exclude }: StationI
     <div ref={wrapRef} className="relative flex-1 min-w-0">
       <div className={cn(
         "flex flex-col px-4 py-2.5 cursor-pointer rounded-xl transition-colors",
-        focused ? "bg-orange-50/40" : "hover:bg-surface",
+        focused ? "bg-[#eef3ff]/60" : "hover:bg-surface",
       )}>
         <span className="text-[10px] font-semibold uppercase tracking-wider text-[#9E9E9E] mb-0.5">
           {label}
@@ -138,7 +138,7 @@ function StationInput({ label, value, onChange, placeholder, exclude }: StationI
           {filtered.map(s => (
             <button key={s.code} type="button" onMouseDown={() => select(s)}
               className="flex w-full items-center gap-3 px-3 py-2.5 text-left transition-colors hover:bg-[#F5F7FA]">
-              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-orange-50 text-[11px] font-bold text-primary">
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#eef3ff] text-[11px] font-bold text-primary">
                 {s.code.slice(0, 3)}
               </span>
               <div>
@@ -249,7 +249,7 @@ export function TrainSearchBar({
                 Travel Date
               </span>
               <div className="flex items-center gap-1.5">
-                <CalendarDays className="h-4 w-4 text-[#EF6614] shrink-0" />
+                <CalendarDays className="h-4 w-4 text-[#0745d9] shrink-0" />
                 <span className="text-[15px] font-bold text-[#212121]">
                   {date ? formatDisplayDate(date) : "Select date"}
                 </span>
@@ -289,11 +289,11 @@ export function TrainSearchBar({
                     onMouseDown={() => { setTClass(c.value); setShowClass(false); }}
                     className={cn(
                       "flex w-full items-center justify-between px-4 py-2.5 text-left text-[13px] transition-colors hover:bg-[#F5F7FA]",
-                      tClass === c.value ? "bg-orange-50 font-bold text-primary" : "font-medium text-ink"
+                      tClass === c.value ? "bg-[#eef3ff] font-bold text-primary" : "font-medium text-ink"
                     )}>
                     <span>{c.label}</span>
                     {tClass === c.value && (
-                      <span className="h-2 w-2 rounded-full bg-[#EF6614]" />
+                      <span className="h-2 w-2 rounded-full bg-[#0745d9]" />
                     )}
                   </button>
                 ))}
@@ -304,7 +304,7 @@ export function TrainSearchBar({
           {/* Search button */}
           <div className="flex items-center px-3 py-3 lg:py-0">
             <button type="button" onClick={search}
-              className="flex h-12 w-full lg:w-auto lg:min-w-[130px] items-center justify-center gap-2 rounded-xl bg-[#EF6614] px-6 text-[15px] font-bold tracking-wide text-white shadow-[0_4px_14px_-2px_rgba(239,102,20,0.5)] transition hover:bg-[#E65100] active:scale-[0.98]">
+              className="flex h-12 w-full lg:w-auto lg:min-w-[130px] items-center justify-center gap-2 rounded-xl bg-[#0745d9] px-6 text-[15px] font-bold tracking-wide text-white shadow-[0_4px_14px_-2px_rgba(7,69,217,0.5)] transition hover:bg-[#0636b0] active:scale-[0.98]">
               <Train className="h-4 w-4" />
               Search
             </button>
@@ -326,7 +326,7 @@ export function TrainSearchBar({
               setFromCode(r.from); setFromName(r.fromN);
               setToCode(r.to);   setToName(r.toN);
             }}
-            className="rounded-full border border-[#E0E0E0] bg-white px-3 py-1 text-[11px] font-medium text-[#424242] transition hover:border-[#EF6614] hover:text-[#EF6614]">
+            className="rounded-full border border-[#E0E0E0] bg-white px-3 py-1 text-[11px] font-medium text-[#424242] transition hover:border-[#0745d9] hover:text-[#0745d9]">
             {r.fromN} → {r.toN}
           </button>
         ))}

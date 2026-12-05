@@ -1,5 +1,5 @@
 import { SiteFooter } from '@/components/SiteFooter';
-import { TrainsResultsClient } from '@/components/trains/trains-results-client';
+import { IrctcHandoff } from '@/components/trains/irctc-handoff';
 
 export default async function TrainsResultsPage({
   searchParams,
@@ -13,9 +13,9 @@ export default async function TrainsResultsPage({
   const coachClass = (params.class || 'ALL').toUpperCase();
 
   return (
-    <div className="min-h-screen bg-[#f4f7fb]">
+    <div className="min-h-screen bg-[#f4f7ff]">
       <main className="mx-auto max-w-[1120px] px-4 py-8 sm:px-6">
-        <TrainsResultsClient from={from} to={to} date={date} coachClass={coachClass} />
+        <IrctcHandoff from={from} to={to} date={date} coachClass={coachClass} />
       </main>
       <SiteFooter />
     </div>
