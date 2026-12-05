@@ -57,6 +57,8 @@ export default function HomePage() {
           <TravelSearch scope="banner" />
         </div>
 
+        <DestinationShowcase />
+
         <HomeBoardSlider className="home-board-desktop" />
 
         <Link href="/packages?q=Goa" className="home-phone-spot" aria-label="Goa Packages, flat 35% off">
@@ -72,7 +74,6 @@ export default function HomePage() {
           </span>
         </Link>
 
-        <DestinationShowcase />
         <HomePackagesSection />
         <HomeStaysSection />
         <OfferShowcase />
