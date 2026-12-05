@@ -90,9 +90,9 @@ function MiniCalendar({
               className={cn(
                 "mx-auto flex h-8 w-8 items-center justify-center rounded-full text-[13px] font-medium transition-colors",
                 isDisabled  && "cursor-not-allowed text-[#BDBDBD]",
-                !isDisabled && !isSelected && "text-[#212121] hover:bg-[#FFF3E0]",
-                inRange     && !isSelected && "rounded-none bg-[#FFF3E0]",
-                isSelected  && "bg-[#EF6614] font-bold text-white",
+                !isDisabled && !isSelected && "text-[#212121] hover:bg-[#eef3ff]",
+                inRange     && !isSelected && "rounded-none bg-[#eef3ff]",
+                isSelected  && "bg-[#0745d9] font-bold text-white",
               )}>
               {day}
             </button>
@@ -134,7 +134,7 @@ function AirportField({
     <div ref={wrapRef} className="relative flex min-w-0 flex-1 flex-col">
       <button type="button"
         onClick={() => { setOpen(true); setQuery(""); setTimeout(() => { inputRef.current?.focus(); }, 30); }}
-        className="flex min-h-[90px] w-full items-start gap-3 px-5 py-4 text-left transition-colors hover:bg-[#F0F6FF]">
+        className="flex min-h-[90px] w-full items-start gap-3 px-5 py-4 text-left transition-colors hover:bg-[#f4f7ff]">
         <Plane className="mt-1 h-5 w-5 shrink-0 text-[#9E9E9E]" strokeWidth={1.5} />
         <span className="min-w-0 flex-1">
           <span className="block text-[12px] font-normal text-[#9E9E9E]">{label}</span>
@@ -165,7 +165,7 @@ function AirportField({
             <li key={a.code}>
               <button type="button"
                 onMouseDown={() => { onChange(a); setOpen(false); setQuery(""); }}
-                className="flex w-full items-center gap-3 px-4 py-2.5 text-left hover:bg-[#F0F6FF]">
+                className="flex w-full items-center gap-3 px-4 py-2.5 text-left hover:bg-[#f4f7ff]">
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#E3F2FD] text-[13px] font-bold text-[#0636b0]">
                   {a.code}
                 </span>
@@ -212,7 +212,7 @@ function DateField({
     <div ref={wrapRef} className="relative flex min-w-0 flex-1 flex-col">
       <button type="button"
         onClick={() => { if (onActivate) onActivate(); setOpen((o) => !o); }}
-        className="flex min-h-[90px] w-full items-start gap-3 px-5 py-4 text-left transition-colors hover:bg-[#F0F6FF]">
+        className="flex min-h-[90px] w-full items-start gap-3 px-5 py-4 text-left transition-colors hover:bg-[#f4f7ff]">
         <Calendar className="mt-1 h-5 w-5 shrink-0 text-[#9E9E9E]" strokeWidth={1.5} />
         <span className="min-w-0 flex-1">
           <span className="flex items-center gap-1 text-[12px] font-normal text-[#9E9E9E]">
@@ -280,7 +280,7 @@ function TravellersField({
   return (
     <div ref={wrapRef} className="relative flex min-w-0 flex-1 flex-col">
       <button type="button" onClick={() => setOpen((o) => !o)}
-        className="flex min-h-[90px] w-full items-start gap-3 px-5 py-4 text-left transition-colors hover:bg-[#F0F6FF]">
+        className="flex min-h-[90px] w-full items-start gap-3 px-5 py-4 text-left transition-colors hover:bg-[#f4f7ff]">
         <Users className="mt-1 h-5 w-5 shrink-0 text-[#9E9E9E]" strokeWidth={1.5} />
         <span className="min-w-0 flex-1">
           <span className="flex items-center gap-1 text-[12px] font-normal text-[#9E9E9E]">
@@ -312,14 +312,14 @@ function TravellersField({
                   <button type="button"
                     disabled={counts[key] <= min}
                     onClick={() => onCounts({ ...counts, [key]: Math.max(min, counts[key] - 1) })}
-                    className="flex h-8 w-8 items-center justify-center rounded-full border border-[#E0E0E0] text-[#616161] hover:border-[#EF6614] hover:text-[#EF6614] disabled:opacity-30">
+                    className="flex h-8 w-8 items-center justify-center rounded-full border border-[#E0E0E0] text-[#616161] hover:border-[#0745d9] hover:text-[#0745d9] disabled:opacity-30">
                     <Minus className="h-4 w-4" strokeWidth={2} />
                   </button>
                   <span className="w-5 text-center text-[15px] font-bold text-[#212121]">{counts[key]}</span>
                   <button type="button"
                     disabled={total >= 9}
                     onClick={() => onCounts({ ...counts, [key]: counts[key] + 1 })}
-                    className="flex h-8 w-8 items-center justify-center rounded-full border border-[#E0E0E0] text-[#616161] hover:border-[#EF6614] hover:text-[#EF6614] disabled:opacity-30">
+                    className="flex h-8 w-8 items-center justify-center rounded-full border border-[#E0E0E0] text-[#616161] hover:border-[#0745d9] hover:text-[#0745d9] disabled:opacity-30">
                     <Plus className="h-4 w-4" strokeWidth={2} />
                   </button>
                 </div>
@@ -336,7 +336,7 @@ function TravellersField({
                   className={cn(
                     "rounded-lg border px-3 py-2 text-[12px] font-semibold text-left transition-colors",
                     cabin === val
-                      ? "border-[#EF6614] bg-[#FFF3E0] text-[#EF6614]"
+                      ? "border-[#0745d9] bg-[#eef3ff] text-[#0745d9]"
                       : "border-[#E0E0E0] text-[#616161] hover:bg-[#F5F5F5]",
                   )}>
                   {lbl}
@@ -346,7 +346,7 @@ function TravellersField({
           </div>
 
           <button type="button" onClick={() => setOpen(false)}
-            className="mt-4 h-10 w-full rounded-xl bg-[#EF6614] text-[13px] font-bold text-white hover:bg-[#E65100]">
+            className="mt-4 h-10 w-full rounded-xl bg-[#0745d9] text-[13px] font-bold text-white hover:bg-[#E65100]">
             Done
           </button>
         </div>
@@ -422,7 +422,7 @@ export function FlightSearchBar({ onSearch, searching = false, className }: Flig
               <label key={t} className="flex cursor-pointer items-center gap-2 text-sm font-medium text-white select-none">
                 <span className={cn(
                   "relative flex h-4 w-4 items-center justify-center rounded-full border-2 transition-colors",
-                  tripType === t ? "border-[#EF6614] bg-[#EF6614]" : "border-white/70 bg-transparent",
+                  tripType === t ? "border-[#0745d9] bg-[#0745d9]" : "border-white/70 bg-transparent",
                 )}>
                   {tripType === t && <span className="h-1.5 w-1.5 rounded-full bg-white" />}
                 </span>
@@ -454,7 +454,7 @@ export function FlightSearchBar({ onSearch, searching = false, className }: Flig
           {/* Swap */}
           <div className="relative flex items-center justify-center sm:self-center">
             <button type="button" onClick={swap} aria-label="Swap airports"
-              className="absolute left-1/2 z-10 flex h-9 w-9 -translate-x-1/2 items-center justify-center rounded-full border-2 border-[#EEEEEE] bg-white text-[#9E9E9E] shadow-sm transition-colors hover:border-[#EF6614] hover:text-[#EF6614] sm:relative sm:left-auto sm:translate-x-0 sm:mx-[-1px]">
+              className="absolute left-1/2 z-10 flex h-9 w-9 -translate-x-1/2 items-center justify-center rounded-full border-2 border-[#EEEEEE] bg-white text-[#9E9E9E] shadow-sm transition-colors hover:border-[#0745d9] hover:text-[#0745d9] sm:relative sm:left-auto sm:translate-x-0 sm:mx-[-1px]">
               <ArrowLeftRight className="h-4 w-4" strokeWidth={2} />
             </button>
             <div className="hidden h-[90px] w-[1px] sm:block sm:invisible" />
@@ -502,7 +502,7 @@ export function FlightSearchBar({ onSearch, searching = false, className }: Flig
         {/* Search button — full width below on mobile, bottom-centre on desktop */}
         <div className="flex border-t border-[#EEEEEE] p-3 sm:border-t-0 sm:p-0 sm:justify-center sm:pb-4">
           <button type="button" disabled={searching} onClick={() => void handleSearch()}
-            className="h-[52px] w-full rounded-full bg-[#EF6614] px-10 text-[15px] font-bold tracking-[0.07em] text-white shadow-[0_4px_14px_-2px_rgba(239,102,20,0.5)] transition-colors hover:bg-[#E65100] disabled:cursor-wait disabled:opacity-70 sm:w-auto sm:min-w-[200px]">
+            className="h-[52px] w-full rounded-full bg-[#0745d9] px-10 text-[15px] font-bold tracking-[0.07em] text-white shadow-[0_4px_14px_-2px_rgba(239,102,20,0.5)] transition-colors hover:bg-[#E65100] disabled:cursor-wait disabled:opacity-70 sm:w-auto sm:min-w-[200px]">
             {searching ? "Searching…" : "SEARCH FLIGHTS"}
           </button>
         </div>
