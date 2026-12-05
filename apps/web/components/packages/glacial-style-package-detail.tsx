@@ -338,17 +338,17 @@ export function GlacialStylePackageDetail({
     <main className="min-h-screen bg-[#f4f7ff] pb-28 pt-0 text-[#172033] md:pt-3 xl:pb-16">
       <section className="relative z-30 hidden pb-2.5 pt-2 sm:block">
         <div className="mx-auto w-full max-w-[1240px] px-4 lg:px-0">
-          <div className="flex flex-wrap items-stretch overflow-visible rounded-b-2xl rounded-t-none border border-[#e4e8ee] bg-white shadow-[0_10px_30px_-22px_rgba(15,23,42,0.35)]">
+          <div className="flex flex-wrap items-stretch overflow-visible rounded-2xl border border-[#dbe6ff] bg-white shadow-[0_18px_40px_-24px_rgba(7,69,217,0.45)]">
             <div className="flex min-w-0 flex-1 items-stretch">
-              <div className="flex min-w-0 flex-[1.15] items-center gap-3 border-r border-[#ECEEF2] px-4 py-3 sm:px-5">
+              <div className="flex min-w-0 flex-[1.15] items-center gap-3 border-r border-[#ECEEF2] px-4 py-4 sm:px-6">
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#eef3ff] text-[#0745d9]">
                   <MapPin className="h-4 w-4" strokeWidth={2} />
                 </span>
                 <div className="min-w-0">
-                  <p className="text-[9px] font-bold uppercase tracking-[0.12em] text-[#9aa1ad]">
+                  <p className="text-[11px] font-semibold tracking-normal text-[#667085]">
                     Starts from
                   </p>
-                  <p className="mt-0.5 truncate text-[14px] font-bold leading-tight text-[#20242c]">
+                  <p className="mt-0.5 truncate text-[16px] font-extrabold leading-tight text-[#0f172a]">
                     New Delhi
                   </p>
                 </div>
@@ -361,17 +361,16 @@ export function GlacialStylePackageDetail({
                     event.stopPropagation();
                     setTopDateOpen(true);
                   }}
-                  className="flex w-full items-center gap-3 px-4 py-3 text-left transition hover:bg-[#eef3ff]/45 sm:px-5"
+                  className="flex w-full items-center gap-3 px-4 py-4 text-left transition hover:bg-[#eef3ff]/60 sm:px-6"
                 >
-                  <CalendarDays
-                    className="h-4 w-4 shrink-0 text-[#737b88]"
-                    strokeWidth={1.75}
-                  />
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#eef3ff] text-[#0745d9]">
+                    <CalendarDays className="h-4 w-4" strokeWidth={2} />
+                  </span>
                   <span className="min-w-0">
-                    <span className="block text-[9px] font-bold uppercase tracking-[0.12em] text-[#9aa1ad]">
+                    <span className="block text-[11px] font-semibold tracking-normal text-[#667085]">
                       Travelling on
                     </span>
-                    <span className="mt-0.5 block truncate text-[14px] font-bold leading-tight text-[#20242c]">
+                    <span className="mt-0.5 block truncate text-[16px] font-extrabold leading-tight text-[#0f172a]">
                       {travelDate(selectedTravelDate)}
                     </span>
                   </span>
@@ -396,16 +395,24 @@ export function GlacialStylePackageDetail({
                 />
               </div>
             </div>
-            <div className="flex items-center border-l border-[#ECEEF2] p-3">
+            <div className="flex items-center gap-4 border-l border-[#ECEEF2] px-4 py-3 sm:px-5">
+              {totalPrice > 0 && (
+                <div className="hidden text-right lg:block">
+                  <p className="text-[11px] font-semibold text-[#667085]">Total package</p>
+                  <p className="text-[18px] font-extrabold leading-tight tracking-tight text-[#0745d9]">
+                    ₹{formatMoney(totalPrice)}
+                  </p>
+                </div>
+              )}
               <button
                 type="button"
                 onClick={onBook}
-                className="h-11 rounded-xl bg-[#0745d9] px-8 text-[13px] font-bold text-white shadow-[0_8px_16px_-8px_rgba(7, 69, 217,0.72)] transition hover:bg-[#0636b0]"
+                className="h-12 rounded-xl bg-gradient-to-r from-[#0636b0] via-[#0745d9] to-[#2f66ee] px-8 text-sm font-bold text-white shadow-[0_10px_20px_-8px_rgba(7,69,217,0.7)] transition hover:-translate-y-0.5"
               >
                 Book Now
               </button>
             </div>
-            <div className="basis-full flex items-center justify-between gap-4 rounded-b-2xl border-t border-[#edf0f3] bg-[#fbfcfd] px-5 py-2 text-[11px] text-[#657080]">
+            <div className="basis-full flex items-center justify-between gap-4 rounded-b-2xl border-t border-[#e3e9f7] bg-[#f5f8ff] px-5 py-2.5 text-xs text-[#475467]">
               <div className="flex items-center gap-4">
                 <span className="font-semibold text-[#3f4856]">
                   {nights} Nights / {tour.durationDays} Days

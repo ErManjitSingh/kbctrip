@@ -461,19 +461,25 @@ export function TravellerSelector({
         className={cn(
           "flex w-full items-center gap-3 text-left transition",
           compact
-            ? "hover:bg-[#eef3ff]/45 px-4 py-3 sm:px-5"
+            ? "hover:bg-[#eef3ff]/60 px-4 py-4 sm:px-6"
             : "rounded-xl border border-[#e4e7ed] bg-[#f8fafc] px-3 min-h-14 hover:border-[#0745d9]/40",
         )}
       >
-        <Users
-          className="h-4 w-4 shrink-0 text-[#737b88]"
-          strokeWidth={1.75}
-        />
+        {compact ? (
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#eef3ff] text-[#0745d9]">
+            <Users className="h-4 w-4" strokeWidth={2} />
+          </span>
+        ) : (
+          <Users
+            className="h-4 w-4 shrink-0 text-[#737b88]"
+            strokeWidth={1.75}
+          />
+        )}
         <span className="min-w-0 flex-1">
-          <span className="block text-[9px] font-bold uppercase tracking-[0.12em] text-[#9aa1ad]">
+          <span className={compact ? "block text-[11px] font-semibold text-[#667085]" : "block text-[9px] font-bold uppercase tracking-[0.12em] text-[#9aa1ad]"}>
             Travellers
           </span>
-          <span className="mt-0.5 block truncate text-[14px] font-bold leading-tight text-[#20242c]">
+          <span className={compact ? "mt-0.5 block truncate text-[16px] font-extrabold leading-tight text-[#0f172a]" : "mt-0.5 block truncate text-[14px] font-bold leading-tight text-[#20242c]"}>
             {summary}
           </span>
         </span>
