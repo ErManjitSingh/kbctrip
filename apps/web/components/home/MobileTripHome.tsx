@@ -122,7 +122,7 @@ export function MobileTripHome() {
         <div className="mtrip-rail">
           {INSPIRED.map((place) => (
             <Link key={place.name} href={place.href} className="mtrip-card">
-              <img src={place.image} alt="" />
+              <img src={place.image} alt="" loading="lazy" decoding="async" />
               <strong>{place.name}</strong>
             </Link>
           ))}

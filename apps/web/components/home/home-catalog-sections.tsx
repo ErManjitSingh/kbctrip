@@ -143,6 +143,8 @@ function TripPhoto({ urls }: { urls: string[] }) {
       className="home-trip-photo"
       src={src}
       alt=""
+      loading="lazy"
+      decoding="async"
       onError={() => setIndex((current) => (current + 1 < urls.length ? current + 1 : current))}
     />
   );

@@ -28,44 +28,44 @@ export function SiteFooter() {
                 <address>{SITE.address}</address>
               </li>
             </ul>
-            <Link href="/app" className="kf-app">
+            <Link prefetch={false} href="/app" className="kf-app">
               <Smartphone size={17} aria-hidden /> Get the KBC Trip app <ArrowRight size={15} aria-hidden />
             </Link>
           </div>
 
           <nav className="kf-col" aria-label="Travel services">
             <h2>Travel</h2>
-            <Link href="/hotels">Hotels</Link>
-            <Link href="/packages">Holiday packages</Link>
-            <Link href="/cabs">Cabs</Link>
-            <Link href="/flights">Flights</Link>
-            <Link href="/trains">Trains</Link>
-            <Link href="/buses">Buses</Link>
+            <Link prefetch={false} href="/hotels">Hotels</Link>
+            <Link prefetch={false} href="/packages">Holiday packages</Link>
+            <Link prefetch={false} href="/cabs">Cabs</Link>
+            <Link prefetch={false} href="/flights">Flights</Link>
+            <Link prefetch={false} href="/trains">Trains</Link>
+            <Link prefetch={false} href="/buses">Buses</Link>
           </nav>
 
           <nav className="kf-col" aria-label="Popular destinations">
             <h2>Destinations</h2>
             {DESTINATIONS.map((d) => (
-              <Link key={d} href={`/packages?q=${encodeURIComponent(d)}`}>{d} packages</Link>
+              <Link prefetch={false} key={d} href={`/packages?q=${encodeURIComponent(d)}`}>{d} packages</Link>
             ))}
           </nav>
 
           <nav className="kf-col" aria-label="Company information">
             <h2>Company</h2>
-            <Link href="/about">About us</Link>
-            <Link href="/offers">Offers</Link>
-            <Link href="/careers">Careers</Link>
-            <Link href="/contact">Contact</Link>
-            <Link href="/partner">List your hotel</Link>
+            <Link prefetch={false} href="/about">About us</Link>
+            <Link prefetch={false} href="/offers">Offers</Link>
+            <Link prefetch={false} href="/careers">Careers</Link>
+            <Link prefetch={false} href="/contact">Contact</Link>
+            <Link prefetch={false} href="/partner">List your hotel</Link>
           </nav>
 
           <nav className="kf-col" aria-label="Customer support">
             <h2>Support</h2>
-            <Link href="/help">Help centre</Link>
-            <Link href="/account/bookings">Manage booking</Link>
-            <Link href="/cancellation">Cancellations</Link>
-            <Link href="/safety">Safety</Link>
-            <Link href="/login">Sign in</Link>
+            <Link prefetch={false} href="/help">Help centre</Link>
+            <Link prefetch={false} href="/account/bookings">Manage booking</Link>
+            <Link prefetch={false} href="/cancellation">Cancellations</Link>
+            <Link prefetch={false} href="/safety">Safety</Link>
+            <Link prefetch={false} href="/login">Sign in</Link>
           </nav>
         </div>
 
@@ -78,9 +78,9 @@ export function SiteFooter() {
         <div className="kf-bottom">
           <span>© {new Date().getFullYear()} KBC Trip. All rights reserved.</span>
           <div className="kf-bottom-links">
-            <Link href="/terms">Terms</Link>
-            <Link href="/privacy">Privacy</Link>
-            <Link href="/cookies">Cookies</Link>
+            <Link prefetch={false} href="/terms">Terms</Link>
+            <Link prefetch={false} href="/privacy">Privacy</Link>
+            <Link prefetch={false} href="/cookies">Cookies</Link>
           </div>
           <span className="kf-locale">India · INR</span>
         </div>

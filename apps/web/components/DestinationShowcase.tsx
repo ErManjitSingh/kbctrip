@@ -106,6 +106,8 @@ function CardPhoto({ photos }: { photos: string[] }) {
       className="where-next-photo"
       src={src}
       alt=""
+      loading="lazy"
+      decoding="async"
       onError={() => setIndex((current) => current + 1)}
     />
   );
@@ -231,7 +233,7 @@ export function DestinationShowcase() {
       <div className="where-next-phone">
         {PHONE_PICKS.map((pick) => (
           <Link key={pick.name} href={pick.href} className="where-next-card" aria-label={pick.name}>
-            <img className="where-next-photo" src={pick.image} alt="" />
+            <img className="where-next-photo" src={pick.image} alt="" loading="lazy" decoding="async" />
             <span className="where-next-shade" aria-hidden />
             <span className="where-next-copy">
               <strong>{pick.name}</strong>
