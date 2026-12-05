@@ -1,61 +1,89 @@
 import Link from 'next/link';
+import { ArrowRight, BadgeCheck, Headphones, Mail, MapPin, Phone, ShieldCheck, Smartphone } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
 import { SITE } from '@/lib/constants';
 import './site-footer.css';
 
+const DESTINATIONS = ['Manali', 'Shimla', 'Kashmir', 'Goa', 'Kerala', 'Rajasthan', 'Dubai', 'Thailand'];
+
 export function SiteFooter() {
   return (
-    <footer className="site-footer">
-      <div className="page-width site-footer-top">
-        <div className="footer-brand-block">
-          <BrandLogo tone="light" size="lg" />
-          <p>Verified stays across India. Hotels, packages, and cabs in one account.</p>
-          <a className="footer-mail" href={`tel:+${SITE.whatsappPhoneDigits}`}>{SITE.phone}</a>
-          <a className="footer-mail" href={`mailto:${SITE.email}`}>{SITE.email}</a>
-          <p className="footer-address">{SITE.address}</p>
-        </div>
+    <footer className="kf">
+      <div className="kf-wrap">
+        <div className="kf-main">
+          <div className="kf-brand">
+            <BrandLogo tone="ink" size="lg" />
+            <p>Verified stays across India. Hotels, packages and cabs in one account.</p>
+            <ul className="kf-contact">
+              <li>
+                <span aria-hidden><Phone size={15} /></span>
+                <a href={`tel:+${SITE.whatsappPhoneDigits}`}>{SITE.phone}</a>
+              </li>
+              <li>
+                <span aria-hidden><Mail size={15} /></span>
+                <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+              </li>
+              <li>
+                <span aria-hidden><MapPin size={15} /></span>
+                <address>{SITE.address}</address>
+              </li>
+            </ul>
+            <Link href="/app" className="kf-app">
+              <Smartphone size={17} aria-hidden /> Get the KBC Trip app <ArrowRight size={15} aria-hidden />
+            </Link>
+          </div>
 
-        <div className="footer-nav-grid">
-          <nav className="footer-column" aria-label="Travel services">
+          <nav className="kf-col" aria-label="Travel services">
             <h2>Travel</h2>
-            <Link href="/hotels">Stays</Link>
+            <Link href="/hotels">Hotels</Link>
+            <Link href="/packages">Holiday packages</Link>
+            <Link href="/cabs">Cabs</Link>
             <Link href="/flights">Flights</Link>
             <Link href="/trains">Trains</Link>
             <Link href="/buses">Buses</Link>
-            <Link href="/packages">Packages</Link>
           </nav>
-          <nav className="footer-column" aria-label="Company information">
+
+          <nav className="kf-col" aria-label="Popular destinations">
+            <h2>Destinations</h2>
+            {DESTINATIONS.map((d) => (
+              <Link key={d} href={`/packages?q=${encodeURIComponent(d)}`}>{d} packages</Link>
+            ))}
+          </nav>
+
+          <nav className="kf-col" aria-label="Company information">
             <h2>Company</h2>
-            <Link href="/about">About</Link>
+            <Link href="/about">About us</Link>
             <Link href="/offers">Offers</Link>
             <Link href="/careers">Careers</Link>
             <Link href="/contact">Contact</Link>
+            <Link href="/partner">List your hotel</Link>
           </nav>
-          <nav className="footer-column" aria-label="Customer support">
+
+          <nav className="kf-col" aria-label="Customer support">
             <h2>Support</h2>
             <Link href="/help">Help centre</Link>
             <Link href="/account/bookings">Manage booking</Link>
             <Link href="/cancellation">Cancellations</Link>
             <Link href="/safety">Safety</Link>
-          </nav>
-          <nav className="footer-column" aria-label="Account">
-            <h2>Account</h2>
             <Link href="/login">Sign in</Link>
-            <Link href="/signup">Join KBC Trip</Link>
-            <Link href="/account">My account</Link>
-            <Link href="/account/bookings">My trips</Link>
           </nav>
         </div>
-      </div>
 
-      <div className="page-width footer-bottom">
-        <span>© {new Date().getFullYear()} KBC Trip</span>
-        <div className="footer-bottom-links">
-          <Link href="/terms">Terms</Link>
-          <Link href="/privacy">Privacy</Link>
-          <Link href="/cookies">Cookies</Link>
+        <ul className="kf-trust" aria-label="Why book with KBC Trip">
+          <li><BadgeCheck size={20} aria-hidden /><b>Verified stays</b><span>Every hotel is checked by our team</span></li>
+          <li><ShieldCheck size={20} aria-hidden /><b>Secure payments</b><span>Safe checkout on every booking</span></li>
+          <li><Headphones size={20} aria-hidden /><b>24/7 support</b><span>Real people, before and during your trip</span></li>
+        </ul>
+
+        <div className="kf-bottom">
+          <span>© {new Date().getFullYear()} KBC Trip. All rights reserved.</span>
+          <div className="kf-bottom-links">
+            <Link href="/terms">Terms</Link>
+            <Link href="/privacy">Privacy</Link>
+            <Link href="/cookies">Cookies</Link>
+          </div>
+          <span className="kf-locale">India · INR</span>
         </div>
-        <span className="footer-locale">India · INR</span>
       </div>
     </footer>
   );
