@@ -24,14 +24,14 @@ export function HotelSearchLoadingOverlay({
     >
       <div className="relative flex h-14 w-14 items-center justify-center">
         <span
-          className="absolute inset-0 animate-ping rounded-full bg-[#0f766e]/20"
+          className="absolute inset-0 animate-ping rounded-full bg-[#0745d9]/20"
           aria-hidden
         />
         <span
-          className="absolute inset-1 animate-pulse rounded-full border-2 border-[#0f766e]/30"
+          className="absolute inset-1 animate-pulse rounded-full border-2 border-[#0745d9]/30"
           aria-hidden
         />
-        <Loader2 className="relative h-9 w-9 animate-spin text-[#0f766e]" aria-hidden />
+        <Loader2 className="relative h-9 w-9 animate-spin text-[#0745d9]" aria-hidden />
       </div>
       <p className="mt-4 text-sm font-bold tracking-wide text-[#212121]">{title}</p>
       <p className="mt-1 text-xs text-[#757575]">{subtitle}</p>

@@ -17,7 +17,7 @@ type HotelDetailReviewsProps = {
 
 const INITIAL_VISIBLE = 4;
 
-const AVATAR_PALETTE = ["#1e293b","#3730a3","#166534","#92400e","#1e3a5f","#6b21a8","#134e4a"];
+const AVATAR_PALETTE = ["#1e293b","#3730a3","#166534","#92400e","#1e3a5f","#6b21a8","#0636b0"];
 function avatarColor(i: string) { return AVATAR_PALETTE[Math.max(0, i.charCodeAt(0) - 65) % AVATAR_PALETTE.length]; }
 function reviewerInitial(a: string) { return (a.replace(/^[^#]*#?/, "").trim().charAt(0) || "G").toUpperCase(); }
 function fmtDate(raw: string) {
@@ -148,7 +148,7 @@ export function HotelDetailReviews({ hotel, cityName = "", apiReviews, className
           <button
             type="button"
             onClick={() => setWriteOpen((v) => !v)}
-            className="flex items-center gap-1.5 text-[12px] font-semibold text-[#424242] hover:text-[#0f766e]"
+            className="flex items-center gap-1.5 text-[12px] font-semibold text-[#424242] hover:text-[#0745d9]"
           >
             <ChevronDown className={cn("h-3.5 w-3.5 transition-transform", writeOpen && "rotate-180")} aria-hidden />
             Write a review
@@ -176,7 +176,7 @@ export function HotelDetailReviews({ hotel, cityName = "", apiReviews, className
           <button
             type="button"
             onClick={() => setShowAll((v) => !v)}
-            className="mt-1 border-t border-[#f2f2f2] pt-3 text-[12px] font-semibold text-[#424242] underline-offset-2 hover:text-[#0f766e] hover:underline"
+            className="mt-1 border-t border-[#f2f2f2] pt-3 text-[12px] font-semibold text-[#424242] underline-offset-2 hover:text-[#0745d9] hover:underline"
           >
             {showAll ? "Show fewer" : `View all ${reviews.length} reviews`}
           </button>

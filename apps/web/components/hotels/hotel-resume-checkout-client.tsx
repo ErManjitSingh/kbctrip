@@ -126,7 +126,7 @@ export function HotelResumeCheckoutClient() {
       <>
         <main className="min-h-screen bg-[#f5f5f5] px-4 py-16">
           <div className="mx-auto max-w-lg rounded-2xl border border-[#FFCDD2] bg-white p-8 text-center shadow-sm">
-            <AlertTriangle className="mx-auto h-12 w-12 text-[#0d9488]" aria-hidden />
+            <AlertTriangle className="mx-auto h-12 w-12 text-[#0745d9]" aria-hidden />
             <h1 className="mt-4 text-xl font-bold text-[#212121]">Checkout unavailable</h1>
             <p className="mt-2 text-sm text-[#616161]">{error ?? "Hotel not found."}</p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">

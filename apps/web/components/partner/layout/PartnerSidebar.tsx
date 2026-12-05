@@ -37,11 +37,11 @@ function KycBadge({ isVerified }: { isVerified: boolean }) {
       display: "inline-flex", alignItems: "center", gap: 5,
       padding: "4px 10px", borderRadius: 9999,
       fontSize: 11, fontWeight: 600, letterSpacing: "0.03em",
-      background: isVerified ? "rgba(22,163,74,0.08)" : "rgba(201,168,76,0.1)",
-      color:      isVerified ? "#15803d" : "#9B7D32",
-      border:     `1px solid ${isVerified ? "rgba(22,163,74,0.2)" : "rgba(201,168,76,0.25)"}`,
+      background: isVerified ? "rgba(7, 69, 217,0.08)" : "rgba(201,168,76,0.1)",
+      color:      isVerified ? "#0636b0" : "#9B7D32",
+      border:     `1px solid ${isVerified ? "rgba(7, 69, 217,0.2)" : "rgba(201,168,76,0.25)"}`,
     }}>
-      <span style={{ width: 6, height: 6, borderRadius: "50%", flexShrink: 0, background: isVerified ? "#16a34a" : "#C9A84C" }} />
+      <span style={{ width: 6, height: 6, borderRadius: "50%", flexShrink: 0, background: isVerified ? "#0745d9" : "#C9A84C" }} />
       {isVerified ? "KYC Verified" : "KYC Pending"}
     </div>
   );

@@ -69,7 +69,7 @@ export function AccountChangePassword() {
         <Input id="acct-confirm-pw" type="password" minLength={8} value={confirm} onChange={(e) => setConfirm(e.target.value)} required disabled={loading} className="h-11 rounded-xl" />
       </div>
       {error ? <p className="rounded-lg bg-red-50 px-3 py-2 text-[12px] text-red-600">{error}</p> : null}
-      {success ? <p className="rounded-lg bg-emerald-50 px-3 py-2 text-[12px] text-emerald-700">{success}</p> : null}
+      {success ? <p className="rounded-lg bg-[#eef3ff] px-3 py-2 text-[12px] text-[#0745d9]">{success}</p> : null}
       <Button type="submit" disabled={loading} className="h-11 rounded-xl bg-[#0745d9] font-bold hover:bg-[#0636b0]">
         {loading ? <Loader2 className="h-4 w-4 animate-spin" aria-hidden /> : "Update password"}
       </Button>

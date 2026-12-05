@@ -76,7 +76,7 @@ export function PackagePriceCard({
             Starts from
           </p>
           {hasDiscount && discountPct > 0 ? (
-            <span className="rounded bg-emerald-50 px-1.5 py-0.5 text-[10px] font-bold text-emerald-700">
+            <span className="rounded bg-[#eef3ff] px-1.5 py-0.5 text-[10px] font-bold text-[#0745d9]">
               {discountPct}% off
             </span>
           ) : null}

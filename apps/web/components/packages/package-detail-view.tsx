@@ -195,10 +195,10 @@ function ItinerarySetupLoader({ tour }: { tour: TourPackage }) {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_15%_10%,rgba(255,122,0,0.38),transparent_33%),radial-gradient(circle_at_86%_85%,rgba(40,110,255,0.36),transparent_38%),linear-gradient(135deg,rgba(11,27,51,0.98),rgba(20,45,79,0.94))]" />
           <div className="relative mx-auto flex max-w-4xl flex-col items-center text-center text-white">
             <div className="relative mb-7 grid h-20 w-20 place-items-center rounded-[26px] bg-white/12 ring-1 ring-white/25 backdrop-blur-md">
-              <PlaneTakeoff className="h-9 w-9 animate-[bounce_1.8s_ease-in-out_infinite] text-[#5eead4]" />
+              <PlaneTakeoff className="h-9 w-9 animate-[bounce_1.8s_ease-in-out_infinite] text-[#9db9ee]" />
               <span className="absolute -bottom-3 h-2 w-10 rounded-full bg-black/25 blur-sm" />
             </div>
-            <p className="text-xs font-bold uppercase tracking-[0.28em] text-[#5eead4]">KBC Trip is planning your escape</p>
+            <p className="text-xs font-bold uppercase tracking-[0.28em] text-[#9db9ee]">KBC Trip is planning your escape</p>
             <h1 className="mt-4 max-w-2xl text-3xl font-extrabold tracking-[-0.04em] sm:text-5xl">Loading your itinerary</h1>
             <p className="mt-4 max-w-xl text-base leading-relaxed text-white/75 sm:text-lg">We&apos;re bringing together your verified hotels, private transfers, and day-by-day experiences for {tour.title}.</p>
 
@@ -214,7 +214,7 @@ function ItinerarySetupLoader({ tour }: { tour: TourPackage }) {
             </div>
 
             <div className="mt-10 w-full max-w-xl">
-              <div className="h-2 overflow-hidden rounded-full bg-white/15"><span className="block h-full w-2/3 rounded-full bg-gradient-to-r from-[#0d9488] via-[#5eead4] to-[#0d9488] animate-[pulse_1.5s_ease-in-out_infinite]" /></div>
+              <div className="h-2 overflow-hidden rounded-full bg-white/15"><span className="block h-full w-2/3 rounded-full bg-gradient-to-r from-[#0745d9] via-[#9db9ee] to-[#0745d9] animate-[pulse_1.5s_ease-in-out_infinite]" /></div>
               <p className="mt-3 text-xs font-medium text-white/60">Building a seamless trip, just for you</p>
             </div>
           </div>
@@ -732,12 +732,12 @@ export function PackageDetailView({
             if (!isAuthenticated) { setShowLoginModal(true); }
             else { switchTab("book"); }
           }}
-          className="flex w-full items-center justify-center gap-2 rounded-xl bg-primary py-3 text-sm font-bold text-white shadow-[0_8px_20px_-6px_rgba(15,118,110,0.5)] transition hover:-translate-y-0.5 hover:shadow-[0_12px_24px_-6px_rgba(15,118,110,0.55)]">
+          className="flex w-full items-center justify-center gap-2 rounded-xl bg-primary py-3 text-sm font-bold text-white shadow-[0_8px_20px_-6px_rgba(7, 69, 217,0.5)] transition hover:-translate-y-0.5 hover:shadow-[0_12px_24px_-6px_rgba(7, 69, 217,0.55)]">
           <Lock className="h-4 w-4" aria-hidden />
           Book · ₹{fmtINR(payAmt)}
         </button>
         {tokenPaymentAvailable && (
-          <p className="mt-2 text-center text-[11px] font-semibold text-emerald-700">
+          <p className="mt-2 text-center text-[11px] font-semibold text-[#0745d9]">
             Pay just ₹{fmtINR(token)} to confirm today
           </p>
         )}
@@ -774,15 +774,15 @@ export function PackageDetailView({
           {bookState.phase === "success" && bookState.result ? <div className="lg:col-span-2"><PackageBookingSuccess result={bookState.result} tourTitle={tour.title} onPayBalance={bookState.result.status === "token_paid" ? () => payBalance(bookState.result!.booking_id, { name: "", email: "", phone: "" }) : undefined} /></div> : <>
             <section className="space-y-4">
               <div className="rounded-xl border border-[#e8e8e8] bg-white p-5 shadow-sm sm:p-6">
-                <div className="flex items-start justify-between gap-4"><div><p className="text-[11px] font-bold uppercase tracking-widest text-[#0f766e]">Package booking</p><h1 className="mt-1 text-xl font-extrabold text-[#172033]">Review your trip</h1><p className="mt-1 text-[13px] text-[#757575]">Check the details below before continuing to payment.</p></div><button type="button" onClick={() => router.back()} className="text-[12px] font-bold text-[#0f766e] hover:underline">← Change trip</button></div>
+                <div className="flex items-start justify-between gap-4"><div><p className="text-[11px] font-bold uppercase tracking-widest text-[#0745d9]">Package booking</p><h1 className="mt-1 text-xl font-extrabold text-[#172033]">Review your trip</h1><p className="mt-1 text-[13px] text-[#757575]">Check the details below before continuing to payment.</p></div><button type="button" onClick={() => router.back()} className="text-[12px] font-bold text-[#0745d9] hover:underline">← Change trip</button></div>
                 <div className="mt-5 grid gap-4 border-t border-[#f0f0f0] pt-5 sm:grid-cols-[88px_1fr]">
                   <div className="relative h-16 w-[88px] overflow-hidden rounded-lg bg-slate-100"><Image src={tour.image ?? ""} alt={tour.title} fill unoptimized className="object-cover" sizes="88px" /></div>
                   <div><h2 className="text-[15px] font-extrabold text-[#1a1a1a]">{tour.title}</h2><p className="mt-1 text-[12px] text-[#757575]">{tour.location || "India"} · {tour.durationNights} nights / {tour.durationDays} days</p><div className="mt-2 flex flex-wrap gap-2 text-[11px] font-semibold text-[#424242]"><span className="rounded-full bg-[#fafafa] px-2.5 py-1">{roomsLabel(rooms)}</span><span className="rounded-full bg-[#fafafa] px-2.5 py-1">Travel date: {travelDate}</span></div></div>
                 </div>
               </div>
               <form id="package-checkout-form" onSubmit={handleConfirmAndPay} noValidate className="rounded-xl border border-[#e8e8e8] bg-white shadow-sm">
-                <div className="border-b border-[#f0f0f0] bg-[#fafafa] px-5 py-4"><div className="flex items-center gap-2"><span className="grid h-6 w-6 place-items-center rounded-full border-2 border-[#0f766e] text-[11px] font-extrabold text-[#0f766e]">2</span><div><h2 className="text-[14px] font-bold">Traveller details</h2><p className="text-[11px] text-[#9E9E9E]">Name and contact details for booking confirmation</p></div></div></div>
-                <div className="p-5 sm:p-6"><div className="grid gap-4 sm:grid-cols-2">{[{ name: "guestName", label: "Full name", type: "text", value: user?.name ?? "" }, { name: "guestEmail", label: "Email address", type: "email", value: user?.email ?? "" }, { name: "guestPhone", label: "Mobile number", type: "tel", value: user?.phone ?? "" }, { name: "travelDate", label: "Travel date", type: "date", value: travelDate }].map((field) => <label key={field.name} className="block text-[12px] font-semibold text-[#424242]">{field.label} <span className="text-[#0f766e]">*</span><input name={field.name} required type={field.type} defaultValue={field.value} aria-invalid={Boolean(fieldErrors[field.name])} aria-describedby={fieldErrors[field.name] ? `${field.name}-err` : undefined} onInput={() => fieldErrors[field.name] && setFieldErrors((p) => { const n = { ...p }; delete n[field.name]; return n; })} className={cn("mt-1.5 h-11 w-full rounded-lg border px-3 text-[13px] outline-none focus:ring-2", fieldErrors[field.name] ? "border-[#d92d20] bg-[#fffbfa] focus:border-[#d92d20] focus:ring-[#d92d20]/15" + (shakeKey % 2 === 0 ? " motion-safe:animate-shake" : " motion-safe:animate-shake-alt") : "border-[#e0e0e0] focus:border-[#0f766e] focus:ring-[#0f766e]/10")} />{fieldErrors[field.name] && <span id={`${field.name}-err`} role="alert" className="mt-1 block text-[11px] font-semibold text-[#d92d20]">{fieldErrors[field.name]}</span>}</label>)}</div><label className="mt-4 block text-[12px] font-semibold text-[#424242]">Special requests <span className="font-normal text-[#9E9E9E]">(optional)</span><textarea name="specialReq" rows={3} className="mt-1.5 w-full resize-none rounded-lg border border-[#e0e0e0] px-3 py-2.5 text-[13px] outline-none focus:border-[#0f766e] focus:ring-2 focus:ring-[#0f766e]/10" placeholder="Any dietary needs or special requests" /></label>{bookState.phase === "error" && <p className="mt-4 rounded-lg bg-[#fff5f5] p-3 text-[12px] font-medium text-[#c62828]">{bookState.message}</p>}<div className="mt-6">
+                <div className="border-b border-[#f0f0f0] bg-[#fafafa] px-5 py-4"><div className="flex items-center gap-2"><span className="grid h-6 w-6 place-items-center rounded-full border-2 border-[#0745d9] text-[11px] font-extrabold text-[#0745d9]">2</span><div><h2 className="text-[14px] font-bold">Traveller details</h2><p className="text-[11px] text-[#9E9E9E]">Name and contact details for booking confirmation</p></div></div></div>
+                <div className="p-5 sm:p-6"><div className="grid gap-4 sm:grid-cols-2">{[{ name: "guestName", label: "Full name", type: "text", value: user?.name ?? "" }, { name: "guestEmail", label: "Email address", type: "email", value: user?.email ?? "" }, { name: "guestPhone", label: "Mobile number", type: "tel", value: user?.phone ?? "" }, { name: "travelDate", label: "Travel date", type: "date", value: travelDate }].map((field) => <label key={field.name} className="block text-[12px] font-semibold text-[#424242]">{field.label} <span className="text-[#0745d9]">*</span><input name={field.name} required type={field.type} defaultValue={field.value} aria-invalid={Boolean(fieldErrors[field.name])} aria-describedby={fieldErrors[field.name] ? `${field.name}-err` : undefined} onInput={() => fieldErrors[field.name] && setFieldErrors((p) => { const n = { ...p }; delete n[field.name]; return n; })} className={cn("mt-1.5 h-11 w-full rounded-lg border px-3 text-[13px] outline-none focus:ring-2", fieldErrors[field.name] ? "border-[#d92d20] bg-[#fffbfa] focus:border-[#d92d20] focus:ring-[#d92d20]/15" + (shakeKey % 2 === 0 ? " motion-safe:animate-shake" : " motion-safe:animate-shake-alt") : "border-[#e0e0e0] focus:border-[#0745d9] focus:ring-[#0745d9]/10")} />{fieldErrors[field.name] && <span id={`${field.name}-err`} role="alert" className="mt-1 block text-[11px] font-semibold text-[#d92d20]">{fieldErrors[field.name]}</span>}</label>)}</div><label className="mt-4 block text-[12px] font-semibold text-[#424242]">Special requests <span className="font-normal text-[#9E9E9E]">(optional)</span><textarea name="specialReq" rows={3} className="mt-1.5 w-full resize-none rounded-lg border border-[#e0e0e0] px-3 py-2.5 text-[13px] outline-none focus:border-[#0745d9] focus:ring-2 focus:ring-[#0745d9]/10" placeholder="Any dietary needs or special requests" /></label>{bookState.phase === "error" && <p className="mt-4 rounded-lg bg-[#fff5f5] p-3 text-[12px] font-medium text-[#c62828]">{bookState.message}</p>}<div className="mt-6">
                   <p className="mb-2.5 text-[12px] font-bold text-[#1a1a1a]">How would you like to pay?</p>
                   {/* Selection, not submission. These used to book immediately on
                       click; they now choose a method and the sidebar's "Continue
@@ -823,8 +823,8 @@ export function PackageDetailView({
                             !opt.enabled
                               ? "cursor-not-allowed border-[#eee] bg-[#fafafa] opacity-70"
                               : selected
-                                ? "border-primary bg-teal-50/40 shadow-[0_4px_16px_-6px_rgba(15,118,110,0.25)]"
-                                : "border-[#e8e8e8] bg-white hover:-translate-y-0.5 hover:border-primary hover:bg-teal-50/40 hover:shadow-[0_10px_22px_-12px_rgba(15,118,110,0.5)]",
+                                ? "border-primary bg-[#eef3ff]/40 shadow-[0_4px_16px_-6px_rgba(7, 69, 217,0.25)]"
+                                : "border-[#e8e8e8] bg-white hover:-translate-y-0.5 hover:border-primary hover:bg-[#eef3ff]/40 hover:shadow-[0_10px_22px_-12px_rgba(7, 69, 217,0.5)]",
                           )}
                         >
                           <span className="flex items-center gap-2">
@@ -840,7 +840,7 @@ export function PackageDetailView({
                             <span className="text-[12px] font-bold text-[#1a1a1a]">{opt.title}</span>
                           </span>
                           {opt.amt && (
-                            <span className="mt-1 block text-[17px] font-extrabold leading-none text-[#0f766e]">{opt.amt}</span>
+                            <span className="mt-1 block text-[17px] font-extrabold leading-none text-[#0745d9]">{opt.amt}</span>
                           )}
                           <span className={cn("block text-[10px] leading-relaxed text-[#757575]", opt.amt ? "mt-1.5" : "mt-1")}>{opt.sub}</span>
                           {opt.note && <span className="mt-1 block text-[10px] text-[#9E9E9E]">{opt.note}</span>}
@@ -855,7 +855,7 @@ export function PackageDetailView({
                       widget is an interactive cross-origin iframe that cannot be
                       nested inside a <button> without swallowing its clicks. */}
                   {payOption === "emi" && (
-                    <div className="mt-3 rounded-xl border-[1.5px] border-primary/40 bg-teal-50/30 p-3">
+                    <div className="mt-3 rounded-xl border-[1.5px] border-primary/40 bg-[#eef3ff]/30 p-3">
                       <AffordabilityWidget
                         amountInr={grandTotal}
                         enabled={hasPrice && !priceLoading && !priceStale && priceIsComplete}
@@ -1028,7 +1028,7 @@ export function PackageDetailView({
                         {(p.rating > 0 || (p.reviewCount ?? 0) > 0) && (
                           <div className="mb-2 flex items-center gap-2 text-[11px]">
                             {p.rating > 0 && (
-                              <span className="inline-flex items-center gap-1 rounded-md bg-[#f0fdf4] px-1.5 py-0.5 font-bold text-[#15803d]">
+                              <span className="inline-flex items-center gap-1 rounded-md bg-[#f0fdf4] px-1.5 py-0.5 font-bold text-[#0636b0]">
                                 <Star className="h-3 w-3 fill-current" aria-hidden />
                                 {p.rating.toFixed(1)}
                               </span>
@@ -1183,7 +1183,7 @@ export function PackageDetailView({
             <div className="grid items-start gap-5 px-5 py-5 sm:px-7 sm:py-6 lg:h-[214px] lg:grid-cols-[minmax(0,1fr)_268px] lg:gap-7 lg:py-5">
               <div className="flex min-w-0 flex-col lg:h-full">
               <div className="mb-3 flex flex-wrap items-center gap-2">
-                <span className="rounded-md border border-primary/30 bg-teal-50 px-2 py-1 text-[9px] font-extrabold uppercase tracking-wide text-primary">
+                <span className="rounded-md border border-primary/30 bg-[#eef3ff] px-2 py-1 text-[9px] font-extrabold uppercase tracking-wide text-primary">
                   {formatTourType(tour.packageType)}
                 </span>
               </div>
@@ -1213,25 +1213,25 @@ export function PackageDetailView({
                 )}
               </div>
               </div>
-              <aside className="h-fit rounded-xl border border-teal-100 bg-gradient-to-b from-teal-50/80 to-white p-4 shadow-[0_10px_28px_-20px_rgba(15,118,110,0.65)] lg:self-start">
+              <aside className="h-fit rounded-xl border border-[#dbe6ff] bg-gradient-to-b from-[#eef3ff]/80 to-white p-4 shadow-[0_10px_28px_-20px_rgba(7, 69, 217,0.65)] lg:self-start">
                 <p className="text-[11px] font-semibold text-slate-500">Starting from</p>
                 <p className="mt-1 text-[1.85rem] font-extrabold leading-none tracking-tight text-primary">₹{fmtINR(tour.priceINR)}<span className="ml-1 text-sm font-bold text-slate-500">/-</span></p>
                 <p className="mt-1 text-xs text-slate-500">Per person</p>
                 <button
                   type="button"
                   onClick={() => { if (!isAuthenticated) setShowLoginModal(true); else switchTab("book"); }}
-                  className="mt-4 flex h-10 w-full items-center justify-center rounded-lg bg-primary px-3 text-sm font-bold text-white shadow-[0_8px_18px_-8px_rgba(15,118,110,0.7)] transition hover:bg-teal-800"
+                  className="mt-4 flex h-10 w-full items-center justify-center rounded-lg bg-primary px-3 text-sm font-bold text-white shadow-[0_8px_18px_-8px_rgba(7, 69, 217,0.7)] transition hover:bg-[#0636b0]"
                 >
                   <span className="mx-auto">Book Now</span><span className="text-lg">→</span>
                 </button>
                 <button
                   type="button"
                   onClick={() => setShowBrochure(true)}
-                  className="mt-2 flex h-9 w-full items-center justify-center gap-2 rounded-lg border border-primary/35 bg-white text-sm font-bold text-primary transition hover:-translate-y-0.5 hover:bg-teal-50 hover:shadow-sm"
+                  className="mt-2 flex h-9 w-full items-center justify-center gap-2 rounded-lg border border-primary/35 bg-white text-sm font-bold text-primary transition hover:-translate-y-0.5 hover:bg-[#eef3ff] hover:shadow-sm"
                 >
                   <BookOpen className="h-4 w-4" aria-hidden /> View Trip Brochure
                 </button>
-                <button type="button" className="mt-2 flex h-9 w-full items-center justify-center rounded-lg border border-primary/30 bg-white text-sm font-bold text-primary hover:bg-teal-50">
+                <button type="button" className="mt-2 flex h-9 w-full items-center justify-center rounded-lg border border-primary/30 bg-white text-sm font-bold text-primary hover:bg-[#eef3ff]">
                   ♡&nbsp; Save Package
                 </button>
                 <div className="mt-4 flex justify-between gap-2 text-[9px] font-semibold text-slate-500">
@@ -1285,7 +1285,7 @@ export function PackageDetailView({
               <button
                 type="button"
                 onClick={() => { if (!isAuthenticated) setShowLoginModal(true); else switchTab("book"); }}
-                className="my-3 hidden shrink-0 rounded-lg bg-primary px-6 text-sm font-bold text-white shadow-[0_8px_18px_-10px_rgba(15,118,110,0.8)] transition hover:bg-teal-800 lg:inline-flex lg:items-center lg:gap-2"
+                className="my-3 hidden shrink-0 rounded-lg bg-primary px-6 text-sm font-bold text-white shadow-[0_8px_18px_-10px_rgba(7, 69, 217,0.8)] transition hover:bg-[#0636b0] lg:inline-flex lg:items-center lg:gap-2"
               >
                 Book Now <span aria-hidden>→</span>
               </button>
@@ -1306,7 +1306,7 @@ export function PackageDetailView({
                   {tour.itinerary?.length ? (
                     <>
                       {/* Trip summary strip — all real, derived from actual package data */}
-                      <div className="mb-5 flex flex-wrap items-center gap-x-6 gap-y-2 rounded-xl bg-teal-50/60 px-4 py-3">
+                      <div className="mb-5 flex flex-wrap items-center gap-x-6 gap-y-2 rounded-xl bg-[#eef3ff]/60 px-4 py-3">
                         <span className="inline-flex items-center gap-1.5 rounded-full border border-primary bg-white px-3 py-1 text-[11px] font-bold text-primary">
                           {(tour.itinerary?.length ?? 0)} Day Plan
                         </span>
@@ -1379,7 +1379,7 @@ export function PackageDetailView({
                               )}
 
                               {dest && selectedOpt && (
-                                <div className="mt-4 flex gap-3 rounded-xl border border-emerald-100 bg-emerald-50/40 p-3">
+                                <div className="mt-4 flex gap-3 rounded-xl border border-[#dbe6ff] bg-[#eef3ff]/40 p-3">
                                   <div className="relative h-16 w-20 shrink-0 overflow-hidden rounded-lg bg-slate-100">
                                     {selectedOpt.img ? (
                                       <Image src={selectedOpt.img} alt="" fill unoptimized className="object-cover" sizes="80px" />
@@ -1388,24 +1388,24 @@ export function PackageDetailView({
                                     )}
                                   </div>
                                   <div className="min-w-0 flex-1">
-                                    <p className="text-[10px] font-bold uppercase tracking-wide text-emerald-700">Hotel · {dest.dest}</p>
+                                    <p className="text-[10px] font-bold uppercase tracking-wide text-[#0745d9]">Hotel · {dest.dest}</p>
                                     <p className="truncate text-[12px] font-bold text-[#1a1a1a]">{selectedOpt.name}</p>
                                     <span className="flex">{Array.from({ length: 5 }).map((_, i) => (
                                       <Star key={i} className={cn("h-2.5 w-2.5", i < selectedOpt.stars ? "fill-amber-400 text-amber-400" : "fill-slate-200 text-slate-200")} aria-hidden />
                                     ))}</span>
                                   </div>
                                   <button type="button" onClick={() => setChangeHotelDestIdx(destIdx)}
-                                    className="shrink-0 self-start text-[11px] font-bold text-emerald-700 underline">Change</button>
+                                    className="shrink-0 self-start text-[11px] font-bold text-[#0745d9] underline">Change</button>
                                 </div>
                               )}
 
                               {dayReal && (dayReal.sightseeing.length > 0 || dayReal.activities.length > 0) && (
                                 <div className="mt-4 flex flex-wrap gap-1.5">
                                   {dayReal.sightseeing.map((s) => (
-                                    <span key={s.id} className="rounded-full bg-teal-50 px-2.5 py-1 text-[10px] font-semibold text-teal-800">{s.name}</span>
+                                    <span key={s.id} className="rounded-full bg-[#eef3ff] px-2.5 py-1 text-[10px] font-semibold text-[#0636b0]">{s.name}</span>
                                   ))}
                                   {dayReal.activities.map((a) => (
-                                    <span key={a.id} className="rounded-full bg-teal-50 px-2.5 py-1 text-[10px] font-semibold text-teal-800">{a.name}</span>
+                                    <span key={a.id} className="rounded-full bg-[#eef3ff] px-2.5 py-1 text-[10px] font-semibold text-[#0636b0]">{a.name}</span>
                                   ))}
                                 </div>
                               )}
@@ -1503,14 +1503,14 @@ export function PackageDetailView({
                                 {opt.mealsIncluded && opt.mealsIncluded.length > 0 && (
                                   <div className="mt-1.5 flex flex-wrap gap-1">
                                     {opt.mealsIncluded.map((m) => (
-                                      <span key={m} className="rounded-full bg-emerald-50 px-2 py-0.5 text-[10px] font-semibold text-emerald-700">{m} included</span>
+                                      <span key={m} className="rounded-full bg-[#eef3ff] px-2 py-0.5 text-[10px] font-semibold text-[#0745d9]">{m} included</span>
                                     ))}
                                   </div>
                                 )}
                               </div>
                               <div className="flex shrink-0 flex-col items-end justify-between gap-2">
                                 {opt.extra === 0 ? (
-                                  <span className="text-[11px] font-bold text-emerald-700">Included</span>
+                                  <span className="text-[11px] font-bold text-[#0745d9]">Included</span>
                                 ) : (
                                   <span className="text-[12px] font-bold text-primary">+₹{fmtINR(opt.extra)}</span>
                                 )}
@@ -1550,7 +1550,7 @@ export function PackageDetailView({
                       {cabOptions.map((cab, ci) => (
                         <button key={cab.id} type="button" onClick={() => setSelectedCab(ci)}
                           className={cn("relative rounded-xl border-[1.5px] p-4 text-left transition duration-200",
-                            selectedCab===ci ? "border-primary bg-teal-50/60 shadow-[0_4px_16px_-6px_rgba(15,118,110,0.25)]" : "border-[#e8e8e8] bg-white hover:border-[#99f6e4] hover:shadow-sm")}
+                            selectedCab===ci ? "border-primary bg-[#eef3ff]/60 shadow-[0_4px_16px_-6px_rgba(7, 69, 217,0.25)]" : "border-[#e8e8e8] bg-white hover:border-[#9db9ee] hover:shadow-sm")}
                           aria-pressed={selectedCab===ci}>
                           {cab.pop && <span className="absolute -top-px right-6 rounded-b bg-[#C9A84C] px-1.5 py-px text-[9px] font-bold uppercase tracking-wide text-white">Popular</span>}
                           <div className={cn("mb-2.5 flex h-4 w-4 items-center justify-center rounded-full border-[1.5px]", selectedCab===ci?"border-primary bg-primary":"border-[#d0d0d0]")}>
@@ -1561,7 +1561,7 @@ export function PackageDetailView({
                           </div>
                           <p className="text-xs font-bold text-[#1a1a1a]">{cab.name}</p>
                           <p className="text-[10px] text-[#9e9e9e]">{cab.desc}</p>
-                          <p className={cn("mt-1.5 text-[11px] font-bold", cab.extra===0?"text-emerald-700":"text-primary")}>
+                          <p className={cn("mt-1.5 text-[11px] font-bold", cab.extra===0?"text-[#0745d9]":"text-primary")}>
                             {cab.extra===0?"Included":cab.extra>0?`+₹${fmtINR(cab.extra)}`:`Save ₹${fmtINR(Math.abs(cab.extra))}`}
                           </p>
                         </button>
@@ -1626,12 +1626,12 @@ export function PackageDetailView({
               {activeTab === "inclusions" && (
                 <section>
                   <div className="mb-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
-                    <div className="rounded-2xl border border-emerald-100 bg-emerald-50/40 p-4">
-                      <div className="mb-3 flex items-center gap-1.5 text-[12px] font-bold text-emerald-700"><CircleCheck className="h-4 w-4" aria-hidden />What&apos;s included</div>
+                    <div className="rounded-2xl border border-[#dbe6ff] bg-[#eef3ff]/40 p-4">
+                      <div className="mb-3 flex items-center gap-1.5 text-[12px] font-bold text-[#0745d9]"><CircleCheck className="h-4 w-4" aria-hidden />What&apos;s included</div>
                       <ul className="space-y-2">
                         {(tour.inclusions ?? INCLUSIONS).map((item) => (
                           <li key={item} className="flex items-start gap-2 text-[11px] leading-relaxed text-[#424242]">
-                            <CircleCheck className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-600" aria-hidden />{item}
+                            <CircleCheck className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0745d9]" aria-hidden />{item}
                           </li>
                         ))}
                       </ul>
@@ -1653,7 +1653,7 @@ export function PackageDetailView({
                       const Icon = ADDON_ICON[addon.icon] ?? ShieldCheck;
                       return (
                         <button key={addon.id} type="button" onClick={() => toggleAddon(addon.id)}
-                          className={cn("flex w-full items-center gap-3 px-4 py-3.5 text-left transition", addon.on ? "bg-teal-50/50" : "hover:bg-[#fafafa]")} aria-pressed={addon.on}>
+                          className={cn("flex w-full items-center gap-3 px-4 py-3.5 text-left transition", addon.on ? "bg-[#eef3ff]/50" : "hover:bg-[#fafafa]")} aria-pressed={addon.on}>
                           <div className={cn("flex h-9 w-9 shrink-0 items-center justify-center rounded-lg transition-colors", addon.on ? "bg-primary/10" : "bg-[#f5f5f5]")}>
                             <Icon className={cn("h-4 w-4", addon.on ? "text-primary" : "text-[#616161]")} aria-hidden />
                           </div>
@@ -1777,7 +1777,7 @@ export function PackageDetailView({
                         ].map(({type,title,amt,sub,badge}) => (
                           <button key={type} type="button" onClick={() => { setPayType(type); setPayOption(type); }}
                             className={cn("relative rounded-xl border-[1.5px] p-4 text-left transition duration-200",
-                              payType===type?"border-primary bg-teal-50/60 shadow-[0_4px_16px_-6px_rgba(15,118,110,0.25)]":"border-[#e8e8e8] bg-white hover:border-[#99f6e4] hover:shadow-sm")}
+                              payType===type?"border-primary bg-[#eef3ff]/60 shadow-[0_4px_16px_-6px_rgba(7, 69, 217,0.25)]":"border-[#e8e8e8] bg-white hover:border-[#9db9ee] hover:shadow-sm")}
                             aria-pressed={payType===type}>
                             {badge && <span className="absolute -top-px right-8 rounded-b bg-primary px-1.5 py-px text-[9px] font-bold uppercase tracking-wide text-white">{badge}</span>}
                             <div className={cn("mb-2.5 flex h-5 w-5 items-center justify-center rounded-full border-[1.5px]", payType===type?"border-primary bg-primary":"border-[#d0d0d0]")}>
@@ -1803,16 +1803,16 @@ export function PackageDetailView({
                       />
 
                       <button type="submit" disabled={isBooking}
-                        className="flex w-full items-center justify-center gap-2 rounded-xl bg-primary py-3.5 text-sm font-bold text-white shadow-[0_8px_20px_-6px_rgba(15,118,110,0.5)] transition hover:-translate-y-0.5 hover:shadow-[0_12px_24px_-6px_rgba(15,118,110,0.55)] disabled:pointer-events-none disabled:opacity-60">
+                        className="flex w-full items-center justify-center gap-2 rounded-xl bg-primary py-3.5 text-sm font-bold text-white shadow-[0_8px_20px_-6px_rgba(7, 69, 217,0.5)] transition hover:-translate-y-0.5 hover:shadow-[0_12px_24px_-6px_rgba(7, 69, 217,0.55)] disabled:pointer-events-none disabled:opacity-60">
                         <Lock className="h-4 w-4" aria-hidden />
                         Confirm &amp; pay ₹{fmtINR(payAmt)}
                       </button>
                       {payType === "token" && tokenPaymentAvailable ? (
-                        <p className="mt-1.5 text-center text-[11px] font-semibold text-emerald-700">
+                        <p className="mt-1.5 text-center text-[11px] font-semibold text-[#0745d9]">
                           You&apos;re paying just ₹{fmtINR(token)} now to secure your booking
                         </p>
                       ) : (
-                        <p className="mt-1.5 text-center text-[11px] font-semibold text-emerald-700">
+                        <p className="mt-1.5 text-center text-[11px] font-semibold text-[#0745d9]">
                           You&apos;re paying the full amount now to confirm your booking
                         </p>
                       )}
@@ -1820,7 +1820,7 @@ export function PackageDetailView({
                         <ShieldCheck className="h-3 w-3" aria-hidden />Secured by Razorpay · No hidden charges
                       </p>
 
-                      <div className="mt-6 rounded-2xl border border-dashed border-[#99f6e4] bg-teal-50/50 p-5 text-center">
+                      <div className="mt-6 rounded-2xl border border-dashed border-[#9db9ee] bg-[#eef3ff]/50 p-5 text-center">
                         <p className="text-[13px] font-bold text-[#1a1a1a]">Want a fully custom itinerary?</p>
                         <p className="mt-0.5 text-[11px] text-[#757575]">Different route, extra nights, special requirements — designed free.</p>
                         <div className="mt-3.5 flex items-center justify-center gap-2">
@@ -1861,7 +1861,7 @@ export function PackageDetailView({
               if (!isAuthenticated) { setShowLoginModal(true); }
               else { switchTab("book"); }
             }}
-            className="flex items-center gap-1.5 rounded-xl bg-primary px-5 py-2.5 text-sm font-bold text-white shadow-[0_8px_20px_-6px_rgba(15,118,110,0.5)] transition hover:opacity-90">
+            className="flex items-center gap-1.5 rounded-xl bg-primary px-5 py-2.5 text-sm font-bold text-white shadow-[0_8px_20px_-6px_rgba(7, 69, 217,0.5)] transition hover:opacity-90">
             <Lock className="h-4 w-4" aria-hidden />Book now
           </button>
         </div>

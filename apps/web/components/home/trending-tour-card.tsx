@@ -59,7 +59,7 @@ function getTopBadge(packageType: string): {
 } {
   const t = packageType.toLowerCase();
   if (t.includes("family"))
-    return { label: "Great for Families", className: "bg-emerald-500", showStar: false };
+    return { label: "Great for Families", className: "bg-[#0745d9]", showStar: false };
   if (t.includes("honeymoon") || t.includes("romantic"))
     return { label: "Romantic Getaway", className: "bg-rose-500", showStar: false };
   if (t.includes("adventure"))
@@ -173,7 +173,7 @@ export function TrendingTourCard({ tour }: { tour: TourPackage }) {
         {/* Rating / New */}
         {hasRating ? (
           <div className="mt-0.5 flex flex-wrap items-center gap-2">
-            <span className="flex items-center justify-center rounded bg-emerald-700 px-1.5 py-0.5 text-xs font-bold text-white">
+            <span className="flex items-center justify-center rounded bg-[#0745d9] px-1.5 py-0.5 text-xs font-bold text-white">
               {tour.rating.toFixed(1)}
             </span>
             {tour.reviewCount > 0 ? (
@@ -195,8 +195,8 @@ export function TrendingTourCard({ tour }: { tour: TourPackage }) {
           {INCLUSIONS.map(({ icon: Icon, label }, i) => (
             <span key={label} className="flex items-center gap-1">
               {i > 0 && <span className="text-slate-300">·</span>}
-              <Icon className="h-3 w-3 shrink-0 text-emerald-600" aria-hidden />
-              <span className="text-[11px] font-medium text-emerald-700">{label}</span>
+              <Icon className="h-3 w-3 shrink-0 text-[#0745d9]" aria-hidden />
+              <span className="text-[11px] font-medium text-[#0745d9]">{label}</span>
             </span>
           ))}
         </div>

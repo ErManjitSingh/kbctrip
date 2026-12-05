@@ -213,7 +213,7 @@ function RoomTypeCard({
     <article className={cn(
       "overflow-hidden rounded-2xl border bg-white transition-all",
       isExpanded
-        ? "border-[#0f766e]/50 shadow-[0_12px_40px_-28px_rgba(15,118,110,0.45)]"
+        ? "border-[#0745d9]/50 shadow-[0_12px_40px_-28px_rgba(7, 69, 217,0.45)]"
         : "border-[#e6eeec] hover:border-[#cceae4]",
     )}>
 
@@ -241,15 +241,15 @@ function RoomTypeCard({
             {/* Top badges */}
             <div className="mb-2 flex flex-wrap items-center gap-1.5">
               {roomIndex === 1 && (
-                <span className="rounded-full bg-[#0f766e] px-2.5 py-0.5 text-[9px] font-bold uppercase tracking-wider text-white">Most Popular</span>
+                <span className="rounded-full bg-[#0745d9] px-2.5 py-0.5 text-[9px] font-bold uppercase tracking-wider text-white">Most Popular</span>
               )}
               {hasDiscount && discountPct >= 5 && (
-                <span className="flex items-center gap-0.5 rounded-full bg-[#ecfdf5] px-2.5 py-0.5 text-[9px] font-bold text-[#0f766e]">
+                <span className="flex items-center gap-0.5 rounded-full bg-[#ecfdf5] px-2.5 py-0.5 text-[9px] font-bold text-[#0745d9]">
                   <Percent className="h-2.5 w-2.5" />{discountPct}% off
                 </span>
               )}
               {hotel.freeCancellation && (
-                <span className="rounded-full bg-[#f0fdfa] px-2.5 py-0.5 text-[9px] font-semibold text-[#0f766e]">Free cancellation</span>
+                <span className="rounded-full bg-[#f0fdfa] px-2.5 py-0.5 text-[9px] font-semibold text-[#0745d9]">Free cancellation</span>
               )}
             </div>
 
@@ -298,7 +298,7 @@ function RoomTypeCard({
                   <button
                     type="button"
                     onClick={() => setShowFullDescription((value) => !value)}
-                    className="mt-1 text-[11px] font-bold text-[#0f766e] hover:underline"
+                    className="mt-1 text-[11px] font-bold text-[#0745d9] hover:underline"
                   >
                     {showFullDescription ? "Read less" : "Read more"}
                   </button>
@@ -311,7 +311,7 @@ function RoomTypeCard({
               <div className="mt-2.5 hidden flex-wrap gap-1.5 sm:flex">
                 {amenities.slice(0, 6).map(a => (
                   <span key={a} className="flex items-center gap-1 rounded-full bg-[#f0fdfa] px-2.5 py-1 text-[10px] text-[#5d6673]">
-                    <Check className="h-2.5 w-2.5 shrink-0 text-[#0f766e]" strokeWidth={3} />
+                    <Check className="h-2.5 w-2.5 shrink-0 text-[#0745d9]" strokeWidth={3} />
                     {a}
                   </span>
                 ))}
@@ -343,7 +343,7 @@ function RoomTypeCard({
             <p className="text-[10px] font-medium uppercase tracking-[0.08em] text-[#98a2b3]">
               {nights > 1 ? `${nights} nights from` : "Starts from"}
             </p>
-            <p className="mt-0.5 text-[24px] font-extrabold leading-tight tracking-tight text-[#0f766e]">
+            <p className="mt-0.5 text-[24px] font-extrabold leading-tight tracking-tight text-[#0745d9]">
               ₹{formatInrAmount(fromPriceTotal)}
             </p>
             <p className="mt-0.5 text-[11px] text-[#98a2b3]">
@@ -352,8 +352,8 @@ function RoomTypeCard({
             <button type="button" onClick={onToggle} className={cn(
               "mt-0 inline-flex items-center gap-1 rounded-xl border px-3.5 py-2 text-[12px] font-bold transition sm:mt-3",
               isExpanded
-                ? "border-[#0f766e] text-[#0f766e]"
-                : "border-[#d9ebe7] text-[#5d6673] hover:border-[#0f766e] hover:text-[#0f766e]"
+                ? "border-[#0745d9] text-[#0745d9]"
+                : "border-[#d9ebe7] text-[#5d6673] hover:border-[#0745d9] hover:text-[#0745d9]"
             )}>
               {isExpanded ? <>Close <ChevronUp className="h-3.5 w-3.5" /></> : <>See options <ChevronDown className="h-3.5 w-3.5" /></>}
             </button>
@@ -403,24 +403,24 @@ function RoomTypeCard({
                       <div className="flex items-start gap-3">
                         <div className={cn(
                           "mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full border-2 transition",
-                          sel ? "border-[#0f766e] bg-[#0f766e]" : "border-[#ccc] bg-white",
+                          sel ? "border-[#0745d9] bg-[#0745d9]" : "border-[#ccc] bg-white",
                         )}>
                           {sel && <Check className="h-2.5 w-2.5 text-white" strokeWidth={3} />}
                         </div>
                         <div className="min-w-0 flex-1">
                           <div className="flex flex-wrap items-center gap-2">
-                            <MealIcon plan={plan} className={cn("h-3.5 w-3.5 shrink-0", sel ? "text-[#0f766e]" : "text-[#9E9E9E]")} />
-                            <p className={cn("text-[13px] font-bold", sel ? "text-[#0f766e]" : "text-[#1a1a1a]")}>
+                            <MealIcon plan={plan} className={cn("h-3.5 w-3.5 shrink-0", sel ? "text-[#0745d9]" : "text-[#9E9E9E]")} />
+                            <p className={cn("text-[13px] font-bold", sel ? "text-[#0745d9]" : "text-[#1a1a1a]")}>
                               {getMealLabel(plan)}
                             </p>
                             {plan.showBestValueBadge && (
-                              <span className="rounded-full bg-[#0f766e] px-2 py-0.5 text-[9px] font-bold uppercase tracking-wide text-white">Best Value</span>
+                              <span className="rounded-full bg-[#0745d9] px-2 py-0.5 text-[9px] font-bold uppercase tracking-wide text-white">Best Value</span>
                             )}
                             {planDiscPct >= 5 && (
-                              <span className="rounded-full bg-[#ecfdf5] px-2 py-0.5 text-[9px] font-bold text-[#0f766e]">{planDiscPct}% off</span>
+                              <span className="rounded-full bg-[#ecfdf5] px-2 py-0.5 text-[9px] font-bold text-[#0745d9]">{planDiscPct}% off</span>
                             )}
                             {plan.couponCode && (
-                              <span className="flex items-center gap-1 rounded-full bg-[#f0fdfa] px-2 py-0.5 text-[9px] font-bold text-[#0f766e]">
+                              <span className="flex items-center gap-1 rounded-full bg-[#f0fdfa] px-2 py-0.5 text-[9px] font-bold text-[#0745d9]">
                                 <Tag className="h-2.5 w-2.5" />{plan.couponCode}
                               </span>
                             )}
@@ -430,7 +430,7 @@ function RoomTypeCard({
                           <ul className="mt-1.5 hidden space-y-0.5 sm:block">
                               {plan.benefits.slice(0, 4).map(b => (
                                 <li key={b} className="flex items-center gap-1.5 text-[11px] text-[#5d6673]">
-                                  <Check className="h-3 w-3 shrink-0 text-[#0f766e]" strokeWidth={2.5} />
+                                  <Check className="h-3 w-3 shrink-0 text-[#0745d9]" strokeWidth={2.5} />
                                   {b}
                                 </li>
                               ))}
@@ -448,7 +448,7 @@ function RoomTypeCard({
                           </>
                         ) : (
                           <>
-                            <p className="text-[12px] font-semibold text-[#0f766e]">Free cancellation</p>
+                            <p className="text-[12px] font-semibold text-[#0745d9]">Free cancellation</p>
                             <p className="mt-0.5 text-[10px] text-[#98a2b3]">Cancel any time before check-in</p>
                           </>
                         )}
@@ -462,7 +462,7 @@ function RoomTypeCard({
                         <p className="text-[17px] font-extrabold tracking-tight text-[#15202b]">₹{formatInrAmount(plan.price)}</p>
                         <p className="text-[10px] text-[#98a2b3]">per room / night</p>
                         {plan.discountAmount > 0 && (
-                          <p className="mt-0.5 text-[11px] font-semibold text-[#0f766e]">
+                          <p className="mt-0.5 text-[11px] font-semibold text-[#0745d9]">
                             Save ₹{formatInrAmount(plan.discountAmount)}/nt
                           </p>
                         )}
@@ -470,7 +470,7 @@ function RoomTypeCard({
 
                       {/* Total */}
                       <div className="col-span-2 flex items-center justify-between border-t border-[#eef4f2] pt-2 pl-7 text-left sm:col-span-1 sm:block sm:border-0 sm:pt-0 sm:pl-0 sm:text-right">
-                        <p className="text-[18px] font-extrabold tracking-tight text-[#0f766e]">
+                        <p className="text-[18px] font-extrabold tracking-tight text-[#0745d9]">
                           ₹{formatInrAmount(planGrandTotal)}
                         </p>
                         <p className="text-[10px] text-[#98a2b3]">incl. all taxes</p>
@@ -497,7 +497,7 @@ function RoomTypeCard({
                         <ul className="space-y-0.5">
                           {group.items.slice(0, 5).map(item => (
                             <li key={item} className="flex items-center gap-1.5 text-[11px] text-[#616161]">
-                              <Check className="h-2.5 w-2.5 shrink-0 text-[#2E7D32]" strokeWidth={3} />
+                              <Check className="h-2.5 w-2.5 shrink-0 text-[#0636b0]" strokeWidth={3} />
                               {item}
                             </li>
                           ))}
@@ -571,7 +571,7 @@ function RoomTypeCard({
                     <ul className="space-y-1">
                       {selectedPlan.benefits.map(b => (
                         <li key={b} className="flex items-center gap-2 text-[12px] text-[#5d6673]">
-                          <Check className="h-3.5 w-3.5 shrink-0 text-[#0f766e]" strokeWidth={2.5} />
+                          <Check className="h-3.5 w-3.5 shrink-0 text-[#0745d9]" strokeWidth={2.5} />
                           {b}
                         </li>
                       ))}
@@ -595,8 +595,8 @@ function RoomTypeCard({
                   )}
                   {discountTotal > 0 && (
                     <div className="flex items-center justify-between text-[12px]">
-                      <span className="text-[#0f766e]">Rate discount</span>
-                      <span className="font-semibold text-[#0f766e]">−₹{formatInrAmount(discountTotal)}</span>
+                      <span className="text-[#0745d9]">Rate discount</span>
+                      <span className="font-semibold text-[#0745d9]">−₹{formatInrAmount(discountTotal)}</span>
                     </div>
                   )}
                 </div>
@@ -605,7 +605,7 @@ function RoomTypeCard({
                 <div className="px-5 py-5">
                   <div className="flex items-baseline justify-between gap-3">
                     <p className="text-[13px] font-bold text-[#15202b]">Total amount</p>
-                    <p className="text-[26px] font-extrabold leading-none tracking-tight text-[#0f766e]">₹{formatInrAmount(grandTotal)}</p>
+                    <p className="text-[26px] font-extrabold leading-none tracking-tight text-[#0745d9]">₹{formatInrAmount(grandTotal)}</p>
                   </div>
                   <p className="mt-1 text-right text-[10px] text-[#98a2b3]">All taxes &amp; fees included</p>
 
@@ -614,15 +614,15 @@ function RoomTypeCard({
                       <p className="text-[11px] font-semibold text-[#c2410c]">⚠ Non-refundable — no refund on cancellation</p>
                     ) : (
                       <div className="flex items-center gap-1.5">
-                        <Check className="h-3.5 w-3.5 shrink-0 text-[#0f766e]" strokeWidth={2.5} />
-                        <p className="text-[12px] font-semibold text-[#0f766e]">Free cancellation before check-in</p>
+                        <Check className="h-3.5 w-3.5 shrink-0 text-[#0745d9]" strokeWidth={2.5} />
+                        <p className="text-[12px] font-semibold text-[#0745d9]">Free cancellation before check-in</p>
                       </div>
                     )}
                   </div>
 
                   <Link
                     href={bookingHref}
-                    className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-[#0f766e] py-4 text-[15px] font-extrabold text-white transition hover:bg-[#0d9488] active:scale-[0.98]"
+                    className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-[#0745d9] py-4 text-[15px] font-extrabold text-white transition hover:bg-[#0745d9] active:scale-[0.98]"
                   >
                     <ShieldCheck className="h-4 w-4" aria-hidden />
                     Reserve This Room

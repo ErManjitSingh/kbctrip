@@ -62,7 +62,7 @@ export function BlogPostShare({
           shareBtn,
           iconSize,
           pillExtra,
-          "border-emerald-200/80 bg-emerald-50/80 text-emerald-800 hover:bg-emerald-100",
+          "border-[#b8cbf7]/80 bg-[#eef3ff]/80 text-[#0636b0] hover:bg-[#dbe6ff]",
         )}
       >
         <MessageCircle className="h-4 w-4 shrink-0" />
@@ -107,7 +107,7 @@ export function BlogPostShare({
           iconSize,
           pillExtra,
           copied
-            ? "border-emerald-300 bg-emerald-50 text-emerald-800"
+            ? "border-[#8fadf0] bg-[#eef3ff] text-[#0636b0]"
             : "border-slate-200 bg-white text-slate-700 hover:border-primary/30 hover:bg-orange-50 hover:text-primary",
         )}
       >

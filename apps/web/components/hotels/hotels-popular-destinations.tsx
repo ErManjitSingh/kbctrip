@@ -39,7 +39,7 @@ function DestinationCard({
         "group relative shrink-0 snap-start overflow-hidden rounded-2xl bg-slate-900",
         "w-[min(74vw,250px)] sm:w-[245px] lg:w-[235px]",
         "shadow-[0_14px_40px_-14px_rgba(15,23,42,0.4)] ring-1 ring-black/5",
-        "transition duration-300 hover:-translate-y-1 hover:shadow-[0_22px_50px_-14px_rgba(15,118,110,0.35)] hover:ring-primary/30",
+        "transition duration-300 hover:-translate-y-1 hover:shadow-[0_22px_50px_-14px_rgba(7, 69, 217,0.35)] hover:ring-primary/30",
       )}
     >
       <div className="relative aspect-[16/9] w-full">
@@ -65,7 +65,7 @@ function DestinationCard({
         <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/35 to-transparent" aria-hidden />
 
         {showTopPick ? (
-          <span className="absolute left-3 top-3 z-[2] rounded-full bg-gradient-to-r from-primary to-teal-500 px-2.5 py-1 text-[9px] font-black uppercase tracking-wide text-white shadow-md">
+          <span className="absolute left-3 top-3 z-[2] rounded-full bg-gradient-to-r from-primary to-[#0745d9] px-2.5 py-1 text-[9px] font-black uppercase tracking-wide text-white shadow-md">
             Top pick
           </span>
         ) : null}
@@ -79,7 +79,7 @@ function DestinationCard({
 
         <div className="absolute inset-x-0 bottom-0 z-[2] p-2.5">
           {destination.state ? (
-            <p className="mb-1 flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-teal-200">
+            <p className="mb-1 flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-[#b8cbf7]">
               <MapPin className="h-3 w-3" aria-hidden />
               {destination.state}
             </p>

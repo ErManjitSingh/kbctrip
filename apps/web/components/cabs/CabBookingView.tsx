@@ -277,7 +277,7 @@ export function CabBookingView({ cab, fare }: Props) {
     return (
       <div className="mx-auto w-full max-w-[1320px] px-3 py-8 sm:px-4 lg:px-6">
         <section className="mx-auto max-w-2xl rounded-xl border border-[#c8e6c9] bg-white p-8 text-center shadow-sm">
-          <CircleCheck className="mx-auto h-16 w-16 text-[#2E7D32]" strokeWidth={1.5} />
+          <CircleCheck className="mx-auto h-16 w-16 text-[#0636b0]" strokeWidth={1.5} />
           <h1 className="mt-4 text-2xl font-bold text-[#212121]">Booking Confirmed!</h1>
           <p className="mt-2 text-sm text-[#616161]">
             Your <strong>{cab.name}</strong> from {pickupCity} to {dropCity} is confirmed.
@@ -386,21 +386,21 @@ export function CabBookingView({ cab, fare }: Props) {
               <p className="text-[11px] font-bold uppercase tracking-wide text-[#757575]">Inclusions</p>
               <div className="mt-3 divide-y divide-[#F0F0F0]">
                 <div className="flex items-start gap-3 py-3">
-                  <Route className="mt-0.5 h-5 w-5 shrink-0 text-[#4CAF50]" strokeWidth={1.5} />
+                  <Route className="mt-0.5 h-5 w-5 shrink-0 text-[#0745d9]" strokeWidth={1.5} />
                   <div>
                     <p className="text-[13px] font-bold text-[#212121]">{fare.actual_km} Km included</p>
                     <p className="text-[11px] text-[#757575]">₹{fare.per_km_selling}/km will apply beyond the included kms</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3 py-3">
-                  <Shield className="mt-0.5 h-5 w-5 shrink-0 text-[#4CAF50]" strokeWidth={1.5} />
+                  <Shield className="mt-0.5 h-5 w-5 shrink-0 text-[#0745d9]" strokeWidth={1.5} />
                   <div>
                     <p className="text-[13px] font-bold text-[#212121]">Toll, tax and other charges</p>
                     <p className="text-[11px] text-[#757575]">Toll, State Tax, Parking charges are included</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3 py-3">
-                  <Utensils className="mt-0.5 h-5 w-5 shrink-0 text-[#4CAF50]" strokeWidth={1.5} />
+                  <Utensils className="mt-0.5 h-5 w-5 shrink-0 text-[#0745d9]" strokeWidth={1.5} />
                   <div>
                     <p className="text-[13px] font-bold text-[#212121]">Driver allowance</p>
                     <p className="text-[11px] text-[#757575]">Driver food and accommodation(stay) charges are included</p>
@@ -468,7 +468,7 @@ export function CabBookingView({ cab, fare }: Props) {
             )}
 
             {/* Support */}
-            <div className="rounded-xl border border-dashed border-[#FDBA74] bg-teal-50/50 p-4">
+            <div className="rounded-xl border border-dashed border-[#FDBA74] bg-[#eef3ff]/50 p-4">
               <p className="text-[13px] font-bold text-[#1a1a1a]">Need help?</p>
               <div className="mt-2 flex gap-2 justify-center">
                 <a href={siteWhatsAppChatUrl(`Cab booking: ${cab.name} ${pickupCity}→${dropCity}`)} target="_blank" rel="noopener noreferrer"

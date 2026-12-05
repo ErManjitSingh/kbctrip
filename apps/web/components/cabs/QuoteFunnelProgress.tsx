@@ -42,7 +42,7 @@ export function QuoteFunnelProgress({
                   aria-hidden
                   className={cn(
                     "absolute left-[-50%] right-1/2 top-[14px] h-0.5 sm:top-[16px]",
-                    done || active ? "bg-[var(--kbc-teal,#0f766e)]/50" : "bg-[#e5ebe9]",
+                    done || active ? "bg-[var(--kbc-teal,#0745d9)]/50" : "bg-[#e5ebe9]",
                   )}
                 />
               ) : null}
@@ -51,9 +51,9 @@ export function QuoteFunnelProgress({
                   "relative z-10 mx-auto grid place-items-center rounded-full border-2 font-bold",
                   compact ? "h-7 w-7 text-[11px]" : "h-8 w-8 text-xs sm:h-9 sm:w-9 sm:text-sm",
                   done
-                    ? "border-[var(--kbc-teal,#0f766e)] bg-[var(--kbc-teal,#0f766e)] text-white"
+                    ? "border-[var(--kbc-teal,#0745d9)] bg-[var(--kbc-teal,#0745d9)] text-white"
                     : active
-                      ? "border-[var(--kbc-teal,#0f766e)] bg-[var(--kbc-teal-soft,#ecf7f5)] text-[var(--kbc-teal,#0f766e)]"
+                      ? "border-[var(--kbc-teal,#0745d9)] bg-[var(--kbc-teal-soft,#ecf7f5)] text-[var(--kbc-teal,#0745d9)]"
                       : "border-[#d7e2de] bg-white text-[#9aa8a3]",
                 )}
               >

@@ -169,7 +169,7 @@ export function PartnerPortalProvider({ children }: { children: ReactNode }) {
         }}
       >
         <div className="grid min-h-40 place-items-center">
-          <span className="h-7 w-7 animate-spin rounded-full border-4 border-teal-100 border-t-[#0f766e]" />
+          <span className="h-7 w-7 animate-spin rounded-full border-4 border-[#dbe6ff] border-t-[#0745d9]" />
         </div>
       </PartnerShell>
     );
@@ -178,14 +178,14 @@ export function PartnerPortalProvider({ children }: { children: ReactNode }) {
   if (contextError) {
     return (
       <main className="grid min-h-screen place-items-center bg-[#f3f7f5] p-5">
-        <section className="max-w-md rounded-3xl border border-teal-100 bg-white p-7 text-center shadow-xl shadow-teal-100/30">
-          <FileCheck2 className="mx-auto h-10 w-10 text-[#0f766e]" />
+        <section className="max-w-md rounded-3xl border border-[#dbe6ff] bg-white p-7 text-center shadow-xl shadow-[#dbe6ff]/30">
+          <FileCheck2 className="mx-auto h-10 w-10 text-[#0745d9]" />
           <h1 className="mt-4 text-2xl font-black">Couldn’t load your partner account</h1>
           <p className="mt-2 text-sm leading-6 text-slate-600">{contextError}</p>
           <button
             type="button"
             onClick={() => window.location.reload()}
-            className="mt-6 inline-flex rounded-xl bg-[#0f766e] px-4 py-3 text-sm font-bold text-white"
+            className="mt-6 inline-flex rounded-xl bg-[#0745d9] px-4 py-3 text-sm font-bold text-white"
           >
             Try again
           </button>
@@ -197,15 +197,15 @@ export function PartnerPortalProvider({ children }: { children: ReactNode }) {
   if (!context?.is_cab_partner || !context.application) {
     return (
       <main className="grid min-h-screen place-items-center bg-[#f3f7f5] p-5">
-        <section className="max-w-md rounded-3xl border border-teal-100 bg-white p-7 text-center shadow-xl shadow-teal-100/30">
-          <FileCheck2 className="mx-auto h-10 w-10 text-[#0f766e]" />
+        <section className="max-w-md rounded-3xl border border-[#dbe6ff] bg-white p-7 text-center shadow-xl shadow-[#dbe6ff]/30">
+          <FileCheck2 className="mx-auto h-10 w-10 text-[#0745d9]" />
           <h1 className="mt-4 text-2xl font-black">No cab partner application found</h1>
           <p className="mt-2 text-sm leading-6 text-slate-600">
             This login isn’t linked to a cab partner application. Start onboarding or sign in with the account you used to apply.
           </p>
           <Link
             href="/cabs/list-your-cab"
-            className="mt-6 inline-flex rounded-xl bg-[#0f766e] px-4 py-3 text-sm font-bold text-white"
+            className="mt-6 inline-flex rounded-xl bg-[#0745d9] px-4 py-3 text-sm font-bold text-white"
           >
             Start / continue application
           </Link>
@@ -218,8 +218,8 @@ export function PartnerPortalProvider({ children }: { children: ReactNode }) {
     const status = context.application.onboarding_status.replaceAll("_", " ");
     return (
       <main className="grid min-h-screen place-items-center bg-[#f3f7f5] p-5">
-        <section className="max-w-md rounded-3xl border border-teal-100 bg-white p-7 text-center shadow-xl shadow-teal-100/30">
-          <FileCheck2 className="mx-auto h-10 w-10 text-[#0f766e]" />
+        <section className="max-w-md rounded-3xl border border-[#dbe6ff] bg-white p-7 text-center shadow-xl shadow-[#dbe6ff]/30">
+          <FileCheck2 className="mx-auto h-10 w-10 text-[#0745d9]" />
           <h1 className="mt-4 text-2xl font-black">Your account is still being verified</h1>
           <p className="mt-2 text-sm leading-6 text-slate-600">
             Your partner portal opens after admin approval. Current status:{" "}
@@ -227,7 +227,7 @@ export function PartnerPortalProvider({ children }: { children: ReactNode }) {
           </p>
           <Link
             href="/cabs/list-your-cab"
-            className="mt-6 inline-flex rounded-xl bg-[#0f766e] px-4 py-3 text-sm font-bold text-white"
+            className="mt-6 inline-flex rounded-xl bg-[#0745d9] px-4 py-3 text-sm font-bold text-white"
           >
             View application status
           </Link>
@@ -247,7 +247,7 @@ export function PartnerPortalProvider({ children }: { children: ReactNode }) {
         }}
       >
         <div className="grid min-h-40 place-items-center">
-          <span className="h-7 w-7 animate-spin rounded-full border-4 border-teal-100 border-t-[#0f766e]" />
+          <span className="h-7 w-7 animate-spin rounded-full border-4 border-[#dbe6ff] border-t-[#0745d9]" />
         </div>
       </PartnerShell>
     );

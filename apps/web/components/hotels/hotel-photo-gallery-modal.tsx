@@ -245,7 +245,7 @@ export function HotelPhotoGalleryModal({
                 className={cn(
                   "shrink-0 border-b-2 px-4 py-3 text-[13px] font-medium transition sm:text-sm",
                   activeCategory === tab.id
-                    ? "border-[#0f766e] font-bold text-[#0f766e]"
+                    ? "border-[#0745d9] font-bold text-[#0745d9]"
                     : "border-transparent text-slate-500 hover:text-slate-800",
                 )}
               >

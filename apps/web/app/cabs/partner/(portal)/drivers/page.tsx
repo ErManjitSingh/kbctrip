@@ -46,7 +46,7 @@ export default function PartnerDriversPage() {
         </div>
         <Link
           href="/cabs/partner/vehicles/new"
-          className="inline-flex items-center gap-2 rounded-lg bg-[#0f766e] px-4 py-2.5 text-xs font-extrabold text-white"
+          className="inline-flex items-center gap-2 rounded-lg bg-[#0745d9] px-4 py-2.5 text-xs font-extrabold text-white"
         >
           <Plus className="h-4 w-4" /> Add via vehicle
         </Link>
@@ -54,20 +54,20 @@ export default function PartnerDriversPage() {
 
       {loading ? (
         <div className="grid min-h-40 place-items-center">
-          <span className="h-7 w-7 animate-spin rounded-full border-4 border-teal-100 border-t-[#0f766e]" />
+          <span className="h-7 w-7 animate-spin rounded-full border-4 border-[#dbe6ff] border-t-[#0745d9]" />
         </div>
       ) : error ? (
         <p className="rounded-xl border border-red-100 bg-red-50 px-4 py-3 text-sm text-red-700">{error}</p>
       ) : drivers.length === 0 && unassigned.length === 0 ? (
         <section className="rounded-xl border border-dashed border-slate-200 bg-white px-6 py-12 text-center">
-          <UserRound className="mx-auto h-9 w-9 text-[#0f766e]" />
+          <UserRound className="mx-auto h-9 w-9 text-[#0745d9]" />
           <h3 className="mt-3 text-base font-black">No drivers yet</h3>
           <p className="mx-auto mt-1.5 max-w-md text-sm text-slate-500">
             Add a vehicle and fill in driver name and phone to see them here.
           </p>
           <Link
             href="/cabs/partner/vehicles/new"
-            className="mt-5 inline-flex rounded-lg bg-[#0f766e] px-4 py-2.5 text-xs font-extrabold text-white"
+            className="mt-5 inline-flex rounded-lg bg-[#0745d9] px-4 py-2.5 text-xs font-extrabold text-white"
           >
             Add vehicle
           </Link>
@@ -86,16 +86,16 @@ export default function PartnerDriversPage() {
                   <li key={driver.key}>
                     <Link
                       href={`/cabs/partner/drivers/${encodeDriverId(driver.key)}`}
-                      className="flex items-center gap-3 px-3 py-2 transition hover:bg-teal-50/50 sm:px-4 sm:py-2.5"
+                      className="flex items-center gap-3 px-3 py-2 transition hover:bg-[#eef3ff]/50 sm:px-4 sm:py-2.5"
                     >
-                      <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-teal-50 text-xs font-black text-[#0f766e]">
+                      <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#eef3ff] text-xs font-black text-[#0745d9]">
                         {driver.name.slice(0, 1).toUpperCase()}
                       </span>
                       <div className="min-w-0 flex-1">
                         <div className="flex flex-wrap items-center gap-1.5">
                           <h3 className="truncate text-sm font-extrabold text-[#192131]">{driver.name}</h3>
                           {driver.vehicles.some((v) => v.is_active) ? (
-                            <span className="rounded px-1.5 py-px text-[9px] font-bold bg-emerald-50 text-emerald-700">
+                            <span className="rounded px-1.5 py-px text-[9px] font-bold bg-[#eef3ff] text-[#0745d9]">
                               Active
                             </span>
                           ) : (
@@ -156,7 +156,7 @@ export default function PartnerDriversPage() {
                           {cab.registration_number || "No registration"} · add driver to activate
                         </p>
                       </div>
-                      <span className="shrink-0 text-[10px] font-extrabold text-[#0f766e]">Assign →</span>
+                      <span className="shrink-0 text-[10px] font-extrabold text-[#0745d9]">Assign →</span>
                     </Link>
                   </li>
                 ))}

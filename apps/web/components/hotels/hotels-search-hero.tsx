@@ -410,7 +410,7 @@ export function HotelsSearchHero({
               />
             </label>
             <label className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-white/35 bg-white/10 px-3.5 py-2 text-[12px] font-semibold text-white backdrop-blur-sm transition hover:bg-white/15">
-              <ShieldCheck className="h-3.5 w-3.5 text-[#a5d6a7]" aria-hidden />
+              <ShieldCheck className="h-3.5 w-3.5 text-[#9db9ee]" aria-hidden />
               Lowest Price Guarantee
               <span
                 className={cn(

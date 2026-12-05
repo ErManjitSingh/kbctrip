@@ -88,7 +88,7 @@ function requestMeta(request: CabTripRequest) {
     return {
       kind: "confirmed" as MetaKind,
       badge: request.booking_status === "completed" ? "Trip completed" : "Booking confirmed",
-      tone: "bg-emerald-50 text-emerald-700 ring-1 ring-emerald-100",
+      tone: "bg-[#eef3ff] text-[#0745d9] ring-1 ring-[#dbe6ff]",
       icon: CheckCircle2,
       summary:
         request.booking_status === "completed"
@@ -104,7 +104,7 @@ function requestMeta(request: CabTripRequest) {
       badge: paymentPending ? "Payment pending" : "Quote selected",
       tone: paymentPending
         ? "bg-amber-50 text-amber-800 ring-1 ring-amber-100"
-        : "bg-emerald-50 text-emerald-700 ring-1 ring-emerald-100",
+        : "bg-[#eef3ff] text-[#0745d9] ring-1 ring-[#dbe6ff]",
       icon: CheckCircle2,
       summary: `${accepted.business_name || accepted.partner_name} · ${money(accepted.total_amount, accepted.currency)}`,
       cta: paymentPending ? "Complete payment" : "Continue booking",
@@ -365,8 +365,8 @@ export function AccountMyQuotes() {
                   <div className="flex items-center justify-between gap-2 bg-[linear-gradient(120deg,#2b2521_0%,#403842_55%,#5a4030_100%)] px-4 py-2.5">
                     <span className="inline-flex items-center gap-1.5 text-[10px] font-extrabold uppercase tracking-[0.12em] text-orange-200">
                       <span className="relative flex h-1.5 w-1.5">
-                        <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-70" />
-                        <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                        <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#3d6be8] opacity-70" />
+                        <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-[#3d6be8]" />
                       </span>
                       Live with partners
                     </span>

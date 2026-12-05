@@ -39,7 +39,7 @@ export function PackageOffers({ offers, showBankOffers, className }: PackageOffe
       {explicit.map((offer) => (
         <li
           key={offer}
-          className="flex items-center gap-1.5 rounded-full border border-emerald-100 bg-emerald-50 px-2.5 py-1 text-[10px] font-semibold text-emerald-700"
+          className="flex items-center gap-1.5 rounded-full border border-[#dbe6ff] bg-[#eef3ff] px-2.5 py-1 text-[10px] font-semibold text-[#0745d9]"
         >
           <Tag className="h-3 w-3 shrink-0" aria-hidden />
           {offer}

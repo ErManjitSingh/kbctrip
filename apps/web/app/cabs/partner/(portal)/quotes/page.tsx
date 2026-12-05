@@ -8,7 +8,7 @@ export default function PartnerQuotesPage() {
     <Suspense
       fallback={
         <div className="grid min-h-64 place-items-center">
-          <span className="h-8 w-8 animate-spin rounded-full border-4 border-teal-100 border-t-[#0f766e]" />
+          <span className="h-8 w-8 animate-spin rounded-full border-4 border-[#dbe6ff] border-t-[#0745d9]" />
         </div>
       }
     >

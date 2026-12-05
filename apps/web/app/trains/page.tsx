@@ -50,7 +50,7 @@ export default async function TrainsHomePage({ searchParams }: TrainsHomePagePro
             <span className="mt-1 block text-sm text-slate-500">Check chart and passenger status for any 10-digit PNR.</span>
           </Link>
           <Link href="/trains/live" className="rounded-2xl border border-[#e6ebf2] bg-white p-5 shadow-sm transition hover:border-[#0745d9]/40 hover:shadow-md">
-            <Activity className="h-6 w-6 text-[#16a34a]" />
+            <Activity className="h-6 w-6 text-[#0745d9]" />
             <strong className="mt-3 block text-lg text-[#0f294d]">Live board</strong>
             <span className="mt-1 block text-sm text-slate-500">See trains at a station or track a train by number.</span>
           </Link>

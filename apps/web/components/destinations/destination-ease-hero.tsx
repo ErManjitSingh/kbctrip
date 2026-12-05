@@ -159,7 +159,7 @@ export function DestinationEaseHero({
 
               {/* FROM */}
               <div className="hidden items-center gap-3 px-5 py-4 sm:flex">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-teal-50">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#eef3ff]">
                   <MapPin className="h-[18px] w-[18px] text-primary" strokeWidth={2} />
                 </span>
                 <div className="min-w-0">
@@ -173,7 +173,7 @@ export function DestinationEaseHero({
                   fields only (py-3.5→3 mobile, py-4→3.5 desktop). The From cell
                   and the Search button's cell keep their original padding. */}
               <div ref={toRef} className="relative flex items-center gap-3 px-4 py-3 sm:px-5 sm:py-3.5">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-teal-50">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#eef3ff]">
                   <Search className="h-[18px] w-[18px] text-primary" strokeWidth={2} />
                 </span>
                 <div className="min-w-0 flex-1">
@@ -200,7 +200,7 @@ export function DestinationEaseHero({
                       <li key={i}>
                         <button
                           type="button"
-                          className="flex w-full items-center gap-3 px-4 py-2.5 text-left hover:bg-teal-50"
+                          className="flex w-full items-center gap-3 px-4 py-2.5 text-left hover:bg-[#eef3ff]"
                           onClick={() => { setTo(`${h.name}${h.country ? `, ${h.country}` : ""}`); setToOpen(false); setCityHits([]); }}
                         >
                           <MapPin className="h-3.5 w-3.5 shrink-0 text-primary" strokeWidth={2} />
@@ -229,7 +229,7 @@ export function DestinationEaseHero({
                   aria-expanded={dateOpen}
                   className="flex w-full items-center gap-3 px-4 py-3 text-left sm:px-5 sm:py-3.5"
                 >
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-teal-50">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#eef3ff]">
                     <Calendar className="h-[18px] w-[18px] text-primary" strokeWidth={2} />
                   </span>
                   <span className="min-w-0">
@@ -266,7 +266,7 @@ export function DestinationEaseHero({
                 <button
                   type="button"
                   onClick={onSubmit}
-                  className="mx-auto flex w-[76%] items-center justify-center gap-2 rounded-xl bg-primary px-6 py-3 text-[13px] font-black uppercase tracking-wider text-white shadow-[0_6px_20px_-4px_rgba(15,118,110,0.45)] transition hover:bg-primary/90 sm:mx-0 sm:w-auto sm:rounded-xl sm:px-7 sm:py-3.5 sm:text-sm"
+                  className="mx-auto flex w-[76%] items-center justify-center gap-2 rounded-xl bg-primary px-6 py-3 text-[13px] font-black uppercase tracking-wider text-white shadow-[0_6px_20px_-4px_rgba(7, 69, 217,0.45)] transition hover:bg-primary/90 sm:mx-0 sm:w-auto sm:rounded-xl sm:px-7 sm:py-3.5 sm:text-sm"
                 >
                   <Search className="h-4 w-4" strokeWidth={2.5} />
                   Search

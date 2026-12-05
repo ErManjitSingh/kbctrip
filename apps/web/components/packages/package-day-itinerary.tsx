@@ -80,7 +80,7 @@ function ActivityCard({ activity }: { activity: PackageItineraryActivity }) {
                 ))}
               </span>
               {activity.hotelScore ? (
-                <span className="rounded bg-[#2E7D32] px-1.5 py-0.5 text-[10px] font-bold text-white">
+                <span className="rounded bg-[#0636b0] px-1.5 py-0.5 text-[10px] font-bold text-white">
                   {activity.hotelScore.toFixed(1)} {activity.hotelScoreLabel ?? "Excellent"}
                 </span>
               ) : null}

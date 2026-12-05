@@ -4,8 +4,8 @@
 
 .kbc-home-v2 {
   --ink: #0c1210;
-  --teal: #0f766e;
-  --teal-deep: #115e59;
+  --teal: #0745d9;
+  --teal-deep: #0636b0;
   --muted: #5c6562;
   --line: #d9e3df;
   --paper: #f3f7f5;
@@ -107,7 +107,7 @@
   border-radius: 18px;
   background:
     radial-gradient(90% 70% at 12% 0%, rgba(255, 255, 255, 0.18), transparent 46%),
-    linear-gradient(165deg, #15756c 0%, #14344f 58%, #0c1b2c 100%);
+    linear-gradient(165deg, #0745d9 0%, #14344f 58%, #0c1b2c 100%);
   color: #fff;
   text-decoration: none;
   box-shadow: 0 18px 40px -26px rgba(16, 36, 63, 0.55);
@@ -465,7 +465,7 @@
   border-radius: 16px;
   background:
     radial-gradient(90% 70% at 12% 0%, rgba(255, 255, 255, 0.22), transparent 46%),
-    linear-gradient(165deg, #15756c 0%, #14344f 58%, #0c1b2c 100%);
+    linear-gradient(165deg, #0745d9 0%, #14344f 58%, #0c1b2c 100%);
   scroll-snap-align: start;
   box-shadow: 0 10px 24px rgba(16, 36, 63, 0.08);
 }
@@ -733,7 +733,7 @@
   border-radius: 12px;
   background: var(--kbc-paper);
   color: var(--kbc-teal-deep);
-  border: 1px solid rgba(15, 118, 110, 0.12);
+  border: 1px solid rgba(7, 69, 217, 0.12);
 }
 
 .kbc-home-v2 .home-trust-grid strong {
@@ -823,14 +823,14 @@
   align-items: center;
   gap: 10px;
   margin: 0 0 14px;
-  color: #9ae8dc;
+  color: #9db9ee;
 }
 
 .kbc-home-v2 .home-cabs-kicker-dot {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #5eead4;
+  background: #9db9ee;
   box-shadow: 0 0 0 0 rgba(94, 234, 212, 0.55);
   animation: home-cabs-pulse 2.4s ease-out infinite;
 }
@@ -850,7 +850,7 @@
   margin-top: 0.08em;
   font-style: normal;
   font-weight: 700;
-  color: #b7f5ea;
+  color: #dbe6ff;
 }
 
 .kbc-home-v2 .home-cabs-lead {
@@ -886,7 +886,7 @@
   position: absolute;
   inset: 0 auto 0 0;
   width: 40%;
-  background: #5eead4;
+  background: #9db9ee;
   animation: home-cabs-route 2.8s ease-in-out infinite;
 }
 
@@ -914,9 +914,9 @@
 }
 
 .kbc-home-v2 .home-cabs-btn-primary:hover {
-  background: #5eead4;
+  background: #9db9ee;
   transform: translateY(-2px);
-  box-shadow: 0 20px 44px -16px rgba(15, 118, 110, 0.55);
+  box-shadow: 0 20px 44px -16px rgba(7, 69, 217, 0.55);
 }
 
 .kbc-home-v2 .home-cabs-btn-primary svg {
@@ -1041,7 +1041,7 @@
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: #9ae8dc;
+  color: #9db9ee;
 }
 
 .kbc-home-v2 .home-steps-visual-cap strong {
@@ -1107,7 +1107,7 @@
 }
 
 .kbc-home-v2 .home-step:hover {
-  background: linear-gradient(90deg, rgba(15, 118, 110, 0.04), transparent 70%);
+  background: linear-gradient(90deg, rgba(7, 69, 217, 0.04), transparent 70%);
 }
 
 .kbc-home-v2 .home-step-index {
@@ -1239,7 +1239,7 @@
   border-radius: 28px;
   background:
     radial-gradient(circle at 92% 12%, rgba(94, 234, 212, 0.18), transparent 36%),
-    radial-gradient(circle at 8% 88%, rgba(15, 118, 110, 0.22), transparent 40%),
+    radial-gradient(circle at 8% 88%, rgba(7, 69, 217, 0.22), transparent 40%),
     linear-gradient(135deg, #0c1210, #143028 55%, #0f2a24);
   color: #fff;
   overflow: hidden;
@@ -1247,7 +1247,7 @@
 }
 
 .kbc-home-v2 .home-cta-panel .section-kicker {
-  color: #5eead4;
+  color: #9db9ee;
 }
 
 .kbc-home-v2 .home-cta-panel h2 {
@@ -1823,7 +1823,7 @@
 }
 
 .kbc-home-v2 .mtrip-trust svg {
-  color: #16a34a;
+  color: #0745d9;
 }
 
 .kbc-home-v2 .mtrip-rail {
@@ -1903,7 +1903,7 @@
   height: 16px;
 }
 
-.kbc-home-v2 .trip-promises li:nth-child(1) svg { color: #7dffb2; }
+.kbc-home-v2 .trip-promises li:nth-child(1) svg { color: #9db9ee; }
 .kbc-home-v2 .trip-promises li:nth-child(2) svg { color: #ffd27a; }
 .kbc-home-v2 .trip-promises li:nth-child(3) svg { color: #d5e6ff; }
 
@@ -2937,3 +2937,109 @@
     transition: none;
   }
 }
+
+/* ===== Hero + search refresh (MakeMyTrip-style) — desktop ===== */
+@media (min-width: 900px) {
+  .kbc-home-v2 .trip-banner.home-hero-only {
+    min-height: 400px;
+    margin-top: 12px;
+    padding: 70px 32px 150px;
+    border-radius: 22px;
+    background: #061a4d;
+    box-shadow: 0 18px 40px -18px rgba(7, 69, 217, 0.45);
+  }
+  .kbc-home-v2 .trip-banner-photo { opacity: 1; filter: saturate(1.08); }
+  .kbc-home-v2 .trip-banner.home-hero-only::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background:
+      linear-gradient(180deg, rgba(4, 22, 70, 0.62) 0%, rgba(7, 69, 217, 0.22) 55%, rgba(4, 22, 70, 0.78) 100%);
+    pointer-events: none;
+  }
+  .kbc-home-v2 .trip-banner h1 {
+    font-size: 46px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.12;
+    text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+  }
+  .kbc-home-v2 .trip-promises { margin-top: 20px; gap: 10px; }
+  .kbc-home-v2 .trip-promises li,
+  .kbc-home-v2 .trip-promises li + li {
+    padding: 7px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.14);
+    backdrop-filter: blur(8px);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .kbc-home-v2 .home-search-wrap { margin-top: -96px; position: relative; z-index: 3; }
+  .kbc-home-v2 .home-search-wrap .search-panel {
+    width: min(1120px, calc(100% - 64px));
+    padding: 18px 22px 22px;
+    border-radius: 20px;
+    background: #fff;
+    backdrop-filter: none;
+    box-shadow: 0 24px 60px -16px rgba(6, 26, 77, 0.35), 0 2px 6px rgba(6, 26, 77, 0.08);
+  }
+  .kbc-home-v2 .home-search-wrap .search-tabs {
+    justify-content: flex-start;
+    gap: 8px;
+    padding: 0 0 16px;
+    overflow-x: auto;
+  }
+  .kbc-home-v2 .home-search-wrap .search-tabs button {
+    flex: 0 0 auto;
+    flex-direction: row;
+    gap: 8px;
+    padding: 10px 20px;
+    border: 1px solid #e3e8f2;
+    border-radius: 999px;
+    background: #f5f8ff;
+    color: #1b2a4a;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background .2s, color .2s, box-shadow .2s;
+  }
+  .kbc-home-v2 .home-search-wrap .search-tabs button svg { width: 18px; height: 18px; }
+  .kbc-home-v2 .home-search-wrap .search-tabs button:hover:not(.active) { background: #e8efff; }
+  .kbc-home-v2 .home-search-wrap .search-tabs button.active {
+    border-color: #0745d9;
+    background: linear-gradient(135deg, #0745d9, #3d6be8);
+    color: #fff;
+    box-shadow: 0 8px 18px -6px rgba(7, 69, 217, 0.6);
+  }
+  .kbc-home-v2 .home-search-wrap .search-tabs button.active svg { color: #fff; }
+
+  .kbc-home-v2 .home-search-wrap .search-fields {
+    margin-top: 0;
+    border: 1.5px solid #dbe3f3;
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  .kbc-home-v2 .home-search-wrap .search-control { min-height: 72px; border-right: 1px solid #e6ecf7; }
+  .kbc-home-v2 .home-search-wrap .search-control:hover,
+  .kbc-home-v2 .home-search-wrap .search-control:focus-within { background: #f1f5ff; }
+  .kbc-home-v2 .home-search-wrap .search-control-trigger strong { font-size: 17px; font-weight: 700; color: #0f172a; }
+  .kbc-home-v2 .home-search-wrap .search-submit {
+    min-width: 150px;
+    height: 56px;
+    min-height: 56px;
+    margin: 8px 10px 8px 8px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #0745d9 0%, #2f66ee 100%);
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: .01em;
+    box-shadow: 0 12px 24px -8px rgba(7, 69, 217, 0.65);
+  }
+  .kbc-home-v2 .home-search-wrap .search-submit:hover { background: linear-gradient(135deg, #0636b0 0%, #0745d9 100%); }
+}
+
+/* Sign in buttons — Porter blue */
+.login-button, .auth-chip { background: #0745d9 !important; color: #fff !important; }
+.login-button:hover, .auth-chip:hover { background: #0636b0 !important; }

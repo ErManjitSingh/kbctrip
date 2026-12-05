@@ -5,7 +5,7 @@ type AnyStatus = string;
 const CONFIG: Record<string, { label: string; bg: string; color: string; border: string; dot: string }> = {
   draft:          { label: "Draft",          bg: "#f8f8f8", color: "#666",    border: "#ddd",    dot: "#999"    },
   pending_review: { label: "Pending Review", bg: "#fffbeb", color: "#b45309", border: "#fde68a", dot: "#d97706" },
-  approved:       { label: "Approved",       bg: "#f0fdf4", color: "#15803d", border: "#bbf7d0", dot: "#16a34a" },
+  approved:       { label: "Approved",       bg: "#f0fdf4", color: "#0636b0", border: "#dbe6ff", dot: "#0745d9" },
   rejected:       { label: "Rejected",       bg: "#fef2f2", color: "#dc2626", border: "#fecaca", dot: "#dc2626" },
   inactive:       { label: "Inactive",       bg: "#f8f8f8", color: "#888",    border: "#e0e0e0", dot: "#aaa"    },
   pending:        { label: "Pending",        bg: "#fffbeb", color: "#b45309", border: "#fde68a", dot: "#d97706" },
@@ -13,7 +13,7 @@ const CONFIG: Record<string, { label: string; bg: string; color: string; border:
   suspended:      { label: "Suspended",      bg: "#fef2f2", color: "#dc2626", border: "#fecaca", dot: "#dc2626" },
   not_started:    { label: "Not Started",    bg: "#f8f8f8", color: "#888",    border: "#e0e0e0", dot: "#aaa"    },
   submitted:      { label: "Submitted",      bg: "#eff6ff", color: "#0636b0", border: "#bfdbfe", dot: "#0745d9" },
-  verified:       { label: "Verified",       bg: "#f0fdf4", color: "#15803d", border: "#bbf7d0", dot: "#16a34a" },
+  verified:       { label: "Verified",       bg: "#f0fdf4", color: "#0636b0", border: "#dbe6ff", dot: "#0745d9" },
 };
 
 export default function PropertyStatusBadge({ status, size = "md" }: { status: AnyStatus; size?: "sm" | "md" }) {

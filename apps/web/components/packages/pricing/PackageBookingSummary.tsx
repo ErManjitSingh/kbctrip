@@ -124,7 +124,7 @@ export function PackageBookingSummary({
         <p className="mt-1 flex items-center gap-1.5 text-[11px] text-slate-400">
           Final price for your selected trip
           {stale ? (
-            <span className="inline-flex items-center gap-1 rounded-full bg-teal-50 px-1.5 py-0.5 text-[10px] font-bold text-teal-800">
+            <span className="inline-flex items-center gap-1 rounded-full bg-[#eef3ff] px-1.5 py-0.5 text-[10px] font-bold text-[#0636b0]">
               <span className="h-1.5 w-1.5 rounded-full bg-primary motion-safe:animate-ping" />
               Updating…
             </span>
@@ -178,8 +178,8 @@ export function PackageBookingSummary({
                 </ul>
               </div>
             ) : showPayTodayCallout ? (
-              <div className="rounded-lg border border-teal-100 bg-teal-50/60 p-3">
-                <p className="text-[11px] font-bold text-teal-900">Pay today</p>
+              <div className="rounded-lg border border-[#dbe6ff] bg-[#eef3ff]/60 p-3">
+                <p className="text-[11px] font-bold text-[#052a8a]">Pay today</p>
                 <p className={cn("mt-1 text-xl font-extrabold text-primary", totalClassName)}>
                   ₹{fmtINR(tokenAmountInr!)}
                 </p>

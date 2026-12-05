@@ -29,7 +29,7 @@ export function CheckoutGuestAuthPanel({
 
   if (auth?.isAuthenticated) {
     return (
-      <div className={cn("rounded-lg border border-[#c8e6c9] bg-[#e8f5e9] px-3 py-2.5 text-[12px] text-[#2E7D32]", className)}>
+      <div className={cn("rounded-lg border border-[#c8e6c9] bg-[#e8f5e9] px-3 py-2.5 text-[12px] text-[#0636b0]", className)}>
         Signed in as <strong>{auth.user?.phone || auth.user?.email || "Guest"}</strong>. You can continue to payment.
       </div>
     );
@@ -110,7 +110,7 @@ export function CheckoutGuestAuthPanel({
               type="button"
               onClick={() => void handleVerify()}
               disabled={loading}
-              className="rounded-md bg-[#0f766e] px-4 py-2 text-[12px] font-bold text-white hover:bg-[#0d9488] disabled:opacity-60"
+              className="rounded-md bg-[#0745d9] px-4 py-2 text-[12px] font-bold text-white hover:bg-[#0745d9] disabled:opacity-60"
             >
               {loading ? "Verifying..." : "Verify OTP"}
             </button>
@@ -124,7 +124,7 @@ export function CheckoutGuestAuthPanel({
           </div>
         </div>
       )}
-      {info ? <p className="mt-2 text-[12px] text-[#2E7D32]">{info}</p> : null}
+      {info ? <p className="mt-2 text-[12px] text-[#0636b0]">{info}</p> : null}
       {error ? <p className="mt-2 text-[12px] text-[#C62828]">{error}</p> : null}
       <p className="mt-3 text-[11px] text-[#616161]">
         Have an account?{" "}

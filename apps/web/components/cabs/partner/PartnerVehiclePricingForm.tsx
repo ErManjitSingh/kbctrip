@@ -34,7 +34,7 @@ const EMPTY: PartnerCabNetPricing = {
 };
 
 const inputClass =
-  "mt-1 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:border-[#0f766e]";
+  "mt-1 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:border-[#0745d9]";
 
 function fromPricing(pricing: PartnerCabPricing | null | undefined): PartnerCabNetPricing {
   if (!pricing) return { ...EMPTY };
@@ -119,7 +119,7 @@ export function PartnerVehiclePricingForm({
   if (loading) {
     return (
       <div className="grid min-h-32 place-items-center rounded-xl border border-slate-200 bg-white">
-        <span className="h-6 w-6 animate-spin rounded-full border-4 border-teal-100 border-t-[#0f766e]" />
+        <span className="h-6 w-6 animate-spin rounded-full border-4 border-[#dbe6ff] border-t-[#0745d9]" />
       </div>
     );
   }
@@ -207,12 +207,12 @@ export function PartnerVehiclePricingForm({
       </div>
 
       {error && <p className="rounded-lg bg-red-50 px-3 py-2 text-xs font-semibold text-red-700">{error}</p>}
-      {success && <p className="rounded-lg bg-emerald-50 px-3 py-2 text-xs font-semibold text-emerald-700">{success}</p>}
+      {success && <p className="rounded-lg bg-[#eef3ff] px-3 py-2 text-xs font-semibold text-[#0745d9]">{success}</p>}
 
       <button
         type="submit"
         disabled={saving}
-        className="rounded-lg bg-[#0f766e] px-4 py-2.5 text-xs font-extrabold text-white disabled:opacity-50"
+        className="rounded-lg bg-[#0745d9] px-4 py-2.5 text-xs font-extrabold text-white disabled:opacity-50"
       >
         {saving ? "Saving rates…" : "Save net rates"}
       </button>

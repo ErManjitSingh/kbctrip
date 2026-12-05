@@ -46,7 +46,7 @@ export function HotelResultCard({ hotel, bookingContext, className }: HotelResul
   return (
     <article
       className={cn(
-        "group relative cursor-pointer overflow-hidden rounded-xl border border-[#d5e0dc] bg-white shadow-[0_1px_3px_rgba(12,18,16,0.04)] transition hover:border-[#0f766e]/25 hover:shadow-[0_6px_20px_-8px_rgba(12,18,16,0.1)]",
+        "group relative cursor-pointer overflow-hidden rounded-xl border border-[#d5e0dc] bg-white shadow-[0_1px_3px_rgba(12,18,16,0.04)] transition hover:border-[#0745d9]/25 hover:shadow-[0_6px_20px_-8px_rgba(12,18,16,0.1)]",
         className,
       )}
       role="link"
@@ -80,9 +80,9 @@ export function HotelResultCard({ hotel, bookingContext, className }: HotelResul
           </div>
 
           <p className="mt-1 flex items-start gap-1 text-[12px] text-[#5a6560] sm:text-[13px]">
-            <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0f766e]" strokeWidth={2} aria-hidden />
+            <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0745d9]" strokeWidth={2} aria-hidden />
             <span>
-              <span className="font-semibold text-[#0f766e]">{hotel.area}</span>
+              <span className="font-semibold text-[#0745d9]">{hotel.area}</span>
               <span> · {cityLabel}</span>
               {hotel.searchLocationLabel ? (
                 <>
@@ -102,7 +102,7 @@ export function HotelResultCard({ hotel, bookingContext, className }: HotelResul
           <p className="mt-2 text-[12px] capitalize text-[#5a6560]">{amenityLine}</p>
 
           {hotel.highlights.map((h) => (
-            <p key={h} className="mt-1.5 flex items-center gap-1 text-[12px] font-medium text-[#0f766e]">
+            <p key={h} className="mt-1.5 flex items-center gap-1 text-[12px] font-medium text-[#0745d9]">
               <Check className="h-3.5 w-3.5 shrink-0" strokeWidth={2.5} aria-hidden />
               {h}
             </p>
@@ -110,7 +110,7 @@ export function HotelResultCard({ hotel, bookingContext, className }: HotelResul
 
           <p className="mt-2 line-clamp-2 text-[12px] leading-relaxed text-[#5a6560] sm:text-[13px]">
             {hotel.description}{" "}
-            <button type="button" className="font-semibold text-[#0f766e] hover:underline">
+            <button type="button" className="font-semibold text-[#0745d9] hover:underline">
               Read more
             </button>
           </p>
@@ -120,7 +120,7 @@ export function HotelResultCard({ hotel, bookingContext, className }: HotelResul
           <div className="flex items-start gap-2 lg:justify-end">
             <div className="text-right">
               <div className="flex items-center justify-end gap-2">
-                <span className="rounded-md bg-[#0f766e] px-1.5 py-0.5 text-sm font-bold text-white">
+                <span className="rounded-md bg-[#0745d9] px-1.5 py-0.5 text-sm font-bold text-white">
                   {hotel.rating.toFixed(1)}
                 </span>
                 <span className="text-left text-[12px] leading-tight text-[#0c1210]">
@@ -144,14 +144,14 @@ export function HotelResultCard({ hotel, bookingContext, className }: HotelResul
             <Link
               href={detailHref}
               onClick={(e) => e.stopPropagation()}
-              className="relative z-10 mt-3 flex w-full min-w-[120px] items-center justify-center rounded-lg bg-[#0f766e] px-4 py-2.5 text-sm font-bold text-white transition-colors hover:bg-[#115e59] sm:min-w-[140px]"
+              className="relative z-10 mt-3 flex w-full min-w-[120px] items-center justify-center rounded-lg bg-[#0745d9] px-4 py-2.5 text-sm font-bold text-white transition-colors hover:bg-[#0636b0] sm:min-w-[140px]"
             >
               View Room
             </Link>
             <Link
               href="/login"
               onClick={(e) => e.stopPropagation()}
-              className="relative z-10 mt-2 inline-flex w-full items-center justify-end gap-1 text-[12px] font-semibold text-[#0f766e] hover:underline"
+              className="relative z-10 mt-2 inline-flex w-full items-center justify-end gap-1 text-[12px] font-semibold text-[#0745d9] hover:underline"
             >
               Login &amp; Save More
               <Heart className="h-3.5 w-3.5" strokeWidth={2} aria-hidden />

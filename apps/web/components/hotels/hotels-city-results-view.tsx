@@ -40,7 +40,7 @@ function HotelResultsEmpty({
 }) {
   return (
     <div className="flex flex-col items-center rounded-xl border border-[#d5e0dc] bg-white px-6 py-12 text-center shadow-[0_1px_3px_rgba(12,18,16,0.04)]">
-      <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#f3f7f5] text-[#0f766e]">
+      <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#f3f7f5] text-[#0745d9]">
         <Building2 className="h-6 w-6" strokeWidth={1.75} aria-hidden />
       </span>
       <p className="mt-4 text-base font-bold text-[#0c1210]">{title}</p>
@@ -308,7 +308,7 @@ export function HotelsCityResultsView({
           {/* Sticky filter / search bar (especially useful on mobile) */}
           <div className="sticky top-0 z-30 -mx-3 border-b border-[#d5e0dc] bg-white/95 px-3 py-3 shadow-[0_4px_16px_-12px_rgba(12,18,16,0.18)] backdrop-blur-md sm:static sm:mx-0 sm:rounded-xl sm:border sm:px-4 sm:shadow-[0_1px_3px_rgba(12,18,16,0.04)] sm:backdrop-blur-none">
             <nav
-              className="mb-2.5 flex flex-wrap items-center gap-1 text-[12px] text-[#0f766e] sm:mb-3 sm:text-[13px]"
+              className="mb-2.5 flex flex-wrap items-center gap-1 text-[12px] text-[#0745d9] sm:mb-3 sm:text-[13px]"
               aria-label="Breadcrumb"
             >
               <Link href="/" className="hover:underline">
@@ -341,7 +341,7 @@ export function HotelsCityResultsView({
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   placeholder="Enter hotel name or location"
-                  className="h-10 w-full rounded-lg border border-[#d5e0dc] bg-white pl-9 pr-3 text-[13px] text-[#0c1210] outline-none focus:border-[#0f766e] focus:ring-1 focus:ring-[#0f766e]/25"
+                  className="h-10 w-full rounded-lg border border-[#d5e0dc] bg-white pl-9 pr-3 text-[13px] text-[#0c1210] outline-none focus:border-[#0745d9] focus:ring-1 focus:ring-[#0745d9]/25"
                 />
               </label>
               <div className="flex items-center gap-2">
@@ -349,13 +349,13 @@ export function HotelsCityResultsView({
                   href="#hotel-filters"
                   className="inline-flex h-10 shrink-0 items-center gap-1.5 rounded-lg border border-[#d5e0dc] bg-[#f3f7f5] px-3 text-[13px] font-semibold text-[#0c1210] lg:hidden"
                 >
-                  <SlidersHorizontal className="h-3.5 w-3.5 text-[#0f766e]" aria-hidden />
+                  <SlidersHorizontal className="h-3.5 w-3.5 text-[#0745d9]" aria-hidden />
                   Filters
                 </a>
                 <select
                   value={sort}
                   onChange={(e) => setSort(e.target.value as HotelSortOption)}
-                  className="h-10 min-w-0 flex-1 rounded-lg border border-[#d5e0dc] bg-white px-3 text-[13px] font-medium text-[#0c1210] outline-none focus:border-[#0f766e] sm:flex-none"
+                  className="h-10 min-w-0 flex-1 rounded-lg border border-[#d5e0dc] bg-white px-3 text-[13px] font-medium text-[#0c1210] outline-none focus:border-[#0745d9] sm:flex-none"
                   aria-label="Sort hotels"
                 >
                   <option value="popularity">Popularity</option>
@@ -383,9 +383,9 @@ export function HotelsCityResultsView({
                   type="checkbox"
                   checked={lastMinuteOnly}
                   onChange={(e) => setLastMinuteOnly(e.target.checked)}
-                  className="h-4 w-4 rounded border-[#BDBDBD] accent-[#0f766e]"
+                  className="h-4 w-4 rounded border-[#BDBDBD] accent-[#0745d9]"
                 />
-                <Clock className="h-4 w-4 text-[#0f766e]" aria-hidden />
+                <Clock className="h-4 w-4 text-[#0745d9]" aria-hidden />
                 Last Minute Deals
               </label>
 
@@ -423,7 +423,7 @@ export function HotelsCityResultsView({
                     action={
                       <Link
                         href="/hotels"
-                        className="inline-flex rounded-lg bg-[#0f766e] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#115e59]"
+                        className="inline-flex rounded-lg bg-[#0745d9] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#0636b0]"
                       >
                         Browse all destinations
                       </Link>
@@ -442,7 +442,7 @@ export function HotelsCityResultsView({
                           setLastMinuteOnly(false);
                           setPage(1);
                         }}
-                        className="inline-flex rounded-lg border border-[#d5e0dc] bg-white px-4 py-2.5 text-sm font-semibold text-[#0f766e] hover:border-[#0f766e]/40"
+                        className="inline-flex rounded-lg border border-[#d5e0dc] bg-white px-4 py-2.5 text-sm font-semibold text-[#0745d9] hover:border-[#0745d9]/40"
                       >
                         Reset filters
                       </button>
@@ -475,7 +475,7 @@ export function HotelsCityResultsView({
                             type="button"
                             disabled={safePage <= 1}
                             onClick={() => goToPage(safePage - 1)}
-                            className="inline-flex h-9 items-center gap-1 rounded-md border border-[#d5e0dc] bg-white px-3 text-xs font-semibold text-[#0c1210] transition hover:border-[#0f766e]/40 disabled:cursor-not-allowed disabled:opacity-50"
+                            className="inline-flex h-9 items-center gap-1 rounded-md border border-[#d5e0dc] bg-white px-3 text-xs font-semibold text-[#0c1210] transition hover:border-[#0745d9]/40 disabled:cursor-not-allowed disabled:opacity-50"
                           >
                             <ChevronLeft className="h-4 w-4" aria-hidden />
                             Prev
@@ -492,8 +492,8 @@ export function HotelsCityResultsView({
                                 className={cn(
                                   "flex h-9 min-w-9 items-center justify-center rounded-md border text-xs font-semibold transition",
                                   n === safePage
-                                    ? "border-[#0f766e] bg-[#0f766e] text-white shadow-sm"
-                                    : "border-[#d5e0dc] bg-white text-[#5a6560] hover:border-[#0f766e]/40 hover:text-[#0f766e]",
+                                    ? "border-[#0745d9] bg-[#0745d9] text-white shadow-sm"
+                                    : "border-[#d5e0dc] bg-white text-[#5a6560] hover:border-[#0745d9]/40 hover:text-[#0745d9]",
                                 )}
                                 aria-label={`Page ${n}`}
                                 aria-current={
@@ -508,7 +508,7 @@ export function HotelsCityResultsView({
                             type="button"
                             disabled={safePage >= totalPages}
                             onClick={() => goToPage(safePage + 1)}
-                            className="inline-flex h-9 items-center gap-1 rounded-md border border-[#d5e0dc] bg-white px-3 text-xs font-semibold text-[#0c1210] transition hover:border-[#0f766e]/40 disabled:cursor-not-allowed disabled:opacity-50"
+                            className="inline-flex h-9 items-center gap-1 rounded-md border border-[#d5e0dc] bg-white px-3 text-xs font-semibold text-[#0c1210] transition hover:border-[#0745d9]/40 disabled:cursor-not-allowed disabled:opacity-50"
                           >
                             Next
                             <ChevronRight className="h-4 w-4" aria-hidden />
@@ -526,7 +526,7 @@ export function HotelsCityResultsView({
         <button
           type="button"
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-          className="fixed bottom-6 right-4 z-40 flex h-11 w-11 items-center justify-center rounded-full bg-[#0f766e] text-white shadow-lg transition hover:bg-[#115e59] sm:right-6"
+          className="fixed bottom-6 right-4 z-40 flex h-11 w-11 items-center justify-center rounded-full bg-[#0745d9] text-white shadow-lg transition hover:bg-[#0636b0] sm:right-6"
           aria-label="Scroll to top"
         >
           ↑

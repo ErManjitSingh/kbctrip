@@ -157,15 +157,15 @@ function WaitingState({ request, now }: { request: CabTripRequest; now: Date }) 
 
   return (
     <div className="space-y-4 sm:space-y-5">
-      <div className="overflow-hidden rounded-2xl border border-teal-100 bg-white shadow-[0_18px_40px_-28px_rgba(239,102,20,0.35)]">
+      <div className="overflow-hidden rounded-2xl border border-[#dbe6ff] bg-white shadow-[0_18px_40px_-28px_rgba(239,102,20,0.35)]">
         <div className="relative bg-[linear-gradient(145deg,#fff4eb_0%,#ffffff_42%,#f6fbf9_100%)] px-4 pb-5 pt-5 text-center sm:px-8 sm:pb-7 sm:pt-7">
-          <div className="pointer-events-none absolute -right-10 -top-10 h-36 w-36 rounded-full bg-teal-200/30 blur-2xl" />
-          <div className="pointer-events-none absolute -left-8 bottom-0 h-28 w-28 rounded-full bg-emerald-200/25 blur-2xl" />
+          <div className="pointer-events-none absolute -right-10 -top-10 h-36 w-36 rounded-full bg-[#b8cbf7]/30 blur-2xl" />
+          <div className="pointer-events-none absolute -left-8 bottom-0 h-28 w-28 rounded-full bg-[#b8cbf7]/25 blur-2xl" />
 
-          <span className="relative mx-auto grid h-12 w-12 place-items-center rounded-full bg-white text-[#0f766e] shadow-[0_10px_24px_-12px_rgba(239,102,20,0.8)] ring-4 ring-teal-50 sm:h-14 sm:w-14">
+          <span className="relative mx-auto grid h-12 w-12 place-items-center rounded-full bg-white text-[#0745d9] shadow-[0_10px_24px_-12px_rgba(239,102,20,0.8)] ring-4 ring-[#eef3ff] sm:h-14 sm:w-14">
             <BellRing className="h-6 w-6 sm:h-7 sm:w-7" />
           </span>
-          <p className="relative mt-3 text-[10px] font-extrabold uppercase tracking-[0.16em] text-[#0f766e] sm:mt-4">
+          <p className="relative mt-3 text-[10px] font-extrabold uppercase tracking-[0.16em] text-[#0745d9] sm:mt-4">
             You’re all set
           </p>
           <h2 className="relative mt-1.5 text-xl font-black tracking-tight text-[#292229] sm:text-2xl">
@@ -176,18 +176,18 @@ function WaitingState({ request, now }: { request: CabTripRequest; now: Date }) 
           </p>
 
           {/* Partner broadcast card */}
-          <div className="relative mx-auto mt-5 max-w-md overflow-hidden rounded-[22px] border border-teal-100 bg-white text-left shadow-[0_16px_36px_-22px_rgba(64,34,19,0.4)]">
+          <div className="relative mx-auto mt-5 max-w-md overflow-hidden rounded-[22px] border border-[#dbe6ff] bg-white text-left shadow-[0_16px_36px_-22px_rgba(64,34,19,0.4)]">
             <div className="relative overflow-hidden bg-[linear-gradient(120deg,#2b2521_0%,#403842_55%,#5a4030_100%)] px-4 pb-8 pt-4">
               <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_85%_20%,rgba(239,102,20,0.35),transparent_42%)]" />
               <div className="relative flex items-center justify-between gap-2">
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-[0.14em] text-teal-200 ring-1 ring-white/15">
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-[0.14em] text-[#b8cbf7] ring-1 ring-white/15">
                   <span className="relative flex h-2 w-2">
-                    <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-70" />
-                    <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
+                    <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#3d6be8] opacity-70" />
+                    <span className="relative inline-flex h-2 w-2 rounded-full bg-[#3d6be8]" />
                   </span>
                   Live broadcast
                 </span>
-                <span className="inline-flex items-center gap-1 rounded-full bg-emerald-400/15 px-2 py-1 text-[10px] font-bold text-emerald-300 ring-1 ring-emerald-300/20">
+                <span className="inline-flex items-center gap-1 rounded-full bg-[#3d6be8]/15 px-2 py-1 text-[10px] font-bold text-[#8fadf0] ring-1 ring-[#8fadf0]/20">
                   <CheckCircle2 className="h-3 w-3" /> Sent
                 </span>
               </div>
@@ -196,7 +196,7 @@ function WaitingState({ request, now }: { request: CabTripRequest; now: Date }) 
                 <span className="block text-[13px] font-semibold text-white/70">who operate on this route</span>
               </p>
               <div className="relative mt-3 flex items-end justify-between gap-2">
-                <p className="inline-flex max-w-[70%] min-w-0 items-center gap-1.5 rounded-full bg-white/10 px-2.5 py-1 text-[11px] font-semibold text-teal-50 ring-1 ring-white/10">
+                <p className="inline-flex max-w-[70%] min-w-0 items-center gap-1.5 rounded-full bg-white/10 px-2.5 py-1 text-[11px] font-semibold text-[#eef3ff] ring-1 ring-white/10">
                   <MapPin className="h-3 w-3 shrink-0 text-[#ffb070]" />
                   <span className="truncate">{routeLabel}</span>
                 </p>
@@ -215,7 +215,7 @@ function WaitingState({ request, now }: { request: CabTripRequest; now: Date }) 
                       <Image src={src} alt="" width={40} height={28} className="h-6 w-auto object-contain" unoptimized />
                     </span>
                   ))}
-                  <span className="relative z-0 grid h-10 w-10 place-items-center rounded-full border-2 border-[#403842] bg-[#0f766e] text-[10px] font-black text-white shadow-md">
+                  <span className="relative z-0 grid h-10 w-10 place-items-center rounded-full border-2 border-[#403842] bg-[#0745d9] text-[10px] font-black text-white shadow-md">
                     +100
                   </span>
                 </div>
@@ -224,7 +224,7 @@ function WaitingState({ request, now }: { request: CabTripRequest; now: Date }) 
 
             <div className="relative -mt-4 rounded-t-[18px] bg-white px-4 pb-3.5 pt-3.5">
               <div className="flex items-start gap-3">
-                <span className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-teal-50 text-[#0f766e]">
+                <span className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-[#eef3ff] text-[#0745d9]">
                   <UserRoundCheck className="h-[18px] w-[18px]" />
                 </span>
                 <div className="min-w-0 flex-1">
@@ -240,21 +240,21 @@ function WaitingState({ request, now }: { request: CabTripRequest; now: Date }) 
                 <p className="text-[11px] font-medium text-[#8b828a]">
                   Request <strong className="text-[#514953]">{request.request_number}</strong>
                 </p>
-                <p className="text-[12px] font-black tracking-tight text-[#0f766e]">
+                <p className="text-[12px] font-black tracking-tight text-[#0745d9]">
                   Happy booking!
                 </p>
               </div>
             </div>
           </div>
 
-          <div className="relative mx-auto mt-4 max-w-md rounded-2xl border border-emerald-100 bg-emerald-50/70 px-3.5 py-3 text-left sm:px-4">
-            <p className="flex items-start gap-2.5 text-[12px] font-semibold leading-5 text-emerald-900 sm:text-sm">
-              <span className="mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-full bg-white text-emerald-600 shadow-sm">
+          <div className="relative mx-auto mt-4 max-w-md rounded-2xl border border-[#dbe6ff] bg-[#eef3ff]/70 px-3.5 py-3 text-left sm:px-4">
+            <p className="flex items-start gap-2.5 text-[12px] font-semibold leading-5 text-[#052a8a] sm:text-sm">
+              <span className="mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-full bg-white text-[#0745d9] shadow-sm">
                 <BellRing className="h-3.5 w-3.5" />
               </span>
               <span>
                 Notification on when a quote lands
-                <small className="mt-0.5 block font-medium text-emerald-800/80">
+                <small className="mt-0.5 block font-medium text-[#0636b0]/80">
                   WhatsApp / SMS / in-app — then open My quotes to compare and book.
                 </small>
               </span>
@@ -262,12 +262,12 @@ function WaitingState({ request, now }: { request: CabTripRequest; now: Date }) 
           </div>
 
           <div className="relative mx-auto mt-3.5 flex max-w-lg flex-wrap items-center justify-center gap-2 text-[11px] font-semibold sm:mt-4 sm:text-xs">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-[#514953] shadow-sm ring-1 ring-teal-100">
-              <Timer className="h-3.5 w-3.5 text-[#0f766e]" />
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-[#514953] shadow-sm ring-1 ring-[#dbe6ff]">
+              <Timer className="h-3.5 w-3.5 text-[#0745d9]" />
               Usually 1–30 min for first quote
             </span>
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-[#514953] shadow-sm ring-1 ring-teal-100">
-              <Clock3 className="h-3.5 w-3.5 text-[#0f766e]" />
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-[#514953] shadow-sm ring-1 ring-[#dbe6ff]">
+              <Clock3 className="h-3.5 w-3.5 text-[#0745d9]" />
               {deadlineCopy(request.quote_deadline_at, now)}
             </span>
           </div>
@@ -275,7 +275,7 @@ function WaitingState({ request, now }: { request: CabTripRequest; now: Date }) 
           <div className="relative mx-auto mt-4 grid max-w-md gap-2 sm:grid-cols-2">
             <Link
               href="/account?tab=quotes"
-              className="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl bg-[#0f766e] px-4 text-sm font-extrabold text-white shadow-[0_12px_22px_-14px_rgba(239,102,20,0.85)]"
+              className="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl bg-[#0745d9] px-4 text-sm font-extrabold text-white shadow-[0_12px_22px_-14px_rgba(239,102,20,0.85)]"
             >
               Done for now · My quotes
             </Link>
@@ -300,7 +300,7 @@ function WaitingState({ request, now }: { request: CabTripRequest; now: Date }) 
           { icon: ShieldCheck, title: "Nothing booked yet", text: "You only pay after you choose a quote." },
         ].map(({ icon: Icon, title, text }) => (
           <article key={title} className="flex gap-3 rounded-2xl border border-[#eee9e5] bg-white px-3.5 py-3 text-left">
-            <span className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-teal-50 text-[#0f766e]">
+            <span className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-[#eef3ff] text-[#0745d9]">
               <Icon className="h-4 w-4" />
             </span>
             <div>
@@ -315,9 +315,9 @@ function WaitingState({ request, now }: { request: CabTripRequest; now: Date }) 
         {steps.map((step, index) => (
           <article
             key={step.title}
-            className={`rounded-2xl border p-4 ${step.active ? "border-teal-200 bg-teal-50/40" : "border-[#eee9e5] bg-white"}`}
+            className={`rounded-2xl border p-4 ${step.active ? "border-[#b8cbf7] bg-[#eef3ff]/40" : "border-[#eee9e5] bg-white"}`}
           >
-            <span className={`inline-flex h-8 w-8 items-center justify-center rounded-full text-xs font-black ${step.done ? "bg-emerald-500 text-white" : step.active ? "bg-[#0f766e] text-white" : "bg-slate-100 text-slate-500"}`}>
+            <span className={`inline-flex h-8 w-8 items-center justify-center rounded-full text-xs font-black ${step.done ? "bg-[#0745d9] text-white" : step.active ? "bg-[#0745d9] text-white" : "bg-slate-100 text-slate-500"}`}>
               {step.done ? "✓" : index + 1}
             </span>
             <h3 className="mt-3 text-sm font-extrabold text-[#292229]">{step.title}</h3>
@@ -329,7 +329,7 @@ function WaitingState({ request, now }: { request: CabTripRequest; now: Date }) 
       <div className="hidden gap-4 md:grid md:grid-cols-2">
         <section className="rounded-2xl border border-[#eee9e5] bg-white p-5">
           <h3 className="flex items-center gap-2 text-sm font-extrabold">
-            <BadgeCheck className="h-4 w-4 text-[#0f766e]" />
+            <BadgeCheck className="h-4 w-4 text-[#0745d9]" />
             What each quote will usually include
           </h3>
           <ul className="mt-3 space-y-2.5 text-sm text-[#5f565e]">
@@ -341,7 +341,7 @@ function WaitingState({ request, now }: { request: CabTripRequest; now: Date }) 
               "Quote validity window so you know when to decide",
             ].map((item) => (
               <li key={item} className="flex gap-2">
-                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0745d9]" />
                 <span>{item}</span>
               </li>
             ))}
@@ -350,7 +350,7 @@ function WaitingState({ request, now }: { request: CabTripRequest; now: Date }) 
 
         <section className="rounded-2xl border border-[#eee9e5] bg-white p-5">
           <h3 className="flex items-center gap-2 text-sm font-extrabold">
-            <HelpCircle className="h-4 w-4 text-[#0f766e]" />
+            <HelpCircle className="h-4 w-4 text-[#0745d9]" />
             While you wait
           </h3>
           <ul className="mt-3 space-y-2.5 text-sm text-[#5f565e]">
@@ -361,7 +361,7 @@ function WaitingState({ request, now }: { request: CabTripRequest; now: Date }) 
               "Resume anytime from My quotes if you leave this page.",
             ].map((item) => (
               <li key={item} className="flex gap-2">
-                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#0f766e]" />
+                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#0745d9]" />
                 <span>{item}</span>
               </li>
             ))}
@@ -398,11 +398,11 @@ function QuoteCard({
       onClick={() => onHighlight?.(quote.id)}
       className={`overflow-hidden rounded-2xl border bg-white shadow-sm ${
         quote.status === "accepted"
-          ? "border-emerald-300 bg-emerald-50/20"
+          ? "border-[#8fadf0] bg-[#eef3ff]/20"
           : isHighlighted
-            ? "border-[#0f766e] ring-2 ring-teal-100"
+            ? "border-[#0745d9] ring-2 ring-[#dbe6ff]"
           : isBestPrice
-            ? "border-teal-200 ring-1 ring-teal-100"
+            ? "border-[#b8cbf7] ring-1 ring-[#dbe6ff]"
             : "border-[#ece8e5]"
       }`}
     >
@@ -415,10 +415,10 @@ function QuoteCard({
             <div className="flex flex-wrap items-center gap-2">
               <h3 className="text-base font-black text-[#292229]">{partnerLabel}</h3>
               {isBestPrice && quote.status !== "accepted" && (
-                <span className="rounded-md bg-emerald-100 px-2 py-0.5 text-[10px] font-bold text-emerald-700">Best price</span>
+                <span className="rounded-md bg-[#dbe6ff] px-2 py-0.5 text-[10px] font-bold text-[#0745d9]">Best price</span>
               )}
               {quote.status === "accepted" && (
-                <span className="inline-flex items-center gap-1 rounded-md bg-emerald-600 px-2 py-0.5 text-[10px] font-bold text-white">
+                <span className="inline-flex items-center gap-1 rounded-md bg-[#0745d9] px-2 py-0.5 text-[10px] font-bold text-white">
                   <CheckCircle2 className="h-3 w-3" /> Selected
                 </span>
               )}
@@ -427,7 +427,7 @@ function QuoteCard({
               <p className="mt-0.5 text-xs text-[#746a73]">Contact: {quote.partner_name}</p>
             )}
             <p className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-[#706771]">
-              <span className="inline-flex items-center gap-1 font-semibold text-emerald-700">
+              <span className="inline-flex items-center gap-1 font-semibold text-[#0745d9]">
                 <ShieldCheck className="h-3.5 w-3.5" /> Verified partner
               </span>
               <span>Quote {quote.quote_number}</span>
@@ -435,7 +435,7 @@ function QuoteCard({
             </p>
             {quote.partner_message && (
               <p className="mt-3 rounded-xl bg-[#f3f7f5] px-3 py-2 text-xs leading-5 text-[#5f565e]">
-                <MessageCircle className="mr-1 inline h-3.5 w-3.5 text-[#0f766e]" />
+                <MessageCircle className="mr-1 inline h-3.5 w-3.5 text-[#0745d9]" />
                 “{quote.partner_message}”
               </p>
             )}
@@ -452,7 +452,7 @@ function QuoteCard({
                 <IndianRupee className="h-6 w-6" />
                 {money(promoPricing.finalAmount, quote.currency).replace(/^₹\s?/, "")}
               </p>
-              <p className="mt-1 text-[11px] font-bold text-emerald-700">KBCCABS10 · 10% off</p>
+              <p className="mt-1 text-[11px] font-bold text-[#0745d9]">KBCCABS10 · 10% off</p>
             </div>
           ) : (
             <p className="flex items-center gap-1 text-3xl font-black tracking-tight text-[#292229] sm:justify-end">
@@ -466,7 +466,7 @@ function QuoteCard({
             {quote.status === "accepted" ? (
               <Link
                 href={`/cabs/quotes/book?request=${request.id}&quote=${quote.id}`}
-                className="inline-flex w-full items-center justify-center rounded-xl bg-emerald-600 px-4 py-2.5 text-xs font-extrabold text-white shadow-sm transition hover:bg-emerald-700 sm:w-auto"
+                className="inline-flex w-full items-center justify-center rounded-xl bg-[#0745d9] px-4 py-2.5 text-xs font-extrabold text-white shadow-sm transition hover:bg-[#0745d9] sm:w-auto"
               >
                 Continue to booking →
               </Link>
@@ -475,7 +475,7 @@ function QuoteCard({
                 type="button"
                 disabled={Boolean(accepting) || request.status === "accepted"}
                 onClick={() => onSelect(quote.id)}
-                className="w-full rounded-xl bg-[#0f766e] px-4 py-2.5 text-xs font-extrabold text-white shadow-[0_10px_18px_-12px_rgba(239,102,20,0.8)] transition hover:bg-[#115e59] disabled:opacity-60 sm:w-auto"
+                className="w-full rounded-xl bg-[#0745d9] px-4 py-2.5 text-xs font-extrabold text-white shadow-[0_10px_18px_-12px_rgba(239,102,20,0.8)] transition hover:bg-[#0636b0] disabled:opacity-60 sm:w-auto"
               >
                 {accepting === quote.id ? "Selecting…" : "Select this quote"}
               </button>
@@ -490,13 +490,13 @@ function QuoteCard({
             <span className="min-w-0 truncate">
               {quote.inclusions.length ? `Includes: ${quote.inclusions.slice(0, 2).join(" · ")}${quote.inclusions.length > 2 ? ` +${quote.inclusions.length - 2}` : ""}` : "View fare details"}
             </span>
-            <ChevronDown className="h-4 w-4 shrink-0 text-[#0f766e] transition group-open:rotate-180" />
+            <ChevronDown className="h-4 w-4 shrink-0 text-[#0745d9] transition group-open:rotate-180" />
           </summary>
           <div className="mt-3 space-y-3 border-t border-[#f0eeec] pt-3">
             <QuoteFareBreakdown quote={quote} />
             {quote.inclusions.length > 0 && (
               <div className="flex flex-wrap gap-1.5">
-                {quote.inclusions.map((item) => <span key={item} className="rounded-full bg-emerald-50 px-2 py-1 text-[10px] font-semibold text-emerald-700">{item}</span>)}
+                {quote.inclusions.map((item) => <span key={item} className="rounded-full bg-[#eef3ff] px-2 py-1 text-[10px] font-semibold text-[#0745d9]">{item}</span>)}
               </div>
             )}
             {quote.exclusions.length > 0 && (
@@ -515,7 +515,7 @@ function QuoteCard({
             <ul className="mt-2 space-y-1.5 text-xs text-[#5f565e]">
               {quote.inclusions.map((item) => (
                 <li key={item} className="flex gap-1.5">
-                  <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-600" />
+                  <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0745d9]" />
                   {item}
                 </li>
               ))}
@@ -699,13 +699,13 @@ export default function CabQuotesPage() {
     return (
       <main className="min-h-screen bg-[#f3f7f5]">
         <div className="grid place-items-center p-5 pt-10">
-          <section className="max-w-md rounded-3xl border border-teal-100 bg-white p-7 text-center shadow-xl shadow-teal-100/30">
+          <section className="max-w-md rounded-3xl border border-[#dbe6ff] bg-white p-7 text-center shadow-xl shadow-[#dbe6ff]/30">
             <h1 className="text-2xl font-black">Sign in to view your quotes</h1>
             <p className="mt-2 text-sm text-slate-600">Quotes are only visible to the traveller who posted this request. Your link is saved.</p>
             <button
               type="button"
               onClick={() => setAuthModalOpen(true)}
-              className="mt-5 inline-flex rounded-xl bg-[#0f766e] px-4 py-3 text-sm font-bold text-white"
+              className="mt-5 inline-flex rounded-xl bg-[#0745d9] px-4 py-3 text-sm font-bold text-white"
             >
               Sign in
             </button>
@@ -734,7 +734,7 @@ export default function CabQuotesPage() {
         <div className="mx-auto max-w-3xl px-4 pt-8">
           <QuoteFunnelProgress current="quotes" className="mb-5" />
           <div className="overflow-hidden rounded-2xl border border-[var(--kbc-line,#d7e2de)] bg-white p-8 text-center shadow-sm">
-            <span className="mx-auto grid h-12 w-12 place-items-center rounded-full bg-[var(--kbc-teal-soft,#ecf7f5)] text-[var(--kbc-teal,#0f766e)]">
+            <span className="mx-auto grid h-12 w-12 place-items-center rounded-full bg-[var(--kbc-teal-soft,#ecf7f5)] text-[var(--kbc-teal,#0745d9)]">
               <Clock3 className="h-5 w-5 animate-spin" />
             </span>
             <p className="mt-3 text-sm font-semibold">Loading partner quotes…</p>
@@ -769,13 +769,13 @@ export default function CabQuotesPage() {
           <div className="flex items-center gap-1.5 sm:gap-2">
             <Link
               href="/account?tab=quotes"
-              className="inline-flex items-center gap-2 rounded-lg border border-[#eee9e5] px-2.5 py-1.5 text-[12px] font-bold text-[#514953] hover:border-teal-200 hover:text-[#0f766e] sm:px-3 sm:py-2 sm:text-sm"
+              className="inline-flex items-center gap-2 rounded-lg border border-[#eee9e5] px-2.5 py-1.5 text-[12px] font-bold text-[#514953] hover:border-[#b8cbf7] hover:text-[#0745d9] sm:px-3 sm:py-2 sm:text-sm"
             >
               My quotes
             </Link>
             <Link
               href="/cabs"
-              className="inline-flex items-center gap-1.5 rounded-lg border border-teal-200 px-2.5 py-1.5 text-[12px] font-bold text-[#0f766e] sm:gap-2 sm:px-3 sm:py-2 sm:text-sm"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-[#b8cbf7] px-2.5 py-1.5 text-[12px] font-bold text-[#0745d9] sm:gap-2 sm:px-3 sm:py-2 sm:text-sm"
             >
               <FilePenLine className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
               <span className="sm:hidden">New trip</span>
@@ -789,7 +789,7 @@ export default function CabQuotesPage() {
       </div>
 
       <div className="mx-auto max-w-[1440px] px-4 py-3 sm:px-7 sm:py-7">
-        <p className="mb-3 text-[10px] font-extrabold uppercase tracking-[0.14em] text-[#0f766e] lg:hidden">
+        <p className="mb-3 text-[10px] font-extrabold uppercase tracking-[0.14em] text-[#0745d9] lg:hidden">
           Step 2 of 4 · Quotes
         </p>
         <section className="hidden overflow-hidden rounded-2xl border border-[#eee9e5] bg-white shadow-sm lg:block">
@@ -809,29 +809,29 @@ export default function CabQuotesPage() {
                       <span
                         aria-hidden
                         className={`absolute left-[-50%] right-1/2 top-[18px] h-0.5 ${
-                          done || active ? "bg-[#0f766e]/45" : "bg-slate-200"
+                          done || active ? "bg-[#0745d9]/45" : "bg-slate-200"
                         }`}
                       />
                     )}
                     <span
                       className={`relative z-10 mx-auto grid h-9 w-9 place-items-center rounded-full border-2 text-sm font-bold ${
                         done
-                          ? "border-emerald-500 bg-emerald-500 text-white"
+                          ? "border-[#0745d9] bg-[#0745d9] text-white"
                           : active
-                            ? "border-[#0f766e] bg-white text-[#0f766e]"
+                            ? "border-[#0745d9] bg-white text-[#0745d9]"
                             : "border-slate-300 bg-white text-slate-400"
                       }`}
                     >
                       {index + 1}
                     </span>
-                    <strong className={`mt-2 block ${active ? "text-[#0f766e]" : ""}`}>{label}</strong>
+                    <strong className={`mt-2 block ${active ? "text-[#0745d9]" : ""}`}>{label}</strong>
                   </li>
                 );
               })}
             </ol>
             <div className="relative min-h-24 overflow-hidden rounded-xl bg-[linear-gradient(115deg,#fff7ef,#fffdfa_58%,#f4f8f7)] p-4">
               <p className="relative z-10 flex items-center gap-2 text-sm font-extrabold">
-                <BellRing className="h-4 w-4 text-[#0f766e]" />
+                <BellRing className="h-4 w-4 text-[#0745d9]" />
                 {request.status === "accepted"
                   ? "Your cab is selected!"
                   : quotes.length
@@ -865,17 +865,17 @@ export default function CabQuotesPage() {
                 {dateOnly(request.pickup_at)} · {timeOnly(request.pickup_at)} · {request.passengers} pax
               </p>
             </div>
-            <span className="shrink-0 rounded-full bg-teal-50 px-2.5 py-1 text-[10px] font-bold text-[#115e59]">
+            <span className="shrink-0 rounded-full bg-[#eef3ff] px-2.5 py-1 text-[10px] font-bold text-[#0636b0]">
               {STATUS_LABEL[request.status]}
             </span>
           </div>
           <div className="mt-2.5 flex flex-wrap items-center gap-2 text-[11px] font-semibold text-[#514953]">
-            <span className="inline-flex items-center gap-1 rounded-full bg-[#fff7ef] px-2.5 py-1 text-[#115e59]">
+            <span className="inline-flex items-center gap-1 rounded-full bg-[#fff7ef] px-2.5 py-1 text-[#0636b0]">
               <Timer className="h-3 w-3" />
               {deadlineCopy(request.quote_deadline_at, now)}
             </span>
             <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-2.5 py-1">
-              <BellRing className="h-3 w-3 text-[#0f766e]" />
+              <BellRing className="h-3 w-3 text-[#0745d9]" />
               {quotes.length
                 ? `${quotes.length} quote${quotes.length === 1 ? "" : "s"}`
                 : "We’ll notify you"}
@@ -895,14 +895,14 @@ export default function CabQuotesPage() {
                   <h2 className="text-sm font-extrabold sm:text-base">Your trip summary</h2>
                   <p className="mt-0.5 text-[11px] text-[#746a73] sm:mt-1 sm:text-xs">{routeLabel}</p>
                 </div>
-                <span className="hidden rounded-full bg-teal-50 px-2.5 py-1 text-[10px] font-bold text-[#115e59] lg:inline-flex">
+                <span className="hidden rounded-full bg-[#eef3ff] px-2.5 py-1 text-[10px] font-bold text-[#0636b0] lg:inline-flex">
                   {STATUS_LABEL[request.status]}
                 </span>
               </div>
 
               <div className={summaryOpen || editing ? "block" : "hidden lg:block"}>
               <div className="relative mt-4 space-y-5 border-l border-[#e6e4e2] pl-5 sm:mt-5">
-                <span className="absolute -left-[5px] top-1 h-2.5 w-2.5 rounded-full bg-emerald-500" />
+                <span className="absolute -left-[5px] top-1 h-2.5 w-2.5 rounded-full bg-[#0745d9]" />
                 <span className="absolute -left-[5px] top-[92px] h-2.5 w-2.5 rounded-full bg-red-500" />
                 <div>
                   <span className="text-xs font-semibold text-[#8b828a]">PICKUP</span>
@@ -1023,7 +1023,7 @@ export default function CabQuotesPage() {
                       max={50}
                       value={editPassengers}
                       onChange={(e) => setEditPassengers(Math.max(1, Math.min(50, Number(e.target.value) || 1)))}
-                      className="mt-1 h-10 w-full rounded-lg border border-[#ddd5d1] px-3 text-sm font-semibold outline-none focus:border-[#0f766e]"
+                      className="mt-1 h-10 w-full rounded-lg border border-[#ddd5d1] px-3 text-sm font-semibold outline-none focus:border-[#0745d9]"
                     />
                   </label>
                   <label className="block text-xs font-bold text-[#403842]">
@@ -1032,7 +1032,7 @@ export default function CabQuotesPage() {
                       type="datetime-local"
                       value={editPickupAt}
                       onChange={(e) => setEditPickupAt(e.target.value)}
-                      className="mt-1 h-10 w-full rounded-lg border border-[#ddd5d1] px-3 text-sm font-semibold outline-none focus:border-[#0f766e]"
+                      className="mt-1 h-10 w-full rounded-lg border border-[#ddd5d1] px-3 text-sm font-semibold outline-none focus:border-[#0745d9]"
                     />
                   </label>
                   {request.trip_type === "round_trip" && (
@@ -1042,7 +1042,7 @@ export default function CabQuotesPage() {
                         type="datetime-local"
                         value={editReturnAt}
                         onChange={(e) => setEditReturnAt(e.target.value)}
-                        className="mt-1 h-10 w-full rounded-lg border border-[#ddd5d1] px-3 text-sm font-semibold outline-none focus:border-[#0f766e]"
+                        className="mt-1 h-10 w-full rounded-lg border border-[#ddd5d1] px-3 text-sm font-semibold outline-none focus:border-[#0745d9]"
                       />
                     </label>
                   )}
@@ -1062,7 +1062,7 @@ export default function CabQuotesPage() {
                             }
                             className={`rounded-full border px-2.5 py-1 text-[11px] font-bold ${
                               selected
-                                ? "border-[#0f766e] bg-teal-50 text-[#115e59]"
+                                ? "border-[#0745d9] bg-[#eef3ff] text-[#0636b0]"
                                 : "border-[#e4dbd5] bg-white text-[#514953]"
                             }`}
                           >
@@ -1078,7 +1078,7 @@ export default function CabQuotesPage() {
                       value={editRequirements}
                       onChange={(e) => setEditRequirements(e.target.value)}
                       rows={2}
-                      className="mt-1 w-full resize-y rounded-lg border border-[#ddd5d1] px-3 py-2 text-sm outline-none focus:border-[#0f766e]"
+                      className="mt-1 w-full resize-y rounded-lg border border-[#ddd5d1] px-3 py-2 text-sm outline-none focus:border-[#0745d9]"
                       placeholder="Child seat, luggage, accessibility…"
                     />
                   </label>
@@ -1087,7 +1087,7 @@ export default function CabQuotesPage() {
                       type="button"
                       disabled={saving}
                       onClick={() => void saveEdit()}
-                      className="inline-flex min-h-9 flex-1 items-center justify-center rounded-lg bg-[#0f766e] text-xs font-bold text-white disabled:opacity-60"
+                      className="inline-flex min-h-9 flex-1 items-center justify-center rounded-lg bg-[#0745d9] text-xs font-bold text-white disabled:opacity-60"
                     >
                       {saving ? "Saving…" : "Save changes"}
                     </button>
@@ -1111,7 +1111,7 @@ export default function CabQuotesPage() {
                       setSummaryOpen(true);
                       startEdit();
                     }}
-                    className="inline-flex min-h-9 flex-1 items-center justify-center gap-1.5 rounded-lg border border-teal-200 bg-[#f3f7f5] text-xs font-bold text-[#115e59]"
+                    className="inline-flex min-h-9 flex-1 items-center justify-center gap-1.5 rounded-lg border border-[#b8cbf7] bg-[#f3f7f5] text-xs font-bold text-[#0636b0]"
                   >
                     <FilePenLine className="h-3.5 w-3.5" /> Edit
                   </button>
@@ -1135,13 +1135,13 @@ export default function CabQuotesPage() {
 
             <section className="hidden rounded-2xl border border-[#eee9e5] bg-white p-4 shadow-sm lg:block">
               <h2 className="flex items-center gap-2 text-sm font-extrabold">
-                <HelpCircle className="h-4 w-4 text-[#0f766e]" /> Need help?
+                <HelpCircle className="h-4 w-4 text-[#0745d9]" /> Need help?
               </h2>
               <p className="mt-1 text-xs leading-5 text-[#746a73]">Our travel team can help if partners are slow to respond.</p>
               <div className="mt-3 grid gap-2">
                 <a
                   href="tel:+919999999999"
-                  className="inline-flex min-h-9 items-center justify-center gap-1.5 rounded-lg bg-[#0f766e] text-xs font-bold text-white"
+                  className="inline-flex min-h-9 items-center justify-center gap-1.5 rounded-lg bg-[#0745d9] text-xs font-bold text-white"
                 >
                   <Phone className="h-3.5 w-3.5" /> Call support
                 </a>
@@ -1152,13 +1152,13 @@ export default function CabQuotesPage() {
               <h2 className="font-extrabold">Why KBC Cabs</h2>
               <ul className="mt-3 space-y-3 text-[#665c65]">
                 <li className="flex gap-2">
-                  <ShieldCheck className="h-4 w-4 shrink-0 text-[#0f766e]" /> Verified, approved cab partners only
+                  <ShieldCheck className="h-4 w-4 shrink-0 text-[#0745d9]" /> Verified, approved cab partners only
                 </li>
                 <li className="flex gap-2">
-                  <BadgeCheck className="h-4 w-4 shrink-0 text-[#0f766e]" /> Compare multiple quotes before you pay
+                  <BadgeCheck className="h-4 w-4 shrink-0 text-[#0745d9]" /> Compare multiple quotes before you pay
                 </li>
                 <li className="flex gap-2">
-                  <Phone className="h-4 w-4 shrink-0 text-[#0f766e]" /> Support before and during your trip
+                  <Phone className="h-4 w-4 shrink-0 text-[#0745d9]" /> Support before and during your trip
                 </li>
               </ul>
             </section>
@@ -1183,7 +1183,7 @@ export default function CabQuotesPage() {
               )}
             </div>
 
-            <CabPromoCodeField className="mt-4 rounded-xl border border-teal-100 bg-[#f3f7f5] p-3" />
+            <CabPromoCodeField className="mt-4 rounded-xl border border-[#dbe6ff] bg-[#f3f7f5] p-3" />
 
             {quotes.length === 0 ? (
               <div className="mt-4 sm:mt-5">
@@ -1241,7 +1241,7 @@ function StickyQuoteBar({
   const pricing = useCabPromoPricing(quote.total_amount);
 
   return (
-    <div className="fixed inset-x-0 bottom-0 z-40 border-t border-teal-100 bg-white/95 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur md:hidden">
+    <div className="fixed inset-x-0 bottom-0 z-40 border-t border-[#dbe6ff] bg-white/95 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur md:hidden">
       <div className="mb-2 flex items-center justify-between gap-3 text-xs">
         <span className="truncate font-semibold text-[#514953]">
           {quote.business_name || quote.partner_name}
@@ -1253,7 +1253,7 @@ function StickyQuoteBar({
         type="button"
         disabled={Boolean(accepting)}
         onClick={onSelect}
-        className="flex min-h-12 w-full items-center justify-center rounded-xl bg-[#0f766e] text-sm font-extrabold text-white disabled:opacity-60"
+        className="flex min-h-12 w-full items-center justify-center rounded-xl bg-[#0745d9] text-sm font-extrabold text-white disabled:opacity-60"
       >
         {accepting === quote.id ? "Selecting…" : "Select this quote"}
       </button>
@@ -1264,11 +1264,11 @@ function StickyQuoteBar({
 function MissingRequest({ message }: { message?: string }) {
   return (
     <main className="grid min-h-screen place-items-center bg-[#f3f7f5] p-5">
-      <section className="max-w-md rounded-3xl border border-teal-100 bg-white p-7 text-center">
-        <MapPin className="mx-auto h-10 w-10 text-[#0f766e]" />
+      <section className="max-w-md rounded-3xl border border-[#dbe6ff] bg-white p-7 text-center">
+        <MapPin className="mx-auto h-10 w-10 text-[#0745d9]" />
         <h1 className="mt-4 text-2xl font-black">Trip request not found</h1>
         <p className="mt-2 text-sm text-slate-600">{message || "Post a cab request first to receive partner quotes."}</p>
-        <Link href="/cabs" className="mt-5 inline-flex rounded-xl bg-[#0f766e] px-4 py-3 text-sm font-bold text-white">
+        <Link href="/cabs" className="mt-5 inline-flex rounded-xl bg-[#0745d9] px-4 py-3 text-sm font-bold text-white">
           Post a trip request
         </Link>
       </section>

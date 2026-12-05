@@ -945,7 +945,7 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
               <span>Payment</span>
             </div>
             {step === "confirmed" ? (
-              <div className="flex items-center gap-2 text-[13px] font-bold text-[#2E7D32]">
+              <div className="flex items-center gap-2 text-[13px] font-bold text-[#0636b0]">
                 <CircleCheck className="h-6 w-6" strokeWidth={1.75} aria-hidden />
                 <span>Confirmed</span>
               </div>
@@ -958,20 +958,20 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
             <div className="mx-auto max-w-2xl space-y-4">
 
               {/* ── Success hero banner ── */}
-              <div className="overflow-hidden rounded-2xl bg-gradient-to-br from-[#1B5E20] via-[#2E7D32] to-[#388E3C] px-6 py-8 text-center text-white shadow-lg">
+              <div className="overflow-hidden rounded-2xl bg-gradient-to-br from-[#0636b0] via-[#0636b0] to-[#0636b0] px-6 py-8 text-center text-white shadow-lg">
                 <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-white/20 ring-4 ring-white/30">
                   <CircleCheck className="h-9 w-9 text-white" strokeWidth={2} />
                 </div>
                 <h1 className="mt-4 text-2xl font-extrabold tracking-tight">Booking Confirmed!</h1>
-                <p className="mt-1 text-[14px] text-green-100">
+                <p className="mt-1 text-[14px] text-[#dbe6ff]">
                   Your stay at <span className="font-semibold text-white">{hotel.name}</span> is all set.
                 </p>
                 {/* Booking ID pill */}
                 <div className="mx-auto mt-5 inline-flex items-center gap-2 rounded-full bg-white/15 px-5 py-2 ring-1 ring-white/30">
-                  <span className="text-[11px] font-medium text-green-100 uppercase tracking-widest">Booking ID</span>
+                  <span className="text-[11px] font-medium text-[#dbe6ff] uppercase tracking-widest">Booking ID</span>
                   <span className="text-[15px] font-extrabold tracking-wider text-white">{bookingRef}</span>
                 </div>
-                <p className="mt-3 text-[11px] text-green-200">
+                <p className="mt-3 text-[11px] text-[#b8cbf7]">
                   Confirmation details sent to {email}
                 </p>
               </div>
@@ -994,7 +994,7 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                   <div className="min-w-0">
                     <p className="truncate text-[15px] font-extrabold text-[#1a1a1a]">{hotel.name}</p>
                     <p className="mt-0.5 text-[12px] text-[#757575]">{city.name}</p>
-                    <div className="mt-1 inline-flex items-center gap-1 rounded-full bg-[#E8F5E9] px-2 py-0.5 text-[10px] font-bold text-[#2E7D32]">
+                    <div className="mt-1 inline-flex items-center gap-1 rounded-full bg-[#E8F5E9] px-2 py-0.5 text-[10px] font-bold text-[#0636b0]">
                       <CircleCheck className="h-3 w-3" strokeWidth={2.5} />
                       Confirmed
                     </div>
@@ -1058,7 +1058,7 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                           : "Incl. all taxes & fees"}
                     </p>
                   </div>
-                  <p className="text-2xl font-extrabold text-[#0f766e]">
+                  <p className="text-2xl font-extrabold text-[#0745d9]">
                     ₹ {formatInrAmount(confirmedBalanceDue > 0 ? confirmedBalanceDue : confirmedAmountPaid)}
                   </p>
                 </div>
@@ -1066,7 +1066,7 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
 
               {/* ── What to carry info ── */}
               <div className="rounded-2xl border border-[#FFF3E0] bg-[#FFF8F3] px-5 py-4">
-                <p className="text-[12px] font-bold text-[#0d9488] uppercase tracking-wider">What to carry at check-in</p>
+                <p className="text-[12px] font-bold text-[#0745d9] uppercase tracking-wider">What to carry at check-in</p>
                 <ul className="mt-2 space-y-1.5">
                   {[
                     "This booking confirmation (screenshot or printout)",
@@ -1078,7 +1078,7 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                         : "Original credit/debit card used for payment (if requested)",
                   ].map((tip) => (
                     <li key={tip} className="flex items-start gap-2 text-[12px] text-[#616161]">
-                      <span className="mt-0.5 text-[#0f766e]">•</span>
+                      <span className="mt-0.5 text-[#0745d9]">•</span>
                       {tip}
                     </li>
                   ))}
@@ -1089,7 +1089,7 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
               <div className="flex flex-wrap gap-3">
                 <Link
                   href="/hotels"
-                  className="flex-1 rounded-xl bg-[#0f766e] py-3 text-center text-[14px] font-bold text-white shadow-sm transition hover:bg-[#0d9488]"
+                  className="flex-1 rounded-xl bg-[#0745d9] py-3 text-center text-[14px] font-bold text-white shadow-sm transition hover:bg-[#0745d9]"
                 >
                   Book Another Hotel
                 </Link>
@@ -1113,14 +1113,14 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                   <button
                     type="button"
                     onClick={() => void handleRetryBooking()}
-                    className="mt-3 inline-flex items-center gap-2 rounded-full bg-[#0f766e] px-6 py-2.5 text-[13px] font-bold text-white hover:bg-[#0d9488]"
+                    className="mt-3 inline-flex items-center gap-2 rounded-full bg-[#0745d9] px-6 py-2.5 text-[13px] font-bold text-white hover:bg-[#0745d9]"
                   >
                     Retry Booking →
                   </button>
                 </div>
               ) : holdSec != null ? (
                 <div className="mb-4 flex items-center justify-between rounded-xl border border-[#FFE082] bg-gradient-to-r from-[#FFF8E1] to-[#FFF3E0] px-4 py-3">
-                  <div className="text-[13px] text-[#0d9488]">
+                  <div className="text-[13px] text-[#0745d9]">
                     <strong>Payment pending.</strong> Complete payment to confirm your stay at {hotel.name}.
                   </div>
                   <div className={cn(
@@ -1173,7 +1173,7 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                             <h1 className="truncate text-[14px] font-bold text-[#1a1a1a]">{hotel.name}</h1>
                             <p className="mt-0.5 truncate text-[11px] text-[#757575]">{hotel.address ?? `${hotel.area}, ${city.name}`}</p>
                           </div>
-                          <Link href={detailHref} className="shrink-0 text-[10px] font-semibold text-[#0f766e] hover:underline">Change</Link>
+                          <Link href={detailHref} className="shrink-0 text-[10px] font-semibold text-[#0745d9] hover:underline">Change</Link>
                         </div>
                         <span className="mt-1 inline-flex items-center gap-1 text-[10px] text-[#f59e0b]">
                           {Array.from({ length: hotel.stars }).map((_, i) => <Star key={i} className="h-3 w-3 fill-current" aria-hidden />)}
@@ -1203,9 +1203,9 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                       <span className="font-bold text-[#1a1a1a]">{roomType.name}</span>
                       <span className="text-[#c7ccd2]">·</span>
                       <span className="truncate">{mealLabel} · ₹{formatInrAmount(ratePlan.price)}/night</span>
-                      <span className={cn("font-semibold", ratePlan.nonRefundable ? "text-[#c62828]" : "text-[#2E7D32]")}>{ratePlan.nonRefundable ? "Non-refundable" : "Free cancellation"}</span>
+                      <span className={cn("font-semibold", ratePlan.nonRefundable ? "text-[#c62828]" : "text-[#0636b0]")}>{ratePlan.nonRefundable ? "Non-refundable" : "Free cancellation"}</span>
                     </div>
-                    <Link href={changeRoomHref} className="shrink-0 font-semibold text-[#0f766e] hover:underline">Change room</Link>
+                    <Link href={changeRoomHref} className="shrink-0 font-semibold text-[#0745d9] hover:underline">Change room</Link>
                   </div>
                 </section>
 
@@ -1220,7 +1220,7 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                 >
                   <div className="border-b border-[#f0f0f0] bg-[#fafafa] px-5 py-4">
                     <div className="flex items-center gap-2">
-                      <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 border-[#0f766e] text-[11px] font-extrabold text-[#0f766e]">2</div>
+                      <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 border-[#0745d9] text-[11px] font-extrabold text-[#0745d9]">2</div>
                       <div>
                         <p className="text-[14px] font-bold text-[#1a1a1a]">Guest Details</p>
                         <p className="text-[11px] text-[#9E9E9E]">Name must match your government-issued ID</p>
@@ -1246,7 +1246,7 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                         <select
                           value={title}
                           onChange={(e) => setTitle(e.target.value)}
-                          className="h-11 w-full rounded-lg border border-[#e0e0e0] bg-white px-3 text-[13px] text-[#1a1a1a] outline-none transition focus:border-[#0f766e] focus:ring-2 focus:ring-[#0f766e]/10"
+                          className="h-11 w-full rounded-lg border border-[#e0e0e0] bg-white px-3 text-[13px] text-[#1a1a1a] outline-none transition focus:border-[#0745d9] focus:ring-2 focus:ring-[#0745d9]/10"
                         >
                           <option>Mr</option>
                           <option>Ms</option>
@@ -1255,21 +1255,21 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                         </select>
                       </label>
                       <label className="block">
-                        <span className="mb-1.5 block text-[12px] font-semibold text-[#424242]">First Name <span className="text-[#0f766e]">*</span></span>
+                        <span className="mb-1.5 block text-[12px] font-semibold text-[#424242]">First Name <span className="text-[#0745d9]">*</span></span>
                         <input
                           value={firstName}
                           onChange={(e) => setFirstName(e.target.value)}
                           placeholder="As on ID proof"
-                          className={cn("h-11 w-full rounded-lg border px-3 text-[13px] text-[#1a1a1a] outline-none transition placeholder:text-[#bdbdbd] focus:border-[#0f766e] focus:ring-2 focus:ring-[#0f766e]/10", guestValidationAttempted && !firstName.trim() ? "border-[#ef5350] bg-[#fffafb]" : "border-[#e0e0e0]")}
+                          className={cn("h-11 w-full rounded-lg border px-3 text-[13px] text-[#1a1a1a] outline-none transition placeholder:text-[#bdbdbd] focus:border-[#0745d9] focus:ring-2 focus:ring-[#0745d9]/10", guestValidationAttempted && !firstName.trim() ? "border-[#ef5350] bg-[#fffafb]" : "border-[#e0e0e0]")}
                         />
                       </label>
                       <label className="block">
-                        <span className="mb-1.5 block text-[12px] font-semibold text-[#424242]">Last Name <span className="text-[#0f766e]">*</span></span>
+                        <span className="mb-1.5 block text-[12px] font-semibold text-[#424242]">Last Name <span className="text-[#0745d9]">*</span></span>
                         <input
                           value={lastName}
                           onChange={(e) => setLastName(e.target.value)}
                           placeholder="As on ID proof"
-                          className={cn("h-11 w-full rounded-lg border px-3 text-[13px] text-[#1a1a1a] outline-none transition placeholder:text-[#bdbdbd] focus:border-[#0f766e] focus:ring-2 focus:ring-[#0f766e]/10", guestValidationAttempted && !lastName.trim() ? "border-[#ef5350] bg-[#fffafb]" : "border-[#e0e0e0]")}
+                          className={cn("h-11 w-full rounded-lg border px-3 text-[13px] text-[#1a1a1a] outline-none transition placeholder:text-[#bdbdbd] focus:border-[#0745d9] focus:ring-2 focus:ring-[#0745d9]/10", guestValidationAttempted && !lastName.trim() ? "border-[#ef5350] bg-[#fffafb]" : "border-[#e0e0e0]")}
                         />
                       </label>
                     </div>
@@ -1277,20 +1277,20 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                     <p className="mb-3 mt-5 text-[11px] font-bold uppercase tracking-widest text-[#9E9E9E]">Contact Information</p>
                     <div className="grid gap-3 sm:grid-cols-2">
                       <label className="block">
-                        <span className="mb-1.5 block text-[12px] font-semibold text-[#424242]">Email Address <span className="text-[#0f766e]">*</span></span>
+                        <span className="mb-1.5 block text-[12px] font-semibold text-[#424242]">Email Address <span className="text-[#0745d9]">*</span></span>
                         <input
                           type="email"
                           value={email}
                           onChange={(e) => setEmail(e.target.value)}
                           placeholder="e.g. name@email.com"
-                          className={cn("h-11 w-full rounded-lg border px-3 text-[13px] text-[#1a1a1a] outline-none transition placeholder:text-[#bdbdbd] focus:border-[#0f766e] focus:ring-2 focus:ring-[#0f766e]/10", guestValidationAttempted && (!email.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) ? "border-[#ef5350] bg-[#fffafb]" : "border-[#e0e0e0]")}
+                          className={cn("h-11 w-full rounded-lg border px-3 text-[13px] text-[#1a1a1a] outline-none transition placeholder:text-[#bdbdbd] focus:border-[#0745d9] focus:ring-2 focus:ring-[#0745d9]/10", guestValidationAttempted && (!email.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) ? "border-[#ef5350] bg-[#fffafb]" : "border-[#e0e0e0]")}
                         />
                         <p className="mt-1 text-[10px] text-[#9E9E9E]">Booking confirmation sent here</p>
                       </label>
                       <label className="block">
-                        <span className="mb-1.5 block text-[12px] font-semibold text-[#424242]">Mobile Number <span className="text-[#0f766e]">*</span></span>
+                        <span className="mb-1.5 block text-[12px] font-semibold text-[#424242]">Mobile Number <span className="text-[#0745d9]">*</span></span>
                         <div className="flex gap-2">
-                          <select className="h-11 w-[68px] shrink-0 rounded-lg border border-[#e0e0e0] bg-white px-2 text-[13px] text-[#1a1a1a] outline-none transition focus:border-[#0f766e]">
+                          <select className="h-11 w-[68px] shrink-0 rounded-lg border border-[#e0e0e0] bg-white px-2 text-[13px] text-[#1a1a1a] outline-none transition focus:border-[#0745d9]">
                             <option>+91</option>
                           </select>
                           <input
@@ -1298,7 +1298,7 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                             value={mobile}
                             onChange={(e) => setMobile(e.target.value)}
                             placeholder="10-digit mobile"
-                            className={cn("h-11 min-w-0 flex-1 rounded-lg border px-3 text-[13px] text-[#1a1a1a] outline-none transition placeholder:text-[#bdbdbd] focus:border-[#0f766e] focus:ring-2 focus:ring-[#0f766e]/10", guestValidationAttempted && (!mobile.trim() || mobile.trim().length < 10) ? "border-[#ef5350] bg-[#fffafb]" : "border-[#e0e0e0]")}
+                            className={cn("h-11 min-w-0 flex-1 rounded-lg border px-3 text-[13px] text-[#1a1a1a] outline-none transition placeholder:text-[#bdbdbd] focus:border-[#0745d9] focus:ring-2 focus:ring-[#0745d9]/10", guestValidationAttempted && (!mobile.trim() || mobile.trim().length < 10) ? "border-[#ef5350] bg-[#fffafb]" : "border-[#e0e0e0]")}
                           />
                         </div>
                         <p className="mt-1 text-[10px] text-[#9E9E9E]">Used for booking updates</p>
@@ -1343,7 +1343,7 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                   <div className="p-5">
                     <div className="mb-3 flex flex-wrap gap-2">
                       {["High floor room", "Early check-in", "Late check-out", "Non-smoking room", "Extra pillows", "King bed"].map(req => (
-                        <button key={req} type="button" className="rounded-full border border-[#e0e0e0] px-3 py-1 text-[11px] font-medium text-[#616161] transition hover:border-[#0f766e] hover:text-[#0f766e]">
+                        <button key={req} type="button" className="rounded-full border border-[#e0e0e0] px-3 py-1 text-[11px] font-medium text-[#616161] transition hover:border-[#0745d9] hover:text-[#0745d9]">
                           + {req}
                         </button>
                       ))}
@@ -1351,14 +1351,14 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                     <textarea
                       placeholder="Any other requests or preferences for your stay… (e.g. anniversary setup, specific room location)"
                       rows={3}
-                      className="w-full resize-none rounded-lg border border-[#e0e0e0] px-3 py-2.5 text-[13px] text-[#1a1a1a] outline-none transition placeholder:text-[#bdbdbd] focus:border-[#0f766e] focus:ring-2 focus:ring-[#0f766e]/10"
+                      className="w-full resize-none rounded-lg border border-[#e0e0e0] px-3 py-2.5 text-[13px] text-[#1a1a1a] outline-none transition placeholder:text-[#bdbdbd] focus:border-[#0745d9] focus:ring-2 focus:ring-[#0745d9]/10"
                     />
                   </div>
                 </section>
 
                 {/* Terms */}
                 <label ref={agreementRef} className={cn(
-                  "flex cursor-pointer items-start gap-3 rounded-xl border bg-white p-4 shadow-sm transition hover:border-[#0f766e]/30 hover:bg-[#f0fdfa]",
+                  "flex cursor-pointer items-start gap-3 rounded-xl border bg-white p-4 shadow-sm transition hover:border-[#0745d9]/30 hover:bg-[#f0fdfa]",
                   agreementValidationAttempted ? "border-[#ef5350] bg-[#fffafb] shadow-[0_0_0_3px_rgba(239,83,80,0.1)]" : "border-[#e8e8e8]",
                 )}>
                   <input
@@ -1371,13 +1371,13 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                         setFormError(null);
                       }
                     }}
-                    className="mt-0.5 h-4 w-4 shrink-0 accent-[#0f766e]"
+                    className="mt-0.5 h-4 w-4 shrink-0 accent-[#0745d9]"
                   />
                   <span className="text-[12px] leading-relaxed text-[#616161]">
                     I have read and agree to the{" "}
-                    <span className="font-semibold text-[#0f766e]">Cancellation Policy</span>,{" "}
-                    <span className="font-semibold text-[#0f766e]">Hotel Rules</span>, and{" "}
-                    <span className="font-semibold text-[#0f766e]">Terms &amp; Conditions</span>.
+                    <span className="font-semibold text-[#0745d9]">Cancellation Policy</span>,{" "}
+                    <span className="font-semibold text-[#0745d9]">Hotel Rules</span>, and{" "}
+                    <span className="font-semibold text-[#0745d9]">Terms &amp; Conditions</span>.
                     By proceeding, I confirm that all guest details are accurate.
                   </span>
                   {agreementValidationAttempted ? (
@@ -1403,7 +1403,7 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                       </a>
                       <a
                         href={siteTelHref()}
-                        className="inline-flex items-center gap-1.5 rounded-lg border border-[#e0e0e0] bg-white px-4 py-2 text-[12px] font-bold text-[#424242] shadow-sm transition hover:border-[#0f766e] hover:text-[#0f766e]"
+                        className="inline-flex items-center gap-1.5 rounded-lg border border-[#e0e0e0] bg-white px-4 py-2 text-[12px] font-bold text-[#424242] shadow-sm transition hover:border-[#0745d9] hover:text-[#0745d9]"
                       >
                         <Phone className="h-3.5 w-3.5" aria-hidden />Call us
                       </a>
@@ -1430,7 +1430,7 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                         <span className="ml-1 truncate text-[10px] text-[#9E9E9E]">{hotel.area}</span>
                       </div>
                     </div>
-                    <span className="shrink-0 rounded-full bg-[#0f766e]/10 px-2 py-0.5 text-[10px] font-bold text-[#0f766e]">
+                    <span className="shrink-0 rounded-full bg-[#0745d9]/10 px-2 py-0.5 text-[10px] font-bold text-[#0745d9]">
                       {displayRooms}R
                     </span>
                   </div>
@@ -1440,12 +1440,12 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                     <div className="px-4 py-2.5">
                       <div className="flex items-center justify-between">
                         <p className="text-[10px] font-bold uppercase tracking-widest text-[#9E9E9E]">Check-in</p>
-                        <button type="button" onClick={() => setEditingCheckIn(!editingCheckIn)} disabled={!!apiBooking} className="rounded p-0.5 text-[#9E9E9E] transition hover:text-[#0f766e] disabled:opacity-40">
+                        <button type="button" onClick={() => setEditingCheckIn(!editingCheckIn)} disabled={!!apiBooking} className="rounded p-0.5 text-[#9E9E9E] transition hover:text-[#0745d9] disabled:opacity-40">
                           <Edit2 className="h-3 w-3" />
                         </button>
                       </div>
                       {editingCheckIn ? (
-                        <input type="date" value={effectiveCheckIn} min={todayIso()} onChange={(e) => handleCheckInChange(e.target.value)} onBlur={() => setEditingCheckIn(false)} autoFocus className="mt-1 w-full rounded border border-[#0f766e] px-1.5 py-1 text-[11px] font-bold text-[#1a1a1a] outline-none" />
+                        <input type="date" value={effectiveCheckIn} min={todayIso()} onChange={(e) => handleCheckInChange(e.target.value)} onBlur={() => setEditingCheckIn(false)} autoFocus className="mt-1 w-full rounded border border-[#0745d9] px-1.5 py-1 text-[11px] font-bold text-[#1a1a1a] outline-none" />
                       ) : (
                         <>
                           <p className="mt-0.5 text-[12px] font-bold text-[#1a1a1a]">{checkInLabel.main || "Select"}</p>
@@ -1456,12 +1456,12 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                     <div className="px-4 py-2.5">
                       <div className="flex items-center justify-between">
                         <p className="text-[10px] font-bold uppercase tracking-widest text-[#9E9E9E]">Check-out</p>
-                        <button type="button" onClick={() => setEditingCheckOut(!editingCheckOut)} disabled={!!apiBooking} className="rounded p-0.5 text-[#9E9E9E] transition hover:text-[#0f766e] disabled:opacity-40">
+                        <button type="button" onClick={() => setEditingCheckOut(!editingCheckOut)} disabled={!!apiBooking} className="rounded p-0.5 text-[#9E9E9E] transition hover:text-[#0745d9] disabled:opacity-40">
                           <Edit2 className="h-3 w-3" />
                         </button>
                       </div>
                       {editingCheckOut ? (
-                        <input type="date" value={effectiveCheckOut} min={addDaysToIso(effectiveCheckIn, 1)} onChange={(e) => handleCheckOutChange(e.target.value)} onBlur={() => setEditingCheckOut(false)} autoFocus className="mt-1 w-full rounded border border-[#0f766e] px-1.5 py-1 text-[11px] font-bold text-[#1a1a1a] outline-none" />
+                        <input type="date" value={effectiveCheckOut} min={addDaysToIso(effectiveCheckIn, 1)} onChange={(e) => handleCheckOutChange(e.target.value)} onBlur={() => setEditingCheckOut(false)} autoFocus className="mt-1 w-full rounded border border-[#0745d9] px-1.5 py-1 text-[11px] font-bold text-[#1a1a1a] outline-none" />
                       ) : (
                         <>
                           <p className="mt-0.5 text-[12px] font-bold text-[#1a1a1a]">{checkOutLabel.main || "Select"}</p>
@@ -1487,11 +1487,11 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                             {item.sub && <p className="text-[9px] text-[#9E9E9E]">{item.sub}</p>}
                           </div>
                           <div className="flex shrink-0 items-center gap-1.5">
-                            <button type="button" onClick={item.onDec} disabled={item.decDisabled} className={cn("flex h-5 w-5 items-center justify-center rounded-full border text-[#424242] transition", item.decDisabled ? "border-[#e0e0e0] text-[#bdbdbd]" : "hover:border-[#0f766e] hover:text-[#0f766e]")}>
+                            <button type="button" onClick={item.onDec} disabled={item.decDisabled} className={cn("flex h-5 w-5 items-center justify-center rounded-full border text-[#424242] transition", item.decDisabled ? "border-[#e0e0e0] text-[#bdbdbd]" : "hover:border-[#0745d9] hover:text-[#0745d9]")}>
                               <Minus className="h-2 w-2" />
                             </button>
                             <span className="w-4 text-center text-[12px] font-bold text-[#1a1a1a]">{item.value}</span>
-                            <button type="button" onClick={item.onInc} disabled={item.incDisabled} className={cn("flex h-5 w-5 items-center justify-center rounded-full border text-[#424242] transition", item.incDisabled ? "border-[#e0e0e0] text-[#bdbdbd]" : "hover:border-[#0f766e] hover:text-[#0f766e]")}>
+                            <button type="button" onClick={item.onInc} disabled={item.incDisabled} className={cn("flex h-5 w-5 items-center justify-center rounded-full border text-[#424242] transition", item.incDisabled ? "border-[#e0e0e0] text-[#bdbdbd]" : "hover:border-[#0745d9] hover:text-[#0745d9]")}>
                               <Plus className="h-2 w-2" />
                             </button>
                           </div>
@@ -1503,7 +1503,7 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                         {childrenAges.map((age, idx) => (
                           <div key={idx} className="flex items-center justify-between rounded-lg bg-[#fafafa] px-2 py-1">
                             <span className="text-[10px] text-[#757575]">Child {idx + 1}</span>
-                            <select value={age} onChange={(e) => updateChildAge(idx, Number.parseInt(e.target.value, 10))} className="h-6 w-16 rounded border border-[#e0e0e0] px-1 text-[10px] font-semibold text-[#1a1a1a] outline-none focus:border-[#0f766e]">
+                            <select value={age} onChange={(e) => updateChildAge(idx, Number.parseInt(e.target.value, 10))} className="h-6 w-16 rounded border border-[#e0e0e0] px-1 text-[10px] font-semibold text-[#1a1a1a] outline-none focus:border-[#0745d9]">
                               {Array.from({ length: 18 }, (_, i) => (
                                 <option key={i} value={i}>{i} yr{i !== 1 ? "s" : ""}</option>
                               ))}
@@ -1512,7 +1512,7 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                         ))}
                       </div>
                     )}
-                    {extraBedWarning && <p className="mt-1.5 rounded bg-[#FFF3E0] px-2 py-1 text-[10px] font-medium text-[#0d9488]">⚠ {extraBedWarning}</p>}
+                    {extraBedWarning && <p className="mt-1.5 rounded bg-[#FFF3E0] px-2 py-1 text-[10px] font-medium text-[#0745d9]">⚠ {extraBedWarning}</p>}
                     {occupancyWarning && <p className="mt-1.5 rounded bg-[#FFEBEE] px-2 py-1 text-[10px] font-medium text-[#C62828]">⚠ {occupancyWarning}</p>}
                   </div>
 
@@ -1533,8 +1533,8 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                       {/* Rate discount */}
                       {discount > 0 && (
                         <div className="flex items-center justify-between gap-2">
-                          <span className="text-[#2E7D32]">Rate discount</span>
-                          <span className="font-semibold text-[#2E7D32]">−₹{formatInrAmount(discount)}</span>
+                          <span className="text-[#0636b0]">Rate discount</span>
+                          <span className="font-semibold text-[#0636b0]">−₹{formatInrAmount(discount)}</span>
                         </div>
                       )}
                       {/* Taxes */}
@@ -1568,7 +1568,7 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                           {apiBooking ? "Confirmed · incl. taxes & fees" : "Estimated · incl. taxes & fees"}
                         </p>
                       </div>
-                      <p className="text-[26px] font-extrabold leading-none text-[#0f766e]">₹{formatInrAmount(payTotal)}</p>
+                      <p className="text-[26px] font-extrabold leading-none text-[#0745d9]">₹{formatInrAmount(payTotal)}</p>
                     </div>
                     <p className="mt-1.5 text-right text-[10px] text-[#9E9E9E]">
                       {displayNights} night{displayNights !== 1 ? "s" : ""} · {displayRooms} room{displayRooms !== 1 ? "s" : ""} · {displayAdults} adult{displayAdults !== 1 ? "s" : ""}
@@ -1577,8 +1577,8 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                     {/* Savings callout */}
                     {discount > 0 && (
                       <div className="mt-3 flex items-center justify-between rounded-lg bg-[#f1fdf3] px-3 py-2 text-[12px]">
-                        <span className="font-semibold text-[#2E7D32]">You save on this booking</span>
-                        <span className="font-bold text-[#2E7D32]">₹{formatInrAmount(discount)}</span>
+                        <span className="font-semibold text-[#0636b0]">You save on this booking</span>
+                        <span className="font-bold text-[#0636b0]">₹{formatInrAmount(discount)}</span>
                       </div>
                     )}
 
@@ -1589,7 +1589,7 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                           ⚠ Non-refundable — no refund on cancellation
                         </div>
                       ) : (
-                        <div className="flex items-center gap-2 text-[12px] font-semibold text-[#2E7D32]">
+                        <div className="flex items-center gap-2 text-[12px] font-semibold text-[#0636b0]">
                           <Check className="h-3.5 w-3.5 shrink-0" strokeWidth={2.5} />
                           Free cancellation before check-in
                         </div>
@@ -1617,9 +1617,9 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                         ] as const).map((option) => (
                           <label key={option.value} className={cn(
                             "flex cursor-pointer items-start gap-2 rounded-lg border px-3 py-2 transition",
-                            paymentPlan === option.value ? "border-[#0f766e] bg-[#f0fdfa]" : "border-[#e8e8e8] hover:border-[#99f6e4]",
+                            paymentPlan === option.value ? "border-[#0745d9] bg-[#f0fdfa]" : "border-[#e8e8e8] hover:border-[#9db9ee]",
                           )}>
-                            <input type="radio" name="payment-plan" value={option.value} checked={paymentPlan === option.value} onChange={() => setPaymentPlan(option.value)} className="mt-0.5 accent-[#0f766e]" />
+                            <input type="radio" name="payment-plan" value={option.value} checked={paymentPlan === option.value} onChange={() => setPaymentPlan(option.value)} className="mt-0.5 accent-[#0745d9]" />
                             <span><span className="block text-[12px] font-bold text-[#1a1a1a]">{option.title}</span><span className="block text-[10px] text-[#757575]">{option.note}</span></span>
                           </label>
                         ))}
@@ -1640,7 +1640,7 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                         type="button"
                         onClick={() => void handleContinueBooking()}
                         disabled={continuing || occupancyExceeded}
-                        className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-[#0f766e] py-4 text-[16px] font-extrabold text-white shadow-[0_6px_20px_rgba(15,118,110,0.4)] transition hover:bg-[#0f766e] active:scale-[0.98] disabled:opacity-60"
+                        className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-[#0745d9] py-4 text-[16px] font-extrabold text-white shadow-[0_6px_20px_rgba(7, 69, 217,0.4)] transition hover:bg-[#0745d9] active:scale-[0.98] disabled:opacity-60"
                       >
                         {continuing ? (
                           <><Loader2 className="h-4 w-4 animate-spin" />Saving…</>
@@ -1686,7 +1686,7 @@ export function HotelTravellersView({ pathSlug, hotelId, bundle }: HotelTravelle
                   type="button"
                   onClick={() => void handleContinueBooking()}
                   disabled={continuing || occupancyExceeded}
-                  className="flex shrink-0 items-center justify-center gap-1.5 rounded-xl bg-gradient-to-b from-[#0d9488] to-[#115e59] px-4 py-3 text-[13px] font-extrabold text-white shadow-[0_4px_14px_rgba(15,118,110,0.35)] disabled:opacity-60"
+                  className="flex shrink-0 items-center justify-center gap-1.5 rounded-xl bg-gradient-to-b from-[#0745d9] to-[#0636b0] px-4 py-3 text-[13px] font-extrabold text-white shadow-[0_4px_14px_rgba(7, 69, 217,0.35)] disabled:opacity-60"
                 >
                   {continuing ? <Loader2 className="h-4 w-4 animate-spin" /> : occupancyExceeded ? "Update stay" : "Continue"}
                   {!continuing && !occupancyExceeded ? <ChevronRight className="h-4 w-4" aria-hidden /> : null}

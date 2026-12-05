@@ -222,10 +222,10 @@ function DetailSearchStrip({
           onClick={() => { setMobileExpanded((v) => !v); setPickerOpen(false); setGuestsOpen(false); }}
           className="flex w-full items-center gap-3 rounded-xl border border-[#e0e0e0] bg-white px-3.5 py-2.5 shadow-sm active:bg-[#fafafa]"
         >
-          <Search className="h-4 w-4 shrink-0 text-[#0f766e]" strokeWidth={2.5} aria-hidden />
+          <Search className="h-4 w-4 shrink-0 text-[#0745d9]" strokeWidth={2.5} aria-hidden />
           <div className="min-w-0 flex-1 text-left">
             <p className="truncate text-[13px] font-bold text-[#1a1a1a]">
-              {checkInFmt.main} <span className="text-[#0f766e]">→</span> {checkOutFmt.main}
+              {checkInFmt.main} <span className="text-[#0745d9]">→</span> {checkOutFmt.main}
             </p>
             <p className="text-[11px] text-[#757575]">{roomsGuestsLabel}</p>
           </div>
@@ -287,7 +287,7 @@ function DetailSearchStrip({
                   onApply({ check_in: bookingContext.check_in ?? "", check_out: bookingContext.check_out ?? "", rooms, guests, children });
                   setMobileExpanded(false);
                 }}
-                className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#0f766e] py-3 text-[13px] font-bold text-white shadow-[0_4px_12px_rgba(15,118,110,0.3)]"
+                className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#0745d9] py-3 text-[13px] font-bold text-white shadow-[0_4px_12px_rgba(7, 69, 217,0.3)]"
               >
                 <Search className="h-4 w-4" strokeWidth={2.5} aria-hidden /> Search
               </button>
@@ -304,7 +304,7 @@ function DetailSearchStrip({
 
             {/* Destination — always readonly */}
             <div className={cn("flex min-w-0 items-center gap-3 px-4 py-3 sm:flex-[1.55] sm:px-5", fieldDivider)}>
-              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-[#0f766e]">
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#eef3ff] text-[#0745d9]">
                 <MapPin className="h-4 w-4" strokeWidth={2} aria-hidden />
               </span>
               <div className="min-w-0">
@@ -319,7 +319,7 @@ function DetailSearchStrip({
               <button
                 type="button"
                 onClick={openPicker}
-                className={cn("flex min-w-0 flex-1 items-center gap-3 px-4 py-3 text-left transition hover:bg-teal-50/45 sm:px-5", fieldDivider)}
+                className={cn("flex min-w-0 flex-1 items-center gap-3 px-4 py-3 text-left transition hover:bg-[#eef3ff]/45 sm:px-5", fieldDivider)}
               >
                 <BedDouble className="h-4.5 w-4.5 shrink-0 text-[#737b88]" strokeWidth={1.75} aria-hidden />
                 <div className="min-w-0">
@@ -333,7 +333,7 @@ function DetailSearchStrip({
               <button
                 type="button"
                 onClick={openPicker}
-                className="flex min-w-0 flex-1 items-center gap-3 px-4 py-3 text-left transition hover:bg-teal-50/45 sm:px-5"
+                className="flex min-w-0 flex-1 items-center gap-3 px-4 py-3 text-left transition hover:bg-[#eef3ff]/45 sm:px-5"
               >
                 <BedDouble className="h-4.5 w-4.5 shrink-0 text-[#737b88]" strokeWidth={1.75} aria-hidden />
                 <div className="min-w-0">
@@ -360,7 +360,7 @@ function DetailSearchStrip({
               <button
                 type="button"
                 onClick={() => { setGuestsOpen((v) => !v); setPickerOpen(false); }}
-                className="flex w-full min-w-0 items-center gap-3 px-4 py-3 text-left transition hover:bg-teal-50/45 sm:px-5"
+                className="flex w-full min-w-0 items-center gap-3 px-4 py-3 text-left transition hover:bg-[#eef3ff]/45 sm:px-5"
               >
                 <Users className="h-4.5 w-4.5 shrink-0 text-[#737b88]" strokeWidth={1.75} aria-hidden />
                 <div className="min-w-0">
@@ -379,9 +379,9 @@ function DetailSearchStrip({
                     <div key={label} className="flex items-center justify-between py-2.5">
                       <span className="text-[13px] font-semibold text-[#212121]">{label}</span>
                       <div className="flex items-center gap-3">
-                        <button type="button" onClick={() => set(Math.max(min, value - 1))} className="flex h-8 w-8 items-center justify-center rounded-full border border-[#e0e0e0] text-[#424242] transition hover:border-[#0f766e] hover:text-[#0f766e] disabled:opacity-30" disabled={value <= min}>−</button>
+                        <button type="button" onClick={() => set(Math.max(min, value - 1))} className="flex h-8 w-8 items-center justify-center rounded-full border border-[#e0e0e0] text-[#424242] transition hover:border-[#0745d9] hover:text-[#0745d9] disabled:opacity-30" disabled={value <= min}>−</button>
                         <span className="min-w-[1.5rem] text-center text-[14px] font-bold text-[#212121]">{value}</span>
-                        <button type="button" onClick={() => set(Math.min(max, value + 1))} className="flex h-8 w-8 items-center justify-center rounded-full border border-[#e0e0e0] text-[#424242] transition hover:border-[#0f766e] hover:text-[#0f766e] disabled:opacity-30" disabled={value >= max}>+</button>
+                        <button type="button" onClick={() => set(Math.min(max, value + 1))} className="flex h-8 w-8 items-center justify-center rounded-full border border-[#e0e0e0] text-[#424242] transition hover:border-[#0745d9] hover:text-[#0745d9] disabled:opacity-30" disabled={value >= max}>+</button>
                       </div>
                     </div>
                   ))}
@@ -391,7 +391,7 @@ function DetailSearchStrip({
                       onApply({ check_in: bookingContext.check_in ?? "", check_out: bookingContext.check_out ?? "", rooms, guests, children });
                       setGuestsOpen(false);
                     }}
-                    className="mt-2 w-full rounded-xl bg-[#0f766e] py-2 text-[13px] font-bold text-white hover:bg-[#0f766e]"
+                    className="mt-2 w-full rounded-xl bg-[#0745d9] py-2 text-[13px] font-bold text-white hover:bg-[#0745d9]"
                   >
                     Apply
                   </button>
@@ -405,7 +405,7 @@ function DetailSearchStrip({
             <button
               type="button"
             onClick={() => onApply({ check_in: bookingContext.check_in ?? "", check_out: bookingContext.check_out ?? "", rooms, guests, children })}
-              className="inline-flex h-11 w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-[#0f766e] px-5 text-[13px] font-bold text-white shadow-[0_8px_16px_-8px_rgba(15,118,110,0.72)] transition hover:bg-[#115e59] sm:w-auto sm:px-5"
+              className="inline-flex h-11 w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-[#0745d9] px-5 text-[13px] font-bold text-white shadow-[0_8px_16px_-8px_rgba(7, 69, 217,0.72)] transition hover:bg-[#0636b0] sm:w-auto sm:px-5"
             >
               <Search className="h-4 w-4" strokeWidth={2.5} aria-hidden />
               Search
@@ -549,7 +549,7 @@ function GallerySidebarLayout({ gallery, sidebar }: { gallery: React.ReactNode; 
   return (
     <div className="flex flex-col gap-5 lg:flex-row lg:gap-6">
       <div className="min-w-0 flex-1 overflow-hidden rounded-2xl">{gallery}</div>
-      <div className="hidden w-full shrink-0 overflow-hidden rounded-2xl border border-[#e6eeec] bg-white shadow-[0_12px_40px_-28px_rgba(15,118,110,0.35)] lg:sticky lg:top-24 lg:block lg:w-[300px] lg:self-start xl:w-[320px]">
+      <div className="hidden w-full shrink-0 overflow-hidden rounded-2xl border border-[#e6eeec] bg-white shadow-[0_12px_40px_-28px_rgba(7, 69, 217,0.35)] lg:sticky lg:top-24 lg:block lg:w-[300px] lg:self-start xl:w-[320px]">
         {sidebar}
       </div>
     </div>
@@ -631,7 +631,7 @@ function BookingSummary({
         {/* Price header */}
         <div className="rounded-t-2xl bg-gradient-to-br from-[#f0fdfa] to-[#f8fbfa] px-5 py-5">
           <p className="text-[10px] font-semibold uppercase tracking-[0.12em] text-[#98a2b3]">Starting from</p>
-          <p className="mt-1 text-[28px] font-extrabold leading-none tracking-tight text-[#0f766e]">
+          <p className="mt-1 text-[28px] font-extrabold leading-none tracking-tight text-[#0745d9]">
             ₹{formatInrAmount(hotel.price)}
             <span className="ml-1 text-[13px] font-medium text-[#98a2b3]">/night</span>
           </p>
@@ -653,7 +653,7 @@ function BookingSummary({
             )}
             <div className="mt-2.5 flex items-center justify-between border-t border-[#e6eeec] pt-2.5">
               <p className="text-[12px] font-bold text-[#15202b]">Total for {nights} night{nights !== 1 ? "s" : ""}</p>
-              <p className="text-[17px] font-extrabold text-[#0f766e]">₹{formatInrAmount(grandTotal)}</p>
+              <p className="text-[17px] font-extrabold text-[#0745d9]">₹{formatInrAmount(grandTotal)}</p>
             </div>
           </div>
         </div>
@@ -662,8 +662,8 @@ function BookingSummary({
           {/* Free cancellation badge */}
           {hotel.freeCancellation && (
             <div className="flex items-center gap-1.5 rounded-xl bg-[#ecfdf5] px-3 py-2">
-              <Check className="h-3.5 w-3.5 shrink-0 text-[#0f766e]" strokeWidth={2.5} />
-              <span className="text-[11px] font-semibold text-[#0f766e]">Free cancellation available</span>
+              <Check className="h-3.5 w-3.5 shrink-0 text-[#0745d9]" strokeWidth={2.5} />
+              <span className="text-[11px] font-semibold text-[#0745d9]">Free cancellation available</span>
             </div>
           )}
 
@@ -700,16 +700,16 @@ function BookingSummary({
                   <div key={label} className="text-center">
                     <p className="text-[9px] font-bold uppercase tracking-wide text-[#9E9E9E]">{label}</p>
                     <div className="mt-1.5 flex items-center justify-center gap-2">
-                      <button type="button" onClick={() => set(Math.max(min, value - 1))} disabled={value <= min} className="flex h-7 w-7 items-center justify-center rounded-full border border-[#e0e0e0] bg-white text-[#424242] transition hover:border-[#0f766e] hover:text-[#0f766e] disabled:opacity-30">−</button>
+                      <button type="button" onClick={() => set(Math.max(min, value - 1))} disabled={value <= min} className="flex h-7 w-7 items-center justify-center rounded-full border border-[#e0e0e0] bg-white text-[#424242] transition hover:border-[#0745d9] hover:text-[#0745d9] disabled:opacity-30">−</button>
                       <span className="min-w-[1.25rem] text-center text-[14px] font-bold text-[#212121]">{value}</span>
-                      <button type="button" onClick={() => set(Math.min(max, value + 1))} disabled={value >= max} className="flex h-7 w-7 items-center justify-center rounded-full border border-[#e0e0e0] bg-white text-[#424242] transition hover:border-[#0f766e] hover:text-[#0f766e] disabled:opacity-30">+</button>
+                      <button type="button" onClick={() => set(Math.min(max, value + 1))} disabled={value >= max} className="flex h-7 w-7 items-center justify-center rounded-full border border-[#e0e0e0] bg-white text-[#424242] transition hover:border-[#0745d9] hover:text-[#0745d9] disabled:opacity-30">+</button>
                     </div>
                   </div>
                 ))}
               </div>
 
               <div className="mt-3 flex gap-2">
-                <button type="button" onClick={handleApply} disabled={!checkIn || !checkOut} className="flex-1 rounded-xl bg-[#0f766e] py-2.5 text-[13px] font-bold text-white shadow-sm transition hover:bg-[#0f766e] disabled:opacity-40">Apply</button>
+                <button type="button" onClick={handleApply} disabled={!checkIn || !checkOut} className="flex-1 rounded-xl bg-[#0745d9] py-2.5 text-[13px] font-bold text-white shadow-sm transition hover:bg-[#0745d9] disabled:opacity-40">Apply</button>
                 <button type="button" onClick={() => setEditing(false)} className="rounded-xl border border-[#e0e0e0] px-4 py-2.5 text-[12px] font-semibold text-[#616161] transition hover:border-[#212121]">Cancel</button>
               </div>
             </div>
@@ -721,18 +721,18 @@ function BookingSummary({
               className="w-full text-left"
             >
               <div className="grid grid-cols-2 gap-2">
-                <div className="rounded-xl border border-[#e6eeec] bg-[#f8fbfa] px-3 py-2.5 transition hover:border-[#0f766e]/35 hover:bg-[#f0fdfa]">
+                <div className="rounded-xl border border-[#e6eeec] bg-[#f8fbfa] px-3 py-2.5 transition hover:border-[#0745d9]/35 hover:bg-[#f0fdfa]">
                   <p className="text-[9px] font-bold uppercase tracking-[0.08em] text-[#98a2b3]">Check-In</p>
                   <p className="mt-0.5 text-[13px] font-bold text-[#15202b]">{checkInFmt.main}</p>
                   {checkInFmt.sub && <p className="text-[10px] text-[#98a2b3]">{checkInFmt.sub}</p>}
                 </div>
-                <div className="rounded-xl border border-[#e6eeec] bg-[#f8fbfa] px-3 py-2.5 transition hover:border-[#0f766e]/35 hover:bg-[#f0fdfa]">
+                <div className="rounded-xl border border-[#e6eeec] bg-[#f8fbfa] px-3 py-2.5 transition hover:border-[#0745d9]/35 hover:bg-[#f0fdfa]">
                   <p className="text-[9px] font-bold uppercase tracking-[0.08em] text-[#98a2b3]">Check-Out</p>
                   <p className="mt-0.5 text-[13px] font-bold text-[#15202b]">{checkOutFmt.main}</p>
                   {checkOutFmt.sub && <p className="text-[10px] text-[#98a2b3]">{checkOutFmt.sub}</p>}
                 </div>
               </div>
-              <div className="mt-2 rounded-xl border border-[#e6eeec] bg-[#f8fbfa] px-3 py-2.5 transition hover:border-[#0f766e]/35 hover:bg-[#f0fdfa]">
+              <div className="mt-2 rounded-xl border border-[#e6eeec] bg-[#f8fbfa] px-3 py-2.5 transition hover:border-[#0745d9]/35 hover:bg-[#f0fdfa]">
                 <p className="text-[9px] font-bold uppercase tracking-[0.08em] text-[#98a2b3]">Guests &amp; Rooms</p>
                 <p className="mt-0.5 text-[13px] font-bold text-[#15202b]">{guestsLabel}, {roomsLabel}</p>
               </div>
@@ -745,7 +745,7 @@ function BookingSummary({
             <button
               type="button"
               onClick={onViewRooms}
-              className="flex items-center justify-center gap-1.5 rounded-xl border border-[#d9ebe7] bg-white py-3 text-[12px] font-bold text-[#4b5563] transition hover:border-[#0f766e]/40 hover:text-[#0f766e]"
+              className="flex items-center justify-center gap-1.5 rounded-xl border border-[#d9ebe7] bg-white py-3 text-[12px] font-bold text-[#4b5563] transition hover:border-[#0745d9]/40 hover:text-[#0745d9]"
             >
               View rooms
               <ChevronsDown className="h-3.5 w-3.5" strokeWidth={2.5} aria-hidden />
@@ -753,7 +753,7 @@ function BookingSummary({
             {bookNowHref ? (
               <Link
                 href={bookNowHref}
-                className="flex items-center justify-center gap-1.5 rounded-xl bg-[#0f766e] py-3 text-[12px] font-extrabold text-white transition hover:bg-[#0d9488] active:scale-[0.98]"
+                className="flex items-center justify-center gap-1.5 rounded-xl bg-[#0745d9] py-3 text-[12px] font-extrabold text-white transition hover:bg-[#0745d9] active:scale-[0.98]"
               >
                 Book now
                 <ChevronRight className="h-3.5 w-3.5" strokeWidth={2.75} aria-hidden />
@@ -762,7 +762,7 @@ function BookingSummary({
               <button
                 type="button"
                 onClick={onViewRooms}
-                className="flex items-center justify-center gap-1.5 rounded-xl bg-[#0f766e] py-3 text-[12px] font-extrabold text-white transition hover:bg-[#0d9488] active:scale-[0.98]"
+                className="flex items-center justify-center gap-1.5 rounded-xl bg-[#0745d9] py-3 text-[12px] font-extrabold text-white transition hover:bg-[#0745d9] active:scale-[0.98]"
               >
                 View options
                 <ChevronRight className="h-3.5 w-3.5" strokeWidth={2.75} aria-hidden />
@@ -803,7 +803,7 @@ function MobileBookingBar({
   return (
     <div
       className={cn(
-        "fixed bottom-0 left-0 right-0 z-50 border-t border-[#e6eeec] bg-white/95 px-4 py-3.5 shadow-[0_-10px_30px_-18px_rgba(15,118,110,0.35)] backdrop-blur-md transition-transform duration-300 lg:hidden",
+        "fixed bottom-0 left-0 right-0 z-50 border-t border-[#e6eeec] bg-white/95 px-4 py-3.5 shadow-[0_-10px_30px_-18px_rgba(7, 69, 217,0.35)] backdrop-blur-md transition-transform duration-300 lg:hidden",
         "translate-y-0",
       )}
     >
@@ -817,12 +817,12 @@ function MobileBookingBar({
           ) : (
             <>
               <p className="text-[10px] font-medium text-[#98a2b3]">Starting from</p>
-              <p className="text-[18px] font-extrabold leading-tight text-[#0f766e]">
+              <p className="text-[18px] font-extrabold leading-tight text-[#0745d9]">
                 ₹{formatInrAmount(hotel.price)}
                 <span className="ml-1 text-[11px] font-normal text-[#98a2b3]">/night</span>
               </p>
               {hotel.freeCancellation && (
-                <p className="text-[10px] font-semibold text-[#0f766e]">✓ Free cancellation</p>
+                <p className="text-[10px] font-semibold text-[#0745d9]">✓ Free cancellation</p>
               )}
             </>
           )}
@@ -831,7 +831,7 @@ function MobileBookingBar({
         {hasSelection ? (
           <Link
             href={bookingHref!}
-            className="flex shrink-0 items-center gap-2 rounded-xl bg-[#0f766e] px-5 py-3 text-[13px] font-extrabold text-white transition hover:bg-[#0d9488] active:scale-[0.98]"
+            className="flex shrink-0 items-center gap-2 rounded-xl bg-[#0745d9] px-5 py-3 text-[13px] font-extrabold text-white transition hover:bg-[#0745d9] active:scale-[0.98]"
           >
             Proceed →
           </Link>
@@ -846,7 +846,7 @@ function MobileBookingBar({
             </button>
             <Link
               href={bookNowHref}
-              className="flex items-center gap-1.5 rounded-xl bg-[#0f766e] px-4 py-3 text-[13px] font-extrabold text-white transition hover:bg-[#0d9488] active:scale-[0.98]"
+              className="flex items-center gap-1.5 rounded-xl bg-[#0745d9] px-4 py-3 text-[13px] font-extrabold text-white transition hover:bg-[#0745d9] active:scale-[0.98]"
             >
               Book now <ChevronRight className="h-4 w-4" aria-hidden />
             </Link>
@@ -855,7 +855,7 @@ function MobileBookingBar({
           <button
             type="button"
             onClick={onViewRooms}
-            className="flex shrink-0 items-center gap-2 rounded-xl bg-[#0f766e] px-5 py-3 text-[13px] font-extrabold text-white transition hover:bg-[#0d9488] active:scale-[0.98]"
+            className="flex shrink-0 items-center gap-2 rounded-xl bg-[#0745d9] px-5 py-3 text-[13px] font-extrabold text-white transition hover:bg-[#0745d9] active:scale-[0.98]"
           >
             View Rooms
             <BedDouble className="h-4 w-4" aria-hidden />
@@ -1005,26 +1005,26 @@ export function HotelDetailView({
           ))}
         </span>
         {hotel.rating > 0 ? (
-          <button type="button" onClick={scrollToReviews} className="inline-flex items-center gap-1.5 font-semibold text-[#0f766e] hover:underline">
+          <button type="button" onClick={scrollToReviews} className="inline-flex items-center gap-1.5 font-semibold text-[#0745d9] hover:underline">
             <span className="rounded-full bg-[#ecfdf5] px-2 py-0.5 text-[10px] font-bold">{hotel.rating.toFixed(1)}</span>
             {hotel.reviewCount > 0 ? `${hotel.reviewCount} reviews` : "Guest rating"}
           </button>
         ) : null}
         <span className="hidden h-3.5 w-px bg-[#e6eeec] sm:block" aria-hidden />
         <span className="flex min-w-0 items-center gap-1.5 text-[#667085]">
-          <MapPin className="h-3.5 w-3.5 shrink-0 text-[#0f766e]" strokeWidth={2.2} aria-hidden />
+          <MapPin className="h-3.5 w-3.5 shrink-0 text-[#0745d9]" strokeWidth={2.2} aria-hidden />
           <span className="truncate">{hotel.area}, {city.name}</span>
           {hotel.nearbyLandmark ? <span className="hidden text-[#98a2b3] lg:inline">· {hotel.nearbyLandmark}</span> : null}
         </span>
         <div className="flex flex-wrap items-center gap-1.5">
           {hotel.freeCancellation ? (
-            <span className="rounded-full bg-[#ecfdf5] px-2.5 py-1 text-[10px] font-semibold text-[#0f766e]">Free cancellation</span>
+            <span className="rounded-full bg-[#ecfdf5] px-2.5 py-1 text-[10px] font-semibold text-[#0745d9]">Free cancellation</span>
           ) : null}
           {hotel.freeBreakfast ? (
-            <span className="rounded-full bg-[#f0fdfa] px-2.5 py-1 text-[10px] font-semibold text-[#0f766e]">Breakfast included</span>
+            <span className="rounded-full bg-[#f0fdfa] px-2.5 py-1 text-[10px] font-semibold text-[#0745d9]">Breakfast included</span>
           ) : null}
           {hotel.freeParking ? (
-            <span className="rounded-full bg-[#f0fdfa] px-2.5 py-1 text-[10px] font-semibold text-[#0f766e]">Free parking</span>
+            <span className="rounded-full bg-[#f0fdfa] px-2.5 py-1 text-[10px] font-semibold text-[#0745d9]">Free parking</span>
           ) : null}
         </div>
       </div>
@@ -1033,7 +1033,7 @@ export function HotelDetailView({
           href={mapsUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-1 rounded-md px-1 text-[11px] font-semibold text-[#667085] transition hover:text-[#0f766e]"
+          className="inline-flex items-center gap-1 rounded-md px-1 text-[11px] font-semibold text-[#667085] transition hover:text-[#0745d9]"
         >
           View on map <ExternalLink className="h-3 w-3" aria-hidden />
         </a>
@@ -1044,7 +1044,7 @@ export function HotelDetailView({
             if (navigator.share) void navigator.share({ title: hotel.name, url: window.location.href });
             else void navigator.clipboard.writeText(window.location.href);
           }}
-          className="inline-flex items-center gap-1 rounded-md px-1 text-[11px] font-semibold text-[#667085] transition hover:text-[#0f766e]"
+          className="inline-flex items-center gap-1 rounded-md px-1 text-[11px] font-semibold text-[#667085] transition hover:text-[#0745d9]"
         >
           <Share2 className="h-3.5 w-3.5" aria-hidden /> Share
         </button>
@@ -1069,11 +1069,11 @@ export function HotelDetailView({
             className="mb-4 hidden flex-wrap items-center gap-1.5 text-[11px] text-[#8a949e] sm:flex"
             aria-label="Breadcrumb"
           >
-            <Link href="/" className="text-[#0f766e] hover:underline">Home</Link>
+            <Link href="/" className="text-[#0745d9] hover:underline">Home</Link>
             <ChevronRight className="h-3.5 w-3.5 text-[#c5cdd4]" aria-hidden />
-            <Link href="/hotels" className="text-[#0f766e] hover:underline">Hotels</Link>
+            <Link href="/hotels" className="text-[#0745d9] hover:underline">Hotels</Link>
             <ChevronRight className="h-3.5 w-3.5 text-[#c5cdd4]" aria-hidden />
-            <Link href={listingHref} className="text-[#0f766e] hover:underline">Hotels in {city.name}</Link>
+            <Link href={listingHref} className="text-[#0745d9] hover:underline">Hotels in {city.name}</Link>
             <ChevronRight className="h-3.5 w-3.5 text-[#c5cdd4]" aria-hidden />
             <span className="truncate font-medium text-[#4b5563]">{hotel.name}</span>
           </nav>
@@ -1088,7 +1088,7 @@ export function HotelDetailView({
                       <Star key={i} className="h-3.5 w-3.5 fill-[#FFC107] text-[#FFC107]" aria-hidden />
                     ))}
                   </span>
-                  {hotel.rating > 0 ? <span className="rounded-full bg-[#ecfdf5] px-2 py-0.5 text-[10px] font-bold text-[#0f766e]">{hotel.rating.toFixed(1)}</span> : null}
+                  {hotel.rating > 0 ? <span className="rounded-full bg-[#ecfdf5] px-2 py-0.5 text-[10px] font-bold text-[#0745d9]">{hotel.rating.toFixed(1)}</span> : null}
                   {hotel.reviewCount > 0 ? <span className="text-[#7b8491]">{hotel.reviewCount} reviews</span> : null}
                 </div>
               </div>
@@ -1105,13 +1105,13 @@ export function HotelDetailView({
               </button>
             </div>
             <p className="mt-3 flex items-center gap-1.5 truncate text-[12px] text-[#667085]">
-              <MapPin className="h-3.5 w-3.5 shrink-0 text-[#0f766e]" aria-hidden />
+              <MapPin className="h-3.5 w-3.5 shrink-0 text-[#0745d9]" aria-hidden />
               {hotel.area}, {city.name}
             </p>
             <div className="mt-3 flex flex-wrap gap-1.5">
-              {hotel.freeCancellation ? <span className="rounded-full bg-[#ecfdf5] px-2.5 py-1 text-[10px] font-semibold text-[#0f766e]">Free cancellation</span> : null}
-              {hotel.freeBreakfast ? <span className="rounded-full bg-[#f0fdfa] px-2.5 py-1 text-[10px] font-semibold text-[#0f766e]">Breakfast included</span> : null}
-              {hotel.freeParking ? <span className="rounded-full bg-[#f0fdfa] px-2.5 py-1 text-[10px] font-semibold text-[#0f766e]">Free parking</span> : null}
+              {hotel.freeCancellation ? <span className="rounded-full bg-[#ecfdf5] px-2.5 py-1 text-[10px] font-semibold text-[#0745d9]">Free cancellation</span> : null}
+              {hotel.freeBreakfast ? <span className="rounded-full bg-[#f0fdfa] px-2.5 py-1 text-[10px] font-semibold text-[#0745d9]">Breakfast included</span> : null}
+              {hotel.freeParking ? <span className="rounded-full bg-[#f0fdfa] px-2.5 py-1 text-[10px] font-semibold text-[#0745d9]">Free parking</span> : null}
             </div>
           </section>
 
@@ -1132,21 +1132,21 @@ export function HotelDetailView({
             {/* Trust badges */}
             <div className="flex flex-wrap items-center gap-x-5 gap-y-2 px-1 text-[12px] text-[#667085]">
               <div className="flex items-center gap-1.5 font-medium">
-                <ShieldCheck className="h-4 w-4 text-[#0f766e]" aria-hidden />
+                <ShieldCheck className="h-4 w-4 text-[#0745d9]" aria-hidden />
                 Secure booking
               </div>
               <div className="flex items-center gap-1.5 font-medium">
-                <Check className="h-4 w-4 text-[#0f766e]" aria-hidden />
+                <Check className="h-4 w-4 text-[#0745d9]" aria-hidden />
                 Instant confirmation
               </div>
               {hotel.reviewCount > 0 ? (
                 <div className="flex items-center gap-1.5 font-medium">
-                  <Users className="h-4 w-4 text-[#0f766e]" aria-hidden />
+                  <Users className="h-4 w-4 text-[#0745d9]" aria-hidden />
                   {hotel.reviewCount}+ guests reviewed
                 </div>
               ) : null}
               {hotel.freeCancellation ? (
-                <div className="flex items-center gap-1.5 font-medium text-[#0f766e]">
+                <div className="flex items-center gap-1.5 font-medium text-[#0745d9]">
                   <Check className="h-4 w-4" aria-hidden />
                   Free cancellation
                 </div>
@@ -1188,7 +1188,7 @@ export function HotelDetailView({
         <button
           type="button"
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-          className="fixed bottom-[76px] right-4 z-40 flex h-11 w-11 items-center justify-center rounded-full bg-[#0f766e] text-white shadow-[0_8px_24px_-10px_rgba(15,118,110,0.55)] transition hover:bg-[#0d9488] sm:right-6 lg:bottom-6"
+          className="fixed bottom-[76px] right-4 z-40 flex h-11 w-11 items-center justify-center rounded-full bg-[#0745d9] text-white shadow-[0_8px_24px_-10px_rgba(7, 69, 217,0.55)] transition hover:bg-[#0745d9] sm:right-6 lg:bottom-6"
           aria-label="Scroll to top"
         >
           <ArrowUp className="h-5 w-5" strokeWidth={2.5} aria-hidden />

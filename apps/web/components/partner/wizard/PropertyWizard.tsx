@@ -751,7 +751,7 @@ function RoomFormInline({ initial, onSave, onCancel }: RoomFormInlineProps) {
         </div>
         <label style={{ display: "flex", alignItems: "center", gap: 8, cursor: "pointer" }}>
           <input type="checkbox" checked={form.is_active} onChange={e => set("is_active", e.target.checked)} style={{ width: 16, height: 16, accentColor: "#C9A84C", cursor: "pointer" }} />
-          <span style={{ fontSize: 13, fontWeight: 500, color: form.is_active ? "#16a34a" : "#9B9B9B" }}>{form.is_active ? "Active" : "Inactive"}</span>
+          <span style={{ fontSize: 13, fontWeight: 500, color: form.is_active ? "#0745d9" : "#9B9B9B" }}>{form.is_active ? "Active" : "Inactive"}</span>
         </label>
       </div>
 
@@ -922,7 +922,7 @@ function Step7Dining({ data, setField }: StepProps) {
                 <div style={{ display: "flex", gap: 10, fontSize: 12, color: "#9B9B9B" }}>
                   <span style={{ color: "#9B7D32", fontWeight: 500 }}>{venue.cuisine}</span>
                   <span>·</span><span>{venue.timing}</span>
-                  {venue.open_to_public && <><span>·</span><span style={{ color: "#15803d", fontWeight: 500 }}>Open to public</span></>}
+                  {venue.open_to_public && <><span>·</span><span style={{ color: "#0636b0", fontWeight: 500 }}>Open to public</span></>}
                 </div>
               </div>
               <div style={{ display: "flex", gap: 8 }}>
@@ -1199,7 +1199,7 @@ type AgreementKey = "terms_accepted" | "cancellation_accepted" | "payment_accept
 function AgreementAccordion({ agreement, checked, onChange }: { agreement: typeof AGREEMENTS[0]; checked: boolean; onChange: (v: boolean) => void }) {
   const [isOpen, setIsOpen] = useState(false);
   const { emoji, title, label, content } = agreement;
-  const borderColor = checked ? "#bbf7d0" : "#E5E5E5";
+  const borderColor = checked ? "#dbe6ff" : "#E5E5E5";
   const headerBg    = checked ? "#f0fdf4" : "#F9F7F2";
 
   return (
@@ -1211,7 +1211,7 @@ function AgreementAccordion({ agreement, checked, onChange }: { agreement: typeo
           <div style={{ fontSize: 13, fontWeight: 700, color: "#0C0C0C" }}>{title}</div>
           <div style={{ fontSize: 11, color: "#9B9B9B", marginTop: 2 }}>{isOpen ? "Click to collapse ▲" : "Click to read full policy ▼"}</div>
         </div>
-        {checked && <span style={{ fontSize: 18, fontWeight: 800, color: "#15803d", flexShrink: 0 }}>✓</span>}
+        {checked && <span style={{ fontSize: 18, fontWeight: 800, color: "#0636b0", flexShrink: 0 }}>✓</span>}
       </button>
 
       {isOpen && (
@@ -1219,9 +1219,9 @@ function AgreementAccordion({ agreement, checked, onChange }: { agreement: typeo
           <div style={{ margin: "14px 18px 0", maxHeight: 260, overflowY: "auto", padding: "14px 16px", background: "#fff", border: "1px solid #E5E5E5", borderRadius: 8, fontSize: 12, color: "#6B7280", lineHeight: 1.85, whiteSpace: "pre-line" as const, fontFamily: "inherit" }}>
             {content}
           </div>
-          <label style={{ display: "flex", alignItems: "flex-start", gap: 12, margin: "14px 18px 16px", padding: "12px 16px", cursor: "pointer", background: checked ? "#f0fdf4" : "#fffbf0", border: `1px solid ${checked ? "#bbf7d0" : "#C9A84C"}`, borderRadius: 8 }}>
+          <label style={{ display: "flex", alignItems: "flex-start", gap: 12, margin: "14px 18px 16px", padding: "12px 16px", cursor: "pointer", background: checked ? "#f0fdf4" : "#fffbf0", border: `1px solid ${checked ? "#dbe6ff" : "#C9A84C"}`, borderRadius: 8 }}>
             <input type="checkbox" checked={checked} onChange={e => onChange(e.target.checked)} style={{ marginTop: 2, width: 16, height: 16, cursor: "pointer", accentColor: "#C9A84C", flexShrink: 0 }} />
-            <span style={{ fontSize: 13, fontWeight: 600, color: checked ? "#15803d" : "#92400e", lineHeight: 1.55 }}>{label}</span>
+            <span style={{ fontSize: 13, fontWeight: 600, color: checked ? "#0636b0" : "#92400e", lineHeight: 1.55 }}>{label}</span>
           </label>
         </div>
       )}
@@ -1309,7 +1309,7 @@ function Step8Photos({ data, setField, pendingUploads, onPendingChange, token }:
         ].map(({ label, value, done }) => (
           <div key={label} style={{ padding: "12px 14px", background: done ? "#f0fdf4" : "#F9F7F2" }}>
             <div style={{ fontSize: 10, fontWeight: 700, color: "#9B9B9B", textTransform: "uppercase" as const, letterSpacing: "0.07em", marginBottom: 4 }}>{label}</div>
-            <div style={{ fontSize: 13, fontWeight: 700, color: done ? "#15803d" : "#0C0C0C" }}>{value}</div>
+            <div style={{ fontSize: 13, fontWeight: 700, color: done ? "#0636b0" : "#0C0C0C" }}>{value}</div>
           </div>
         ))}
       </div>
@@ -1318,7 +1318,7 @@ function Step8Photos({ data, setField, pendingUploads, onPendingChange, token }:
       <div>
         <div style={{ fontSize: 11, fontWeight: 700, color: "#9B9B9B", textTransform: "uppercase" as const, letterSpacing: "0.08em", marginBottom: 10 }}>Section A — Property Photos</div>
 
-        <div style={{ padding: "14px 16px", borderRadius: 10, fontSize: 13, lineHeight: 1.6, marginBottom: 16, background: allRequiredDone ? "#f0fdf4" : "#fffbf0", border: `1px solid ${allRequiredDone ? "#bbf7d0" : "#C9A84C"}`, color: allRequiredDone ? "#15803d" : "#92400e" }}>
+        <div style={{ padding: "14px 16px", borderRadius: 10, fontSize: 13, lineHeight: 1.6, marginBottom: 16, background: allRequiredDone ? "#f0fdf4" : "#fffbf0", border: `1px solid ${allRequiredDone ? "#dbe6ff" : "#C9A84C"}`, color: allRequiredDone ? "#0636b0" : "#92400e" }}>
           {allRequiredDone ? "✓ All required categories complete. You can add optional categories below." : `Upload at least ${MIN_PHOTOS_PER_CATEGORY} photos in each required category. ${requiredDone} of ${REQUIRED_CATEGORIES.length} done.`}
         </div>
 
@@ -1357,7 +1357,7 @@ function Step8Photos({ data, setField, pendingUploads, onPendingChange, token }:
             const count = cat.images.length;
             const done  = count >= MIN_PHOTOS_PER_CATEGORY;
             return (
-              <div key={def.key} style={{ border: `1.5px solid ${done ? "#bbf7d0" : "#E5E5E5"}`, borderRadius: 14, overflow: "hidden" }}>
+              <div key={def.key} style={{ border: `1.5px solid ${done ? "#dbe6ff" : "#E5E5E5"}`, borderRadius: 14, overflow: "hidden" }}>
                 <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: "14px 18px", background: done ? "#f0fdf4" : "#F9F7F2", borderBottom: "1px solid #E5E5E5" }}>
                   <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
                     <div style={{ width: 34, height: 34, flexShrink: 0, border: "1.5px solid #C9A84C", borderRadius: 8, display: "flex", alignItems: "center", justifyContent: "center", color: "#C9A84C", background: "#fffbf0" }}>{def.icon}</div>
@@ -1369,7 +1369,7 @@ function Step8Photos({ data, setField, pendingUploads, onPendingChange, token }:
                       <div style={{ fontSize: 11, color: "#9B9B9B", marginTop: 1 }}>Min {MIN_PHOTOS_PER_CATEGORY} · Max {MAX_PHOTOS_PER_CATEGORY} photos</div>
                     </div>
                   </div>
-                  <span style={{ fontSize: 11, fontWeight: 600, padding: "3px 10px", borderRadius: 9999, background: done ? "#dcfce7" : count > 0 ? "#fffbeb" : "#f4f1eb", color: done ? "#15803d" : count > 0 ? "#92400e" : "#9B9B9B", border: `1px solid ${done ? "#bbf7d0" : count > 0 ? "#fde68a" : "#E5E5E5"}` }}>
+                  <span style={{ fontSize: 11, fontWeight: 600, padding: "3px 10px", borderRadius: 9999, background: done ? "#dcfce7" : count > 0 ? "#fffbeb" : "#f4f1eb", color: done ? "#0636b0" : count > 0 ? "#92400e" : "#9B9B9B", border: `1px solid ${done ? "#dbe6ff" : count > 0 ? "#fde68a" : "#E5E5E5"}` }}>
                     {count} / {MAX_PHOTOS_PER_CATEGORY}{done ? " ✓" : ""}
                   </span>
                 </div>
@@ -1435,7 +1435,7 @@ function Step8Photos({ data, setField, pendingUploads, onPendingChange, token }:
                 const images  = room.images ?? [];
                 const isDone  = images.length >= MIN_ROOM_PHOTOS;
                 return (
-                  <div key={roomIdx} style={{ border: `1.5px solid ${isDone ? "#bbf7d0" : "#E5E5E5"}`, borderRadius: 14, overflow: "hidden", transition: "border-color 0.2s" }}>
+                  <div key={roomIdx} style={{ border: `1.5px solid ${isDone ? "#dbe6ff" : "#E5E5E5"}`, borderRadius: 14, overflow: "hidden", transition: "border-color 0.2s" }}>
                     <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: "13px 18px", background: isDone ? "#f0fdf4" : "#F9F7F2", borderBottom: "1px solid #E5E5E5" }}>
                       <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
                         <span style={{ fontSize: 20 }}>🛏️</span>
@@ -1449,7 +1449,7 @@ function Step8Photos({ data, setField, pendingUploads, onPendingChange, token }:
                           </div>
                         </div>
                       </div>
-                      <span style={{ fontSize: 11, fontWeight: 600, padding: "3px 10px", borderRadius: 9999, background: isDone ? "#dcfce7" : images.length > 0 ? "#fffbeb" : "#f4f1eb", color: isDone ? "#15803d" : images.length > 0 ? "#92400e" : "#9B9B9B", border: `1px solid ${isDone ? "#bbf7d0" : images.length > 0 ? "#fde68a" : "#E5E5E5"}` }}>
+                      <span style={{ fontSize: 11, fontWeight: 600, padding: "3px 10px", borderRadius: 9999, background: isDone ? "#dcfce7" : images.length > 0 ? "#fffbeb" : "#f4f1eb", color: isDone ? "#0636b0" : images.length > 0 ? "#92400e" : "#9B9B9B", border: `1px solid ${isDone ? "#dbe6ff" : images.length > 0 ? "#fde68a" : "#E5E5E5"}` }}>
                         {images.length} / {MAX_ROOM_PHOTOS}{isDone ? " ✓" : ""}
                       </span>
                     </div>
@@ -1469,7 +1469,7 @@ function Step8Photos({ data, setField, pendingUploads, onPendingChange, token }:
       {/* Section C — Agreements */}
       <div>
         <div style={{ fontSize: 11, fontWeight: 700, color: "#9B9B9B", textTransform: "uppercase" as const, letterSpacing: "0.08em", marginBottom: 10 }}>Section C — Partner Agreements</div>
-        <div style={{ padding: "12px 14px", borderRadius: 8, fontSize: 12, marginBottom: 14, background: allAgreements ? "#f0fdf4" : "#fffbf0", border: `1px solid ${allAgreements ? "#bbf7d0" : "#C9A84C"}`, color: allAgreements ? "#15803d" : "#92400e" }}>
+        <div style={{ padding: "12px 14px", borderRadius: 8, fontSize: 12, marginBottom: 14, background: allAgreements ? "#f0fdf4" : "#fffbf0", border: `1px solid ${allAgreements ? "#dbe6ff" : "#C9A84C"}`, color: allAgreements ? "#0636b0" : "#92400e" }}>
           {allAgreements ? "✓ All four agreements accepted. Submit for Review is now unlocked." : `Read and accept all ${AGREEMENTS.length} agreements. Submit unlocks when every box is checked.`}
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
@@ -1480,7 +1480,7 @@ function Step8Photos({ data, setField, pendingUploads, onPendingChange, token }:
       </div>
 
       {/* Submit readiness checklist */}
-      <div style={{ padding: "18px 20px", border: `2px solid ${readyToSubmit ? "#bbf7d0" : "#E5E5E5"}`, borderRadius: 12, background: readyToSubmit ? "#f0fdf4" : "#F9F7F2", transition: "all 0.25s" }}>
+      <div style={{ padding: "18px 20px", border: `2px solid ${readyToSubmit ? "#dbe6ff" : "#E5E5E5"}`, borderRadius: 12, background: readyToSubmit ? "#f0fdf4" : "#F9F7F2", transition: "all 0.25s" }}>
         <div style={{ fontSize: 14, fontWeight: 700, color: "#0C0C0C", marginBottom: 12 }}>
           {readyToSubmit ? "✅ All done — ready to submit for review." : "⏳ Complete everything below to unlock Submit."}
         </div>
@@ -1494,7 +1494,7 @@ function Step8Photos({ data, setField, pendingUploads, onPendingChange, token }:
             { done: payment_accepted,      label: "Payment & Payout Terms accepted" },
             { done: legal_accepted,        label: "Legal Declarations accepted" },
           ] as { done: boolean; label: string }[]).map((item, i) => (
-            <div key={i} style={{ display: "flex", alignItems: "center", gap: 10, fontSize: 12, color: item.done ? "#15803d" : "#6B7280", fontWeight: item.done ? 600 : 400 }}>
+            <div key={i} style={{ display: "flex", alignItems: "center", gap: 10, fontSize: 12, color: item.done ? "#0636b0" : "#6B7280", fontWeight: item.done ? 600 : 400 }}>
               <span style={{ fontSize: 14, flexShrink: 0 }}>{item.done ? "✓" : "○"}</span>
               {item.label}
             </div>
@@ -1577,7 +1577,7 @@ function useSimpleToast() {
     setTimeout(() => setToast(null), 4000);
   }
   const el = toast ? (
-    <div style={{ position: "fixed", top: 20, right: 20, zIndex: 9999, padding: "12px 20px", borderRadius: 10, fontSize: 13, fontWeight: 500, background: toast.type === "success" ? "#16a34a" : "#dc2626", color: "#fff", boxShadow: "0 4px 20px rgba(0,0,0,0.2)", maxWidth: 320, animation: "fadeIn 0.2s ease" }}>
+    <div style={{ position: "fixed", top: 20, right: 20, zIndex: 9999, padding: "12px 20px", borderRadius: 10, fontSize: 13, fontWeight: 500, background: toast.type === "success" ? "#0745d9" : "#dc2626", color: "#fff", boxShadow: "0 4px 20px rgba(0,0,0,0.2)", maxWidth: 320, animation: "fadeIn 0.2s ease" }}>
       {toast.msg}
     </div>
   ) : null;

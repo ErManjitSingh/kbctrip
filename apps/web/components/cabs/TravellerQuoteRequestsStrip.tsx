@@ -61,7 +61,7 @@ function statusMeta(request: CabTripRequest) {
   if (request.booking_confirmation_number && ["confirmed", "completed"].includes(request.booking_status || "")) {
     return {
       label: request.booking_status === "completed" ? "Trip completed" : "Booking confirmed",
-      tone: "bg-emerald-50 text-emerald-700",
+      tone: "bg-[#eef3ff] text-[#0745d9]",
       detail: `Confirmation ${request.booking_confirmation_number}`,
       href: `/cabs/quotes/book/confirmation?conf=${encodeURIComponent(request.booking_confirmation_number)}&request=${request.id}`,
       cta: "View booking",
@@ -72,7 +72,7 @@ function statusMeta(request: CabTripRequest) {
     const paymentPending = request.booking_status === "pending" || request.booking_payment_status === "pending";
     return {
       label: paymentPending ? "Payment pending" : "Quote selected",
-      tone: paymentPending ? "bg-amber-50 text-amber-700" : "bg-emerald-50 text-emerald-700",
+      tone: paymentPending ? "bg-amber-50 text-amber-700" : "bg-[#eef3ff] text-[#0745d9]",
       detail: `${accepted.business_name || accepted.partner_name} · ${money(accepted.total_amount)}`,
       href: `/cabs/quotes/book?request=${request.id}&quote=${accepted.id}`,
       cta: paymentPending ? "Complete payment" : "Continue booking",
@@ -83,7 +83,7 @@ function statusMeta(request: CabTripRequest) {
     const count = liveQuotes.length || quotes.length;
     return {
       label: `${count} quote${count === 1 ? "" : "s"}`,
-      tone: "bg-[var(--kbc-teal-soft,#ecf7f5)] text-[var(--kbc-teal,#0f766e)]",
+      tone: "bg-[var(--kbc-teal-soft,#ecf7f5)] text-[var(--kbc-teal,#0745d9)]",
       detail: "Partners have responded — compare and pick one",
       href: `/cabs/quotes?request=${request.id}`,
       cta: "Compare quotes",
@@ -189,14 +189,14 @@ export function TravellerQuoteRequestsStrip() {
       <div className="mx-auto max-w-6xl px-4 py-3 sm:px-6">
         <div className="mb-2 flex items-center justify-between gap-3">
           <div className="flex items-center gap-2">
-            <Bell className="h-3.5 w-3.5 text-[var(--kbc-teal,#0f766e)]" />
-            <p className="text-[11px] font-extrabold uppercase tracking-wide text-[var(--kbc-teal,#0f766e)]">
+            <Bell className="h-3.5 w-3.5 text-[var(--kbc-teal,#0745d9)]" />
+            <p className="text-[11px] font-extrabold uppercase tracking-wide text-[var(--kbc-teal,#0745d9)]">
               Latest trip request
             </p>
           </div>
           <Link
             href="/account?tab=quotes"
-            className="text-[11px] font-bold text-[var(--kbc-teal,#0f766e)] transition hover:underline"
+            className="text-[11px] font-bold text-[var(--kbc-teal,#0745d9)] transition hover:underline"
           >
             View all quotes
           </Link>
@@ -204,9 +204,9 @@ export function TravellerQuoteRequestsStrip() {
         <QuoteFunnelProgress current={meta.step} compact className="mb-2.5 !py-2.5" />
         <Link
           href={meta.href}
-          className="flex items-center gap-3 rounded-xl border border-[var(--kbc-line,#d7e2de)] bg-white/95 px-3 py-2.5 shadow-[0_8px_24px_-20px_rgba(12,18,16,0.35)] transition hover:border-[var(--kbc-teal,#0f766e)]/40 hover:bg-white"
+          className="flex items-center gap-3 rounded-xl border border-[var(--kbc-line,#d7e2de)] bg-white/95 px-3 py-2.5 shadow-[0_8px_24px_-20px_rgba(12,18,16,0.35)] transition hover:border-[var(--kbc-teal,#0745d9)]/40 hover:bg-white"
         >
-          <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-[var(--kbc-teal-soft,#ecf7f5)] text-[var(--kbc-teal,#0f766e)]">
+          <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-[var(--kbc-teal-soft,#ecf7f5)] text-[var(--kbc-teal,#0745d9)]">
             {latest.status === "accepted" ? (
               <CheckCircle2 className="h-4 w-4" />
             ) : quotes.length > 0 ? (
@@ -226,7 +226,7 @@ export function TravellerQuoteRequestsStrip() {
               {formatWhen(latest.pickup_at)} · {meta.detail}
             </span>
           </span>
-          <span className="hidden shrink-0 items-center gap-1 text-[11px] font-extrabold text-[var(--kbc-teal,#0f766e)] sm:inline-flex">
+          <span className="hidden shrink-0 items-center gap-1 text-[11px] font-extrabold text-[var(--kbc-teal,#0745d9)] sm:inline-flex">
             {meta.cta}
             <ArrowRight className="h-3.5 w-3.5" />
           </span>

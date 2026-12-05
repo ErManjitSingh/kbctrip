@@ -143,11 +143,11 @@ function MonthGrid({
                     // Disabled
                     isDisabled && "cursor-not-allowed text-[#d5d5d5]",
                     // Today marker (ring)
-                    dayIsToday && !isEndpoint && "ring-1 ring-inset ring-[#0f766e] text-[#0f766e] font-bold",
+                    dayIsToday && !isEndpoint && "ring-1 ring-inset ring-[#0745d9] text-[#0745d9] font-bold",
                     // In-range middle days
                     inRange && !isEndpoint && "text-[#212121] hover:bg-[#ffe8d6]",
                     // Endpoints — filled orange circle
-                    isEndpoint && !isDisabled && "bg-[#0f766e] text-white font-bold shadow-md shadow-[#0f766e]/30 hover:bg-[#0f766e]",
+                    isEndpoint && !isDisabled && "bg-[#0745d9] text-white font-bold shadow-md shadow-[#0745d9]/30 hover:bg-[#0745d9]",
                   )}
                 >
                   {format(day, "d")}
@@ -249,7 +249,7 @@ export function HotelDateRangePicker({
             <div className="flex flex-col items-center gap-0.5">
               <div className="h-px w-6 bg-[#ddd]" />
               {nights !== null ? (
-                <span className="rounded bg-[#0f766e]/10 px-1.5 py-0.5 text-[9px] font-bold text-[#0f766e]">
+                <span className="rounded bg-[#0745d9]/10 px-1.5 py-0.5 text-[9px] font-bold text-[#0745d9]">
                   {nights}N
                 </span>
               ) : (

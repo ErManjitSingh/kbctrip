@@ -35,9 +35,9 @@ export function PackageBookingSuccess({ result, tourTitle, onPayBalance }: Props
       {/* Icon */}
       <div className={cn(
         "mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full",
-        isFull ? "bg-emerald-50" : "bg-amber-50",
+        isFull ? "bg-[#eef3ff]" : "bg-amber-50",
       )}>
-        <Check className={cn("h-8 w-8", isFull ? "text-emerald-600" : "text-amber-600")} aria-hidden />
+        <Check className={cn("h-8 w-8", isFull ? "text-[#0745d9]" : "text-amber-600")} aria-hidden />
       </div>
 
       {/* Heading */}
@@ -50,7 +50,7 @@ export function PackageBookingSuccess({ result, tourTitle, onPayBalance }: Props
       </p>
 
       {/* Booking reference */}
-      <div className="mb-5 inline-block rounded-lg border border-[#FDBA74] bg-teal-50 px-4 py-2">
+      <div className="mb-5 inline-block rounded-lg border border-[#FDBA74] bg-[#eef3ff] px-4 py-2">
         <p className="text-[10px] font-semibold uppercase tracking-widest text-[#9e9e9e]">Booking reference</p>
         <p className="mt-0.5 font-mono text-base font-bold text-primary">{result.booking_number}</p>
       </div>
@@ -65,7 +65,7 @@ export function PackageBookingSuccess({ result, tourTitle, onPayBalance }: Props
             <span>Package total</span>
             <span className="font-medium">₹{fmtINR(result.total_amount)}</span>
           </div>
-          <div className="flex justify-between text-emerald-700">
+          <div className="flex justify-between text-[#0745d9]">
             <span>{isFull ? "Paid in full" : "Token paid (40%)"}</span>
             <span className="font-medium">₹{fmtINR(result.token_amount)}</span>
           </div>
@@ -113,7 +113,7 @@ export function PackageBookingSuccess({ result, tourTitle, onPayBalance }: Props
               "Driver details shared 24 hours before departure",
             ].map((step) => (
               <li key={step} className="flex items-start gap-2">
-                <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-600" aria-hidden />
+                <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0745d9]" aria-hidden />
                 {step}
               </li>
             ))}

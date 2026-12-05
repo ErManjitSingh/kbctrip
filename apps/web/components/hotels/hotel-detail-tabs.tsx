@@ -74,8 +74,8 @@ export function HotelDetailTabs({
                 className={cn(
                   "flex shrink-0 items-center gap-1.5 border-b-2 px-4 py-3.5 text-[13px] font-medium transition-colors sm:px-5 sm:py-4 sm:text-sm",
                   activeTab === tab.id
-                    ? "border-[#0f766e] font-semibold text-[#0f766e]"
-                    : "border-transparent text-[#7b8491] hover:text-[#0f766e]",
+                    ? "border-[#0745d9] font-semibold text-[#0745d9]"
+                    : "border-transparent text-[#7b8491] hover:text-[#0745d9]",
                 )}
                 aria-current={activeTab === tab.id ? "page" : undefined}
               >

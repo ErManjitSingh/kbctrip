@@ -61,8 +61,8 @@ type AmenityCategory = {
 const CATEGORIES: AmenityCategory[] = [
   {
     label: "Food & Dining",
-    chipClass: "border-[#c8e6c9] bg-[#f1f8f1] text-[#2E7D32]",
-    iconClass: "text-[#2E7D32]",
+    chipClass: "border-[#c8e6c9] bg-[#f1f8f1] text-[#0636b0]",
+    iconClass: "text-[#0636b0]",
     match: (k) => /restaurant|dining|food|bar|lounge|coffee|caf|room service/.test(k),
   },
   {
@@ -73,8 +73,8 @@ const CATEGORIES: AmenityCategory[] = [
   },
   {
     label: "Connectivity",
-    chipClass: "border-[#f0d8c8] bg-[#fdf5ef] text-[#115e59]",
-    iconClass: "text-[#0f766e]",
+    chipClass: "border-[#f0d8c8] bg-[#fdf5ef] text-[#0636b0]",
+    iconClass: "text-[#0745d9]",
     match: (k) => /wifi|wi-fi|internet|tv|cable/.test(k),
   },
   {

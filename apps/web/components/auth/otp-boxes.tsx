@@ -120,8 +120,8 @@ export function OtpBoxes({
             onFocus={(e) => e.target.select()}
             className={cn(
               "h-12 w-11 shrink-0 rounded-lg border bg-white text-center text-lg font-bold text-[#1f1820] outline-none transition sm:h-[52px] sm:w-12",
-              "border-[#d9d9d9] focus:border-[#0d9488] focus:ring-2 focus:ring-[#0d9488]/25",
-              digit && "border-[#0d9488]/60",
+              "border-[#d9d9d9] focus:border-[#0745d9] focus:ring-2 focus:ring-[#0745d9]/25",
+              digit && "border-[#0745d9]/60",
               disabled && "cursor-not-allowed opacity-60",
             )}
           />

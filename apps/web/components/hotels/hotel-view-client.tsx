@@ -65,7 +65,7 @@ export function HotelViewClient() {
         </p>
         <Link
           href="/hotels"
-          className="mt-6 rounded-md bg-[#0f766e] px-5 py-2.5 text-sm font-bold text-white hover:bg-[#0d9488]"
+          className="mt-6 rounded-md bg-[#0745d9] px-5 py-2.5 text-sm font-bold text-white hover:bg-[#0745d9]"
         >
           Search hotels
         </Link>

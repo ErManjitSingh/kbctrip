@@ -318,7 +318,7 @@ export function HotelWriteReviewPanel({
             </p>
           ) : null}
           {success ? (
-            <p className="rounded-lg border border-[#c8e6c9] bg-[#e8f5e9] px-3 py-2 text-[13px] text-[#2E7D32]">
+            <p className="rounded-lg border border-[#c8e6c9] bg-[#e8f5e9] px-3 py-2 text-[13px] text-[#0636b0]">
               {success}
             </p>
           ) : null}
@@ -326,7 +326,7 @@ export function HotelWriteReviewPanel({
           <button
             type="submit"
             disabled={submitting}
-            className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#0f766e] px-6 py-2.5 text-sm font-bold text-white transition hover:bg-[#0d9488] disabled:opacity-60"
+            className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#0745d9] px-6 py-2.5 text-sm font-bold text-white transition hover:bg-[#0745d9] disabled:opacity-60"
           >
             {submitting ? <Loader2 className="h-4 w-4 animate-spin" aria-hidden /> : null}
             Submit review

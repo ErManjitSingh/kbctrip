@@ -42,7 +42,7 @@ export default function CabPartnerEntryPage() {
   if (error) {
     return (
       <Notice
-        icon={<ShieldAlert className="h-12 w-12 text-[#0f766e]" />}
+        icon={<ShieldAlert className="h-12 w-12 text-[#0745d9]" />}
         title="We couldn’t load your cab partner status."
         detail={error}
         link="/cabs"
@@ -69,7 +69,7 @@ export default function CabPartnerEntryPage() {
   }
   return (
     <Notice
-      icon={<Clock3 className="h-12 w-12 text-[#0f766e]" />}
+      icon={<Clock3 className="h-12 w-12 text-[#0745d9]" />}
       title="Your application is being reviewed"
       detail="Our team will verify your details and documents. We’ll notify you once your account is approved."
       link="/cabs/list-your-cab"
@@ -93,11 +93,11 @@ function Notice({
 }) {
   return (
     <main className="grid min-h-screen place-items-center bg-[#f3f7f5] p-6 text-center">
-      <div className="max-w-lg rounded-3xl border border-teal-100 bg-white p-8 shadow-xl shadow-teal-100/30">
+      <div className="max-w-lg rounded-3xl border border-[#dbe6ff] bg-white p-8 shadow-xl shadow-[#dbe6ff]/30">
         {icon}
         <h1 className="mt-4 text-2xl font-black">{title}</h1>
         <p className="mt-3 text-sm leading-6 text-[#706772]">{detail}</p>
-        <Link href={link} className="mt-6 inline-flex rounded-xl bg-[#0f766e] px-4 py-2.5 text-sm font-bold text-white">
+        <Link href={link} className="mt-6 inline-flex rounded-xl bg-[#0745d9] px-4 py-2.5 text-sm font-bold text-white">
           {action}
         </Link>
       </div>

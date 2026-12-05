@@ -78,7 +78,7 @@ export function HotelBookingPaymentStep({
               className="h-7 w-auto opacity-90"
               unoptimized
             />
-            <span className="rounded-full bg-[#e8f5e9] px-3 py-1 text-[11px] font-semibold text-[#2E7D32]">
+            <span className="rounded-full bg-[#e8f5e9] px-3 py-1 text-[11px] font-semibold text-[#0636b0]">
               256-bit secure checkout
             </span>
           </div>
@@ -122,7 +122,7 @@ export function HotelBookingPaymentStep({
             onClick={onPay}
             disabled={processing}
             className={cn(
-              "rounded-md bg-[#0f766e] px-8 py-3 text-sm font-bold uppercase tracking-wide text-white transition hover:bg-[#0d9488]",
+              "rounded-md bg-[#0745d9] px-8 py-3 text-sm font-bold uppercase tracking-wide text-white transition hover:bg-[#0745d9]",
               processing && "cursor-wait opacity-80",
             )}
           >
@@ -160,9 +160,9 @@ export function HotelBookingPaymentStep({
           <div className="mt-3 border-t border-[#eee] pt-3">
             <div className="flex items-center justify-between">
               <span className="font-bold text-[13px]">Amount Payable</span>
-              <span className="text-lg font-bold text-[#0f766e]">₹ {formatInrAmount(grandTotal)}</span>
+              <span className="text-lg font-bold text-[#0745d9]">₹ {formatInrAmount(grandTotal)}</span>
             </div>
-            <p className="mt-1 text-[10px] text-[#2E7D32]">✓ Confirmed · Incl. all taxes &amp; fees</p>
+            <p className="mt-1 text-[10px] text-[#0636b0]">✓ Confirmed · Incl. all taxes &amp; fees</p>
             {balanceDue > 0 ? (
               <div className="mt-3 rounded-md bg-[#FFF8E1] px-3 py-2 text-[12px] text-[#7C4A03]">
                 <div className="flex justify-between font-semibold"><span>Pay now (40%)</span><span>₹ {formatInrAmount(payNow)}</span></div>

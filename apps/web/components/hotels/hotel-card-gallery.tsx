@@ -73,7 +73,7 @@ export function HotelCardGallery({ hotelId, hotelName, images, dealOfDay, classN
     <div className={cn("w-full", className)}>
       <div className="relative aspect-[4/3] w-full overflow-hidden rounded-lg bg-[#1a2420]">
         {dealOfDay ? (
-          <span className="absolute right-2 top-2 z-20 rounded-md bg-[#0f766e] px-2.5 py-1 text-[10px] font-bold uppercase leading-tight tracking-wide text-white shadow-md">
+          <span className="absolute right-2 top-2 z-20 rounded-md bg-[#0745d9] px-2.5 py-1 text-[10px] font-bold uppercase leading-tight tracking-wide text-white shadow-md">
             Deal of the Day
           </span>
         ) : null}
@@ -152,7 +152,7 @@ export function HotelCardGallery({ hotelId, hotelName, images, dealOfDay, classN
                 onClick={() => goTo(slot)}
                 className={cn(
                   "relative aspect-[4/3] w-full overflow-hidden rounded bg-[#1a2420] ring-2 ring-transparent transition",
-                  activeIndex === slot && "ring-[#0f766e]",
+                  activeIndex === slot && "ring-[#0745d9]",
                 )}
                 aria-label={`Show photo ${slot + 1}`}
                 aria-current={activeIndex === slot ? "true" : undefined}

@@ -73,7 +73,7 @@ function ChangeRow({ item }: { item: TravellerDiffLineItem }) {
       {/* Left: label + before→after */}
       <div className="flex items-start gap-2 min-w-0">
         {/* Checkmark */}
-        <span className="mt-0.5 flex-shrink-0 w-4 h-4 rounded-full bg-green-100 text-green-600 flex items-center justify-center text-[10px] font-bold">
+        <span className="mt-0.5 flex-shrink-0 w-4 h-4 rounded-full bg-[#dbe6ff] text-[#0745d9] flex items-center justify-center text-[10px] font-bold">
           ✓
         </span>
         <div className="min-w-0">
@@ -91,7 +91,7 @@ function ChangeRow({ item }: { item: TravellerDiffLineItem }) {
         <span
           className={cn(
             "flex-shrink-0 text-sm font-semibold tabular-nums",
-            isPositive ? "text-orange-600" : "text-green-600",
+            isPositive ? "text-orange-600" : "text-[#0745d9]",
           )}
         >
           {formatDelta(item.delta!)}
@@ -158,7 +158,7 @@ export function TravellerPriceBreakdown({
     <div className={cn("bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden", className)}>
       {/* ── Header ──────────────────────────────────────────────────────────── */}
       <div className="px-4 pt-4 pb-3 border-b border-gray-100">
-        <p className="text-xs font-semibold uppercase tracking-wide text-teal-600 mb-1">
+        <p className="text-xs font-semibold uppercase tracking-wide text-[#0745d9] mb-1">
           Traveller Update
         </p>
         <div className="flex items-center gap-2">
@@ -199,8 +199,8 @@ export function TravellerPriceBreakdown({
             <span
               className={cn(
                 "text-sm font-semibold px-2 py-1 rounded-full",
-                isMoreExpensive && "bg-teal-50 text-orange-600",
-                isCheaper      && "bg-green-50  text-green-600",
+                isMoreExpensive && "bg-[#eef3ff] text-orange-600",
+                isCheaper      && "bg-[#eef3ff]  text-[#0745d9]",
               )}
             >
               {formatDelta(deltaTotal)}
@@ -229,7 +229,7 @@ export function TravellerPriceBreakdown({
           {onAccept && (
             <button
               onClick={onAccept}
-              className="flex-1 py-2.5 text-sm font-semibold text-white bg-teal-600 rounded-lg hover:bg-teal-700 transition-colors"
+              className="flex-1 py-2.5 text-sm font-semibold text-white bg-[#0745d9] rounded-lg hover:bg-[#0745d9] transition-colors"
             >
               Apply Changes
             </button>

@@ -32,7 +32,7 @@ export function SectionHeader({
       )}
     >
       <div>
-        <p className={cn('kbc-section-kicker', dark && 'text-teal-300')}>{kicker}</p>
+        <p className={cn('kbc-section-kicker', dark && 'text-[#8fadf0]')}>{kicker}</p>
         <h2 className={cn('kbc-section-title', dark && 'text-white')}>{title}</h2>
         {lead ? (
           <p className={cn('kbc-section-lead', dark && 'text-white/70', align === 'center' && 'mx-auto')}>
@@ -45,7 +45,7 @@ export function SectionHeader({
           href={href}
           className={cn(
             'inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold transition-colors',
-            dark ? 'text-teal-300 hover:text-white' : 'text-teal-800 hover:text-teal-950',
+            dark ? 'text-[#8fadf0] hover:text-white' : 'text-[#0636b0] hover:text-[#041f66]',
           )}
         >
           {linkLabel}

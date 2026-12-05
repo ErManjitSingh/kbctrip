@@ -40,7 +40,7 @@ export function PackageActions({ href, tourTitle, tourSku, className }: PackageA
       <Link
         href={href}
         onClick={(e) => e.stopPropagation()}
-        className="flex h-10 items-center justify-center rounded-xl bg-primary px-4 text-[14px] font-extrabold tracking-tight text-white shadow-[0_10px_20px_-8px_rgba(15,118,110,0.45)] transition hover:-translate-y-0.5 hover:bg-primary/95 hover:shadow-[0_14px_26px_-8px_rgba(15,118,110,0.5)]"
+        className="flex h-10 items-center justify-center rounded-xl bg-primary px-4 text-[14px] font-extrabold tracking-tight text-white shadow-[0_10px_20px_-8px_rgba(7, 69, 217,0.45)] transition hover:-translate-y-0.5 hover:bg-primary/95 hover:shadow-[0_14px_26px_-8px_rgba(7, 69, 217,0.5)]"
       >
         View Package
       </Link>

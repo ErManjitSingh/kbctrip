@@ -43,7 +43,7 @@ export function CabPromoPrice({
           {formatInr(pricing.finalAmount, currency)}
         </span>
         {showBadge && (
-          <span className="rounded-md bg-emerald-100 px-1.5 py-0.5 text-[10px] font-bold text-emerald-700">
+          <span className="rounded-md bg-[#dbe6ff] px-1.5 py-0.5 text-[10px] font-bold text-[#0745d9]">
             10% off
           </span>
         )}

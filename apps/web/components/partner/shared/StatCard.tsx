@@ -20,7 +20,7 @@ export function StatCard({ label, value, sub, icon: Icon, iconColor = "text-prim
           <p className="mt-1.5 truncate text-2xl font-bold tracking-tight text-slate-900">{value}</p>
           {sub && <p className="mt-1 text-xs text-slate-500">{sub}</p>}
           {trend !== undefined && (
-            <p className={cn("mt-1 text-xs font-semibold", trend.value >= 0 ? "text-green-600" : "text-red-600")}>
+            <p className={cn("mt-1 text-xs font-semibold", trend.value >= 0 ? "text-[#0745d9]" : "text-red-600")}>
               {trend.value >= 0 ? "↑" : "↓"} {Math.abs(trend.value).toFixed(1)}%
               {trend.label && <span className="ml-1 font-normal text-slate-400">{trend.label}</span>}
             </p>

@@ -341,7 +341,7 @@ export function GlacialStylePackageDetail({
           <div className="flex flex-wrap items-stretch overflow-visible rounded-b-2xl rounded-t-none border border-[#e4e8ee] bg-white shadow-[0_10px_30px_-22px_rgba(15,23,42,0.35)]">
             <div className="flex min-w-0 flex-1 items-stretch">
               <div className="flex min-w-0 flex-[1.15] items-center gap-3 border-r border-[#ECEEF2] px-4 py-3 sm:px-5">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-[#0f766e]">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#eef3ff] text-[#0745d9]">
                   <MapPin className="h-4 w-4" strokeWidth={2} />
                 </span>
                 <div className="min-w-0">
@@ -361,7 +361,7 @@ export function GlacialStylePackageDetail({
                     event.stopPropagation();
                     setTopDateOpen(true);
                   }}
-                  className="flex w-full items-center gap-3 px-4 py-3 text-left transition hover:bg-teal-50/45 sm:px-5"
+                  className="flex w-full items-center gap-3 px-4 py-3 text-left transition hover:bg-[#eef3ff]/45 sm:px-5"
                 >
                   <CalendarDays
                     className="h-4 w-4 shrink-0 text-[#737b88]"
@@ -400,7 +400,7 @@ export function GlacialStylePackageDetail({
               <button
                 type="button"
                 onClick={onBook}
-                className="h-11 rounded-xl bg-[#0f766e] px-8 text-[13px] font-bold text-white shadow-[0_8px_16px_-8px_rgba(15,118,110,0.72)] transition hover:bg-[#115e59]"
+                className="h-11 rounded-xl bg-[#0745d9] px-8 text-[13px] font-bold text-white shadow-[0_8px_16px_-8px_rgba(7, 69, 217,0.72)] transition hover:bg-[#0636b0]"
               >
                 Book Now
               </button>
@@ -423,7 +423,7 @@ export function GlacialStylePackageDetail({
                     });
                   else void navigator.clipboard.writeText(window.location.href);
                 }}
-                className="font-semibold text-[#4b5563] transition hover:text-[#0f766e]"
+                className="font-semibold text-[#4b5563] transition hover:text-[#0745d9]"
               >
                 Share
               </button>
@@ -447,7 +447,7 @@ export function GlacialStylePackageDetail({
                     <span className="rounded bg-primary px-2.5 py-1 text-[11px] font-extrabold uppercase tracking-wide text-white">
                       {tour.packageType?.replace(/_/g, " ") || "Domestic tour"}
                     </span>
-                    <span className="rounded bg-teal-50 px-2.5 py-1 text-xs font-bold text-primary">
+                    <span className="rounded bg-[#eef3ff] px-2.5 py-1 text-xs font-bold text-primary">
                       {nights}N/{tour.durationDays}D
                     </span>
                     <span className="text-sm font-medium text-slate-500">
@@ -500,7 +500,7 @@ export function GlacialStylePackageDetail({
                 <button
                   type="button"
                   onClick={onViewBrochure}
-                  className="absolute right-3 top-3 rounded-full bg-white/95 px-3 py-2 text-xs font-bold text-slate-800 shadow-sm transition hover:-translate-y-0.5 hover:bg-teal-50 hover:text-primary sm:right-4 sm:top-4"
+                  className="absolute right-3 top-3 rounded-full bg-white/95 px-3 py-2 text-xs font-bold text-slate-800 shadow-sm transition hover:-translate-y-0.5 hover:bg-[#eef3ff] hover:text-primary sm:right-4 sm:top-4"
                 >
                   <BookOpen className="mr-1.5 inline h-3.5 w-3.5" />
                   View Trip Brochure
@@ -535,7 +535,7 @@ export function GlacialStylePackageDetail({
               </div>
             </section>
 
-            <section className="rounded-2xl border border-teal-100 bg-white p-4 shadow-[0_12px_28px_-20px_rgba(15,118,110,0.48)] xl:hidden">
+            <section className="rounded-2xl border border-[#dbe6ff] bg-white p-4 shadow-[0_12px_28px_-20px_rgba(7, 69, 217,0.48)] xl:hidden">
               <div>
                 <p className="text-[10px] font-extrabold uppercase tracking-[0.16em] text-primary">Your trip, your way</p>
                 <h2 className="mt-1 text-base font-extrabold text-[#172033]">Pick a date and you&apos;re ready</h2>
@@ -570,7 +570,7 @@ export function GlacialStylePackageDetail({
                   onChange={onChangeTravellerRooms}
                 />
               </div>
-              <p className="mt-3 flex items-center gap-1.5 text-[11px] font-medium text-emerald-700"><ShieldCheck className="h-4 w-4" /> Free date changes before confirmation</p>
+              <p className="mt-3 flex items-center gap-1.5 text-[11px] font-medium text-[#0745d9]"><ShieldCheck className="h-4 w-4" /> Free date changes before confirmation</p>
             </section>
 
             <section className="grid grid-cols-2 gap-2 rounded-xl border border-slate-200 bg-white p-3 shadow-sm sm:gap-3 sm:px-5 sm:py-4 lg:grid-cols-4">
@@ -663,7 +663,7 @@ export function GlacialStylePackageDetail({
                       ))}
                     </div>
                     <div className="mt-5 h-2 w-full overflow-hidden rounded-full bg-slate-100">
-                      <span className="block h-full w-2/3 rounded-full bg-gradient-to-r from-[#0d9488] via-[#5eead4] to-[#0d9488] animate-[pulse_1.4s_ease-in-out_infinite]" />
+                      <span className="block h-full w-2/3 rounded-full bg-gradient-to-r from-[#0745d9] via-[#9db9ee] to-[#0745d9] animate-[pulse_1.4s_ease-in-out_infinite]" />
                     </div>
                   </div>
                 </div>
@@ -804,7 +804,7 @@ export function GlacialStylePackageDetail({
                                   <span>{cab.seats} seater</span>
                                 ) : null}
                                 {cab?.desc ? <span>{cab.desc}</span> : null}
-                                <span className="text-emerald-600">
+                                <span className="text-[#0745d9]">
                                   Private transfer
                                 </span>
                               </div>
@@ -814,7 +814,7 @@ export function GlacialStylePackageDetail({
                             <button
                               type="button"
                               onClick={onChangeCab}
-                              className="justify-self-end rounded-xl bg-teal-50 px-3 py-2 text-xs font-bold text-primary transition hover:bg-teal-100 lg:self-center"
+                              className="justify-self-end rounded-xl bg-[#eef3ff] px-3 py-2 text-xs font-bold text-primary transition hover:bg-[#dbe6ff] lg:self-center"
                             >
                               Change vehicle{" "}
                               <span aria-hidden="true" className="ml-1">
@@ -982,7 +982,7 @@ export function GlacialStylePackageDetail({
                                     onClick={() =>
                                       onChangeHotel(stayForDay.index)
                                     }
-                                    className="shrink-0 rounded-lg bg-teal-50 px-2 py-1.5 text-xs font-bold text-primary"
+                                    className="shrink-0 rounded-lg bg-[#eef3ff] px-2 py-1.5 text-xs font-bold text-primary"
                                   >
                                     Change hotel{" "}
                                     <span aria-hidden="true">↗</span>
@@ -1014,7 +1014,7 @@ export function GlacialStylePackageDetail({
                                         key={amenity}
                                         className="inline-flex items-center gap-1 text-[11px] font-medium text-slate-600"
                                       >
-                                        <CircleCheck className="h-3.5 w-3.5 text-[#1b9c5a]" />
+                                        <CircleCheck className="h-3.5 w-3.5 text-[#0745d9]" />
                                         {amenity}
                                       </span>
                                     ))}
@@ -1065,7 +1065,7 @@ export function GlacialStylePackageDetail({
                   Hierarchy: headline total → line items → EMI & Offers slot.
                   Figures are unchanged; only the structure was extracted into
                   the reusable pricing kit. */}
-              <div className="mt-3 rounded-xl border border-teal-100 bg-gradient-to-b from-teal-50/80 to-white p-4">
+              <div className="mt-3 rounded-xl border border-[#dbe6ff] bg-gradient-to-b from-[#eef3ff]/80 to-white p-4">
                 {hasPrice ? (
                   <>
                     <p className="text-[11px] font-semibold uppercase tracking-wide text-[#667085]">
@@ -1214,7 +1214,7 @@ export function GlacialStylePackageDetail({
                 </button>
                 <button
                   onClick={onBook}
-                  className="h-14 rounded-xl bg-gradient-to-r from-[#0d9488] to-[#FF5A00] text-base font-bold text-white shadow-[0_10px_22px_rgba(255,107,0,.2)] transition hover:-translate-y-0.5"
+                  className="h-14 rounded-xl bg-gradient-to-r from-[#0745d9] to-[#FF5A00] text-base font-bold text-white shadow-[0_10px_22px_rgba(255,107,0,.2)] transition hover:-translate-y-0.5"
                 >
                   Book Now
                 </button>
@@ -1241,7 +1241,7 @@ export function GlacialStylePackageDetail({
           </aside>
         </div>
       </div>
-      <div className="fixed inset-x-0 bottom-0 z-50 border-t border-teal-100 bg-white/95 px-3 py-2.5 shadow-[0_-10px_30px_rgba(15,23,42,0.10)] backdrop-blur xl:hidden" style={{ paddingBottom: "max(0.625rem, env(safe-area-inset-bottom))" }}>
+      <div className="fixed inset-x-0 bottom-0 z-50 border-t border-[#dbe6ff] bg-white/95 px-3 py-2.5 shadow-[0_-10px_30px_rgba(15,23,42,0.10)] backdrop-blur xl:hidden" style={{ paddingBottom: "max(0.625rem, env(safe-area-inset-bottom))" }}>
         <div className="mx-auto flex max-w-[640px] items-center gap-3">
           <div className="min-w-0 flex-1">
             <p className="text-[10px] font-semibold text-slate-500">Starts from</p>
@@ -1250,7 +1250,7 @@ export function GlacialStylePackageDetail({
           <button
             type="button"
             onClick={onBook}
-            className="flex h-12 shrink-0 items-center gap-2 rounded-xl bg-gradient-to-r from-[#0d9488] to-[#0f766e] px-5 text-sm font-extrabold text-white shadow-[0_8px_18px_-8px_rgba(15,118,110,0.75)] active:scale-[0.98]"
+            className="flex h-12 shrink-0 items-center gap-2 rounded-xl bg-gradient-to-r from-[#0745d9] to-[#0745d9] px-5 text-sm font-extrabold text-white shadow-[0_8px_18px_-8px_rgba(7, 69, 217,0.75)] active:scale-[0.98]"
           >
             Book this trip <ChevronRight className="h-4 w-4" />
           </button>

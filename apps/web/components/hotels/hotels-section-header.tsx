@@ -19,7 +19,7 @@ export function HotelsSectionHeader({
     <div className={cn("flex flex-col gap-4 md:flex-row md:items-end md:justify-between", className)}>
       <div className="max-w-2xl">
         {eyebrow ? (
-          <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#0f766e]">{eyebrow}</p>
+          <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#0745d9]">{eyebrow}</p>
         ) : null}
         <h2 className="mt-2 font-display text-3xl font-bold tracking-[-0.03em] text-[#15202b] sm:text-4xl">
           {title}

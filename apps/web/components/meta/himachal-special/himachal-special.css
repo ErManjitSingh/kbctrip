@@ -11,9 +11,9 @@
   --hs1-muted: #64748b;
   --hs1-line: #e2e8f0;
   --hs1-bg: #f8fafc;
-  --hs1-green: #059669;
+  --hs1-green: #0745d9;
   --hs1-green-soft: #ecfdf5;
-  --hs1-teal: #ccfbf1;
+  --hs1-teal: #dbe6ff;
   color: #111827;
   background: #fff;
   font-family: var(--font-plus-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
@@ -288,7 +288,7 @@
   background: #ea4335;
 }
 .hs1-review-logo.ta {
-  background: #34e0a1;
+  background: #9db9ee;
   color: #0f172a;
 }
 .hs1-review-logo.fb {
@@ -443,7 +443,7 @@
   z-index: 2;
   padding: 0.32rem 0.65rem;
   border-radius: 999px;
-  background: #065f46;
+  background: #0636b0;
   color: #fff;
   font-size: 0.75rem;
   font-weight: 700;
@@ -551,7 +551,7 @@
   height: 36px;
   border-radius: 999px;
   background: var(--hs1-teal);
-  color: #0f766e;
+  color: #0745d9;
   display: grid;
   place-items: center;
 }
@@ -576,7 +576,7 @@
 .hs1-card-highlights {
   position: relative;
   background: var(--hs1-green-soft);
-  border: 1px solid #d1fae5;
+  border: 1px solid #dbe6ff;
   border-radius: 0.75rem;
   padding: 0.75rem 0.85rem;
   overflow: hidden;
@@ -590,10 +590,10 @@
 .hs1-card-highlights-head strong {
   font-size: 0.82rem;
   font-weight: 800;
-  color: #047857;
+  color: #0636b0;
 }
 .hs1-card-mtn {
-  color: #059669;
+  color: #0745d9;
   flex: 0 0 auto;
 }
 .hs1-card-highlights ul {
@@ -608,7 +608,7 @@
   align-items: flex-start;
   gap: 0.45rem;
   font-size: 0.8rem;
-  color: #065f46;
+  color: #0636b0;
   line-height: 1.4;
   font-weight: 500;
 }
@@ -658,7 +658,7 @@
   min-height: 40px;
 }
 .hs1-card-details:hover {
-  color: #047857;
+  color: #0636b0;
 }
 
 /* Expanded itinerary + actions */
@@ -985,7 +985,7 @@
   border: none;
 }
 .hs1-sticky-wa:hover {
-  background: #0f766e;
+  background: #0745d9;
 }
 .hs1-sticky-trust {
   margin: 0;
@@ -998,7 +998,7 @@
   color: #64748b;
 }
 .hs1-sticky-trust svg {
-  color: #059669;
+  color: #0745d9;
   flex: 0 0 auto;
 }
 

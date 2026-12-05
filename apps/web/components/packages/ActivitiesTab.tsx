@@ -63,7 +63,7 @@ function computeActTotal(act: DayActivity, eff: number, totalGuests: number): nu
 }
 
 const DIFF_COLOR: Record<string, string> = {
-  Easy:     "bg-emerald-50 text-emerald-700",
+  Easy:     "bg-[#eef3ff] text-[#0745d9]",
   Moderate: "bg-amber-50 text-amber-700",
   Hard:     "bg-red-50 text-red-700",
   Expert:   "bg-purple-50 text-purple-700",
@@ -114,15 +114,15 @@ function SightseeingRow({
       isLocked
         ? "border-[#f0f0f0] bg-[#fafafa]"
         : on
-          ? "border-primary/30 bg-teal-50/40 shadow-[0_2px_10px_-4px_rgba(15,118,110,0.2)]"
+          ? "border-primary/30 bg-[#eef3ff]/40 shadow-[0_2px_10px_-4px_rgba(7, 69, 217,0.2)]"
           : "border-[#e8e8e8] bg-white hover:border-[#d0d0d0] hover:shadow-sm",
     )}>
       {/* Icon */}
       <div className={cn(
         "mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-lg",
-        isLocked ? "bg-emerald-50" : "bg-[#f5f5f5]",
+        isLocked ? "bg-[#eef3ff]" : "bg-[#f5f5f5]",
       )}>
-        <Footprints className={cn("h-4 w-4", isLocked ? "text-emerald-600" : "text-[#616161]")} aria-hidden />
+        <Footprints className={cn("h-4 w-4", isLocked ? "text-[#0745d9]" : "text-[#616161]")} aria-hidden />
       </div>
 
       {/* Content */}
@@ -130,7 +130,7 @@ function SightseeingRow({
         <div className="flex flex-wrap items-center gap-1.5">
           <p className="text-[12px] font-semibold text-[#1a1a1a]">{spot.name}</p>
           {isLocked && (
-            <span className="inline-flex items-center gap-0.5 rounded-full bg-emerald-50 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wide text-emerald-700">
+            <span className="inline-flex items-center gap-0.5 rounded-full bg-[#eef3ff] px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wide text-[#0745d9]">
               <Lock className="h-2.5 w-2.5" />Included
             </span>
           )}
@@ -154,12 +154,12 @@ function SightseeingRow({
       {/* Price + toggle */}
       <div className="shrink-0 text-right">
         {isLocked ? (
-          <p className="text-[11px] font-semibold text-emerald-700">Free</p>
+          <p className="text-[11px] font-semibold text-[#0745d9]">Free</p>
         ) : (
           <>
             <p className={cn(
               "text-[11px] font-semibold",
-              isFree ? "text-emerald-700" : "text-primary",
+              isFree ? "text-[#0745d9]" : "text-primary",
             )}>
               {isFree ? "Free" : `+₹${fmtINR(total)}`}
             </p>
@@ -193,7 +193,7 @@ function ActivityRow({
   return (
     <div className={cn(
       "overflow-hidden rounded-xl border-[1.5px] transition duration-200",
-      on ? "border-primary/30 bg-teal-50/40 shadow-[0_2px_10px_-4px_rgba(15,118,110,0.2)]" : "border-[#e8e8e8] bg-white hover:border-[#d0d0d0] hover:shadow-sm",
+      on ? "border-primary/30 bg-[#eef3ff]/40 shadow-[0_2px_10px_-4px_rgba(7, 69, 217,0.2)]" : "border-[#e8e8e8] bg-white hover:border-[#d0d0d0] hover:shadow-sm",
     )}>
       <div className="flex items-start gap-3 p-3.5">
         {/* Activity image */}
@@ -207,7 +207,7 @@ function ActivityRow({
               sizes="80px"
             />
           ) : (
-            <div className="flex h-full w-full items-center justify-center bg-teal-50">
+            <div className="flex h-full w-full items-center justify-center bg-[#eef3ff]">
               <Zap className="h-6 w-6 text-primary/40" aria-hidden />
             </div>
           )}
@@ -312,7 +312,7 @@ function DaySection({
             </span>
           )}
           {includedSight.length > 0 && (
-            <span className="text-[10px] text-emerald-700">
+            <span className="text-[10px] text-[#0745d9]">
               {includedSight.length} included
             </span>
           )}
@@ -423,7 +423,7 @@ export function ActivitiesTab({
             transition={{ duration: 0.2 }}
             className="overflow-hidden"
           >
-            <div className="mb-4 flex items-center justify-between rounded-2xl border border-primary/15 bg-gradient-to-r from-teal-50 to-teal-50/60 px-4 py-3 text-[12px] shadow-[0_2px_10px_-6px_rgba(15,118,110,0.25)]">
+            <div className="mb-4 flex items-center justify-between rounded-2xl border border-primary/15 bg-gradient-to-r from-[#eef3ff] to-[#eef3ff]/60 px-4 py-3 text-[12px] shadow-[0_2px_10px_-6px_rgba(7, 69, 217,0.25)]">
               <span className="font-medium text-[#424242]">
                 {totalSelected} item{totalSelected !== 1 ? "s" : ""} selected
               </span>

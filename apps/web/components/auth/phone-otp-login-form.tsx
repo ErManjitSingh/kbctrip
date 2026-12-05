@@ -135,7 +135,7 @@ export function PhoneOtpLoginForm({ redirectTo = "/account", onAuthComplete }: P
         </div>
       ) : null}
 
-      {info ? <p className="text-[12px] font-medium text-emerald-700">{info}</p> : null}
+      {info ? <p className="text-[12px] font-medium text-[#0745d9]">{info}</p> : null}
       {error ? <p className="text-[12px] font-medium text-red-600">{error}</p> : null}
 
       <Button

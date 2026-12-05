@@ -310,7 +310,7 @@ export default function PartnerQuotesContent() {
     if (receipt) {
       return (
         <div className="space-y-4 px-4 py-6 text-center sm:px-5">
-          <span className="mx-auto grid h-14 w-14 place-items-center rounded-full bg-emerald-50 text-emerald-600">
+          <span className="mx-auto grid h-14 w-14 place-items-center rounded-full bg-[#eef3ff] text-[#0745d9]">
             <CheckCircle2 className="h-7 w-7" />
           </span>
           <div>
@@ -318,9 +318,9 @@ export default function PartnerQuotesContent() {
             <p className="mt-1 text-sm text-slate-600">
               Guest will see your fare for <strong>{receipt.route}</strong>.
             </p>
-            <p className="mt-2 text-2xl font-black text-[#0f766e]">{formatMoney(receipt.amount)}</p>
+            <p className="mt-2 text-2xl font-black text-[#0745d9]">{formatMoney(receipt.amount)}</p>
           </div>
-          <p className="rounded-xl bg-emerald-50 px-3 py-2.5 text-[12px] font-medium text-emerald-800">
+          <p className="rounded-xl bg-[#eef3ff] px-3 py-2.5 text-[12px] font-medium text-[#0636b0]">
             We’ll notify you if the guest chooses your cab.
           </p>
           <div className="flex flex-col gap-2 sm:flex-row sm:justify-center">
@@ -330,7 +330,7 @@ export default function PartnerQuotesContent() {
                 setReceipt(null);
                 closeSheet();
               }}
-              className="inline-flex min-h-11 items-center justify-center rounded-xl bg-[#0f766e] px-5 text-sm font-extrabold text-white"
+              className="inline-flex min-h-11 items-center justify-center rounded-xl bg-[#0745d9] px-5 text-sm font-extrabold text-white"
             >
               Back to trip requests
             </button>
@@ -362,7 +362,7 @@ export default function PartnerQuotesContent() {
           </div>
           <div className="mt-3 grid gap-2 text-xs text-slate-600 sm:grid-cols-2">
             <p className="flex gap-2">
-              <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0f766e]" />
+              <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0745d9]" />
               <span>
                 <strong className="block text-[10px] uppercase text-slate-400">Pickup</strong>
                 {selected.pickup_address}
@@ -412,7 +412,7 @@ export default function PartnerQuotesContent() {
           <div>
             <div className="flex items-center justify-between gap-2">
               <label className="text-sm font-extrabold text-[#192131]">1. Choose your car</label>
-              <Link href="/cabs/partner/vehicles" className="text-[11px] font-bold text-[#0f766e]">
+              <Link href="/cabs/partner/vehicles" className="text-[11px] font-bold text-[#0745d9]">
                 My cars
               </Link>
             </div>
@@ -424,7 +424,7 @@ export default function PartnerQuotesContent() {
                 <p className="mt-1 text-[12px] text-amber-800/80">Turn a car on, then come back to reply.</p>
                 <Link
                   href="/cabs/partner/vehicles/new"
-                  className="mt-3 inline-flex min-h-11 items-center justify-center rounded-xl bg-[#0f766e] px-5 text-sm font-extrabold text-white"
+                  className="mt-3 inline-flex min-h-11 items-center justify-center rounded-xl bg-[#0745d9] px-5 text-sm font-extrabold text-white"
                 >
                   Add your first car
                 </Link>
@@ -443,10 +443,10 @@ export default function PartnerQuotesContent() {
                       className={cn(
                         "flex min-h-[4.5rem] flex-col items-center gap-1.5 rounded-xl border px-1.5 py-2 text-center transition sm:min-h-14 sm:flex-row sm:items-center sm:gap-2 sm:px-2.5 sm:py-2.5 sm:text-left",
                         active
-                          ? "border-[#0f766e] bg-teal-50"
+                          ? "border-[#0745d9] bg-[#eef3ff]"
                           : tooSmall
                             ? "cursor-not-allowed border-slate-100 bg-slate-50 opacity-50"
-                            : "border-slate-200 hover:border-teal-200",
+                            : "border-slate-200 hover:border-[#b8cbf7]",
                       )}
                     >
                       <div className="grid h-9 w-12 shrink-0 place-items-center overflow-hidden rounded-lg bg-white sm:h-10 sm:w-14">
@@ -484,18 +484,18 @@ export default function PartnerQuotesContent() {
                   setAmount(e.target.value);
                   setUsedSuggestedRate(false);
                 }}
-                className="mt-2 w-full rounded-xl border border-slate-200 px-3 py-3 text-base font-semibold outline-none focus:border-[#0f766e]"
+                className="mt-2 w-full rounded-xl border border-slate-200 px-3 py-3 text-base font-semibold outline-none focus:border-[#0745d9]"
                 placeholder="e.g. 4500"
               />
             </label>
-            <div className="mt-2 flex min-h-12 items-center justify-between gap-3 rounded-xl border border-emerald-100 bg-emerald-50/55 px-3 py-2.5">
+            <div className="mt-2 flex min-h-12 items-center justify-between gap-3 rounded-xl border border-[#dbe6ff] bg-[#eef3ff]/55 px-3 py-2.5">
               <span>
-                <span className="block text-[10px] font-extrabold uppercase tracking-wide text-emerald-700">
+                <span className="block text-[10px] font-extrabold uppercase tracking-wide text-[#0745d9]">
                   You receive (approx.)
                 </span>
-                <span className="block text-[11px] font-medium text-emerald-800/75">After platform fee &amp; tax</span>
+                <span className="block text-[11px] font-medium text-[#0636b0]/75">After platform fee &amp; tax</span>
               </span>
-              <strong className="shrink-0 text-base font-black text-emerald-800">
+              <strong className="shrink-0 text-base font-black text-[#0636b0]">
                 {payoutLoading ? "…" : payout !== null ? formatMoney(payout) : "—"}
               </strong>
             </div>
@@ -506,7 +506,7 @@ export default function PartnerQuotesContent() {
             <textarea
               value={message}
               onChange={(e) => setMessage(e.target.value)}
-              className="mt-2 min-h-20 w-full rounded-xl border border-slate-200 px-3 py-2.5 text-sm font-medium outline-none focus:border-[#0f766e]"
+              className="mt-2 min-h-20 w-full rounded-xl border border-slate-200 px-3 py-2.5 text-sm font-medium outline-none focus:border-[#0745d9]"
               placeholder="AC cab, experienced hill driver, etc."
             />
           </label>
@@ -528,7 +528,7 @@ export default function PartnerQuotesContent() {
                   type="datetime-local"
                   value={validUntil}
                   onChange={(e) => setValidUntil(e.target.value)}
-                  className="mt-1 w-full rounded-lg border border-slate-200 bg-white px-3 py-2.5 text-sm font-semibold outline-none focus:border-[#0f766e]"
+                  className="mt-1 w-full rounded-lg border border-slate-200 bg-white px-3 py-2.5 text-sm font-semibold outline-none focus:border-[#0745d9]"
                 />
               </label>
               {pricing && (
@@ -538,7 +538,7 @@ export default function PartnerQuotesContent() {
                   </span>
                   <button
                     type="button"
-                    className="font-extrabold text-[#0f766e]"
+                    className="font-extrabold text-[#0745d9]"
                     onClick={() => {
                       const suggested = suggestFare(selected.trip_type, pricing);
                       if (suggested) {
@@ -562,7 +562,7 @@ export default function PartnerQuotesContent() {
                       className={cn(
                         "rounded-full px-2.5 py-1 text-[10px] font-bold",
                         inclusions.includes(item)
-                          ? "bg-emerald-50 text-emerald-700 ring-1 ring-emerald-100"
+                          ? "bg-[#eef3ff] text-[#0745d9] ring-1 ring-[#dbe6ff]"
                           : "bg-white text-slate-400 ring-1 ring-slate-100",
                       )}
                     >
@@ -606,7 +606,7 @@ export default function PartnerQuotesContent() {
             <button
               disabled={saving || !cabId || activeFleet.length === 0}
               type="submit"
-              className="inline-flex min-h-12 flex-1 items-center justify-center rounded-xl bg-[#0f766e] px-5 text-sm font-extrabold text-white disabled:opacity-50"
+              className="inline-flex min-h-12 flex-1 items-center justify-center rounded-xl bg-[#0745d9] px-5 text-sm font-extrabold text-white disabled:opacity-50"
             >
               {saving ? "Sending…" : myQuote ? "Update quote" : "Send quote"}
             </button>
@@ -691,8 +691,8 @@ export default function PartnerQuotesContent() {
                     type="button"
                     onClick={() => openRequest(request)}
                     className={cn(
-                      "w-full px-4 py-3.5 text-left transition hover:bg-teal-50/60",
-                      active && "bg-teal-50",
+                      "w-full px-4 py-3.5 text-left transition hover:bg-[#eef3ff]/60",
+                      active && "bg-[#eef3ff]",
                     )}
                   >
                     <div className="flex items-start justify-between gap-2">
@@ -702,7 +702,7 @@ export default function PartnerQuotesContent() {
                       <span
                         className={cn(
                           "shrink-0 rounded-full px-2 py-0.5 text-[10px] font-extrabold",
-                          quoted ? "bg-emerald-50 text-emerald-700" : "bg-[#FFF3E0] text-[#E65100]",
+                          quoted ? "bg-[#eef3ff] text-[#0745d9]" : "bg-[#FFF3E0] text-[#E65100]",
                         )}
                       >
                         {quoted ? "Quoted" : "Needs reply"}
@@ -718,7 +718,7 @@ export default function PartnerQuotesContent() {
                         {deadlineLabel(request.quote_deadline_at)}
                       </span>
                       {quoted && (
-                        <span className="rounded bg-emerald-50 px-1.5 py-0.5 text-[10px] font-bold text-emerald-700">
+                        <span className="rounded bg-[#eef3ff] px-1.5 py-0.5 text-[10px] font-bold text-[#0745d9]">
                           {formatMoney(request.quotes[0].total_amount)} ·{" "}
                           {quoteStatusLabel(request.quotes[0].status)}
                         </span>
@@ -744,22 +744,22 @@ export default function PartnerQuotesContent() {
 
       {/* 2. Guest chose you */}
       {selectedByTravellerRequests.length > 0 ? (
-        <section className="overflow-hidden rounded-xl border border-emerald-200 bg-emerald-50/35 shadow-sm">
-          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-emerald-100 px-4 py-3">
+        <section className="overflow-hidden rounded-xl border border-[#b8cbf7] bg-[#eef3ff]/35 shadow-sm">
+          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#dbe6ff] px-4 py-3">
             <div className="flex items-center gap-2">
-              <span className="grid h-8 w-8 place-items-center rounded-lg bg-emerald-100 text-emerald-700">
+              <span className="grid h-8 w-8 place-items-center rounded-lg bg-[#dbe6ff] text-[#0745d9]">
                 <CheckCircle2 className="h-4 w-4" />
               </span>
               <div>
-                <h3 className="text-sm font-black text-emerald-950">Guest chose you</h3>
-                <p className="text-[11px] text-emerald-800/75">
+                <h3 className="text-sm font-black text-[#041f66]">Guest chose you</h3>
+                <p className="text-[11px] text-[#0636b0]/75">
                   Waiting for payment. You’ll see it under My trips when booked.
                 </p>
               </div>
             </div>
             <Link
               href="/cabs/partner/bookings"
-              className="rounded-full bg-white px-3 py-1.5 text-[11px] font-extrabold text-emerald-700 ring-1 ring-emerald-100"
+              className="rounded-full bg-white px-3 py-1.5 text-[11px] font-extrabold text-[#0745d9] ring-1 ring-[#dbe6ff]"
             >
               Check My trips →
             </Link>
@@ -768,7 +768,7 @@ export default function PartnerQuotesContent() {
             {selectedByTravellerRequests.map((request) => {
               const quote = request.quotes?.[0];
               return (
-                <article key={request.id} className="rounded-lg border border-emerald-100 bg-white px-3 py-3">
+                <article key={request.id} className="rounded-lg border border-[#dbe6ff] bg-white px-3 py-3">
                   <div className="flex items-start justify-between gap-2">
                     <div>
                       <strong className="block text-sm font-extrabold text-[#192131]">
@@ -779,7 +779,7 @@ export default function PartnerQuotesContent() {
                         {request.passengers === 1 ? "" : "s"}
                       </p>
                     </div>
-                    <span className="text-right text-sm font-black text-emerald-700">
+                    <span className="text-right text-sm font-black text-[#0745d9]">
                       {quote ? formatMoney(quote.total_amount) : "Selected"}
                     </span>
                   </div>

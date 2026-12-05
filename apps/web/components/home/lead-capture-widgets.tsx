@@ -178,8 +178,8 @@ function ExitIntentPopup() {
         <div className="px-6 pb-6 pt-4">
           {submitted ? (
             <div className="flex flex-col items-center gap-3 py-6 text-center">
-              <div className="flex h-16 w-16 items-center justify-center rounded-full bg-emerald-50">
-                <svg className="h-8 w-8 text-emerald-500" viewBox="0 0 24 24" fill="none">
+              <div className="flex h-16 w-16 items-center justify-center rounded-full bg-[#eef3ff]">
+                <svg className="h-8 w-8 text-[#0745d9]" viewBox="0 0 24 24" fill="none">
                   <circle cx="12" cy="12" r="10" fill="currentColor" fillOpacity="0.15"/>
                   <path d="M7 12.5l3.5 3.5 6.5-7" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/>
                 </svg>
@@ -313,7 +313,7 @@ function FloatingBestPrice() {
           </div>
           <div className="p-4">
             {submitted ? (
-              <p className="py-4 text-center text-sm font-bold text-emerald-600">
+              <p className="py-4 text-center text-sm font-bold text-[#0745d9]">
                 ✅ We&apos;ll call you shortly!
               </p>
             ) : (
@@ -480,7 +480,7 @@ function ChatbotWidget() {
             <div className="flex-1">
               <p className="text-[13px] font-bold text-white">Prana AI · KBC Trip</p>
               <div className="flex items-center gap-1">
-                <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                <span className="h-1.5 w-1.5 rounded-full bg-[#3d6be8]" />
                 <span className="text-[10px] text-white/80">Online · replies instantly</span>
               </div>
             </div>
@@ -577,7 +577,7 @@ function ChatbotWidget() {
       >
         {open ? <X className="h-6 w-6 text-white" /> : <MessageCircle className="h-7 w-7 text-white" strokeWidth={1.8} />}
         {badge && !open && (
-          <span className="absolute -right-0.5 -top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-emerald-500 text-[9px] font-black text-white">1</span>
+          <span className="absolute -right-0.5 -top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-[#0745d9] text-[9px] font-black text-white">1</span>
         )}
       </button>
 

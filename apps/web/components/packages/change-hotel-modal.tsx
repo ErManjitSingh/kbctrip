@@ -442,7 +442,7 @@ export function ChangeHotelModal({
 
             {mode === "room" && activeHotel ? (
               <main className="min-h-0 flex-1 overflow-y-auto bg-white">
-                <section className="border-b border-teal-100 bg-[#f0fdfa] px-5 pb-4 pt-5">
+                <section className="border-b border-[#dbe6ff] bg-[#f0fdfa] px-5 pb-4 pt-5">
                   <div className="flex flex-wrap items-center gap-2">
                     <h3 className="text-xl font-extrabold tracking-[-0.03em] text-[#172033]">
                       {activeHotel.name}
@@ -490,7 +490,7 @@ export function ChangeHotelModal({
                         "rounded-lg px-3 py-1.5 text-xs font-semibold transition",
                         roomTab === id
                           ? "bg-primary font-bold text-white shadow-sm"
-                          : "text-slate-500 hover:bg-teal-50 hover:text-primary",
+                          : "text-slate-500 hover:bg-[#eef3ff] hover:text-primary",
                       )}
                     >
                       {label}
@@ -534,7 +534,7 @@ export function ChangeHotelModal({
                     <h4 className="text-lg font-extrabold text-[#172033]">
                       Location
                     </h4>
-                    <div className="mt-4 rounded-2xl border border-teal-100 bg-[#f0fdfa] p-5">
+                    <div className="mt-4 rounded-2xl border border-[#dbe6ff] bg-[#f0fdfa] p-5">
                       <MapPin className="h-6 w-6 text-primary" />
                       <p className="mt-3 text-base font-bold text-slate-800">
                         {activeHotel.name}
@@ -626,7 +626,7 @@ export function ChangeHotelModal({
                                     "flex w-full items-center justify-between gap-3 rounded-lg border px-3 py-2 text-left transition",
                                     pendingRoomPlan?.planId === plan.id
                                       ? "border-primary bg-[#fff2ea] ring-1 ring-primary/15"
-                                      : "border-transparent bg-[#f0fdfa] hover:border-teal-200 hover:bg-[#fff7f2]",
+                                      : "border-transparent bg-[#f0fdfa] hover:border-[#b8cbf7] hover:bg-[#fff7f2]",
                                   )}
                                 >
                                   <div className="min-w-0">
@@ -834,7 +834,7 @@ export function ChangeHotelModal({
                               <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-xs text-[#667085]">
                                 {(hotel.amenities ?? []).slice(0, 4).map((amenity) => (
                                   <span key={amenity} className="inline-flex items-center gap-1.5">
-                                    <Check className="h-3.5 w-3.5 text-[#1b9c5a]" />
+                                    <Check className="h-3.5 w-3.5 text-[#0745d9]" />
                                     {amenity}
                                   </span>
                                 ))}
@@ -850,7 +850,7 @@ export function ChangeHotelModal({
                                     <BedDouble className="h-3.5 w-3.5" />
                                     {room.roomType ? `${room.roomType} Room` : `${hotel.roomCount ?? 0} room type${(hotel.roomCount ?? 0) === 1 ? "" : "s"} available`}
                                   </p>
-                                  <p className="mt-0.5 inline-flex items-center gap-1 text-xs font-bold text-[#1b9c5a]">
+                                  <p className="mt-0.5 inline-flex items-center gap-1 text-xs font-bold text-[#0745d9]">
                                     <UtensilsCrossed className="h-3.5 w-3.5" />
                                     {friendlyMealPlanLabel(room.mealsIncluded)}
                                   </p>
@@ -872,7 +872,7 @@ export function ChangeHotelModal({
                                         delta > 0
                                           ? "text-primary"
                                           : delta < 0
-                                            ? "text-[#1b9c5a]"
+                                            ? "text-[#0745d9]"
                                             : "text-[#667085]",
                                       )}
                                     >
@@ -1018,7 +1018,7 @@ export function ChangeHotelModal({
                                                       roomImpact > 0
                                                         ? "text-primary"
                                                         : roomImpact < 0
-                                                          ? "text-[#1b9c5a]"
+                                                          ? "text-[#0745d9]"
                                                           : "text-[#98a2b3]",
                                                     )}
                                                   >
@@ -1038,7 +1038,7 @@ export function ChangeHotelModal({
                                                   <span>Sleeps {stayRoom.max_occupancy}</span>
                                                 ) : null}
                                               </span>
-                                              <span className="mt-1 inline-flex items-center gap-1 text-[10px] font-bold text-[#1b9c5a]">
+                                              <span className="mt-1 inline-flex items-center gap-1 text-[10px] font-bold text-[#0745d9]">
                                                 <UtensilsCrossed className="h-3 w-3" />
                                                 {friendlyMealPlanLabel(room.mealsIncluded)}
                                               </span>
@@ -1087,7 +1087,7 @@ export function ChangeHotelModal({
                 {hasPricedChange && mode !== "room" && (
                   <span className={cn(
                     "ml-auto hidden shrink-0 rounded-full px-2.5 py-1 text-[11px] font-extrabold sm:inline-flex",
-                    pendingDelta > 0 ? "bg-orange-100 text-primary" : pendingDelta < 0 ? "bg-emerald-100 text-emerald-700" : "bg-slate-100 text-slate-600",
+                    pendingDelta > 0 ? "bg-orange-100 text-primary" : pendingDelta < 0 ? "bg-[#dbe6ff] text-[#0745d9]" : "bg-slate-100 text-slate-600",
                   )}>
                     {pendingDelta === 0 ? "Same package price" : `${pendingDelta > 0 ? "+" : "−"}₹${fmtINR(Math.abs(pendingDelta))}`}
                   </span>

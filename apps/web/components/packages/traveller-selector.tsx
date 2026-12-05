@@ -75,7 +75,7 @@ function Stepper({
           onClick={onDec}
           disabled={value <= min}
           aria-label={`Decrease ${label}`}
-          className="grid h-8 w-8 place-items-center rounded-full border border-[#d5d8e0] text-[#5a5f72] transition hover:border-[#0f766e] hover:text-[#0f766e] disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:border-[#d5d8e0] disabled:hover:text-[#5a5f72]"
+          className="grid h-8 w-8 place-items-center rounded-full border border-[#d5d8e0] text-[#5a5f72] transition hover:border-[#0745d9] hover:text-[#0745d9] disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:border-[#d5d8e0] disabled:hover:text-[#5a5f72]"
         >
           <Minus className="h-3.5 w-3.5" strokeWidth={2.5} />
         </button>
@@ -87,7 +87,7 @@ function Stepper({
           onClick={onInc}
           disabled={value >= max}
           aria-label={`Increase ${label}`}
-          className="grid h-8 w-8 place-items-center rounded-full border border-[#0f766e] text-[#0f766e] transition hover:bg-[#0f766e] hover:text-white disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:bg-transparent disabled:hover:text-[#0f766e]"
+          className="grid h-8 w-8 place-items-center rounded-full border border-[#0745d9] text-[#0745d9] transition hover:bg-[#0745d9] hover:text-white disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:bg-transparent disabled:hover:text-[#0745d9]"
         >
           <Plus className="h-3.5 w-3.5" strokeWidth={2.5} />
         </button>
@@ -129,12 +129,12 @@ function ChildAgeSelector({
       <button
         type="button"
         onClick={() => setIsOpen(true)}
-        className="mt-2 flex items-center gap-2 rounded-lg border border-[#e4e7ed] bg-[#f8fafc] px-3 py-1.5 text-left transition hover:border-[#0f766e]/50"
+        className="mt-2 flex items-center gap-2 rounded-lg border border-[#e4e7ed] bg-[#f8fafc] px-3 py-1.5 text-left transition hover:border-[#0745d9]/50"
       >
         <span className="text-[11px] font-semibold text-[#5a5f72]">
           Child {index + 1} Age
         </span>
-        <span className="rounded-md border border-[#0f766e] bg-[#f0fdfa] px-2 py-0.5 text-[11px] font-bold text-[#0f766e]">
+        <span className="rounded-md border border-[#0745d9] bg-[#f0fdfa] px-2 py-0.5 text-[11px] font-bold text-[#0745d9]">
           {age} yr{age !== 1 ? "s" : ""}
         </span>
         <ChevronDown className="ml-auto h-3 w-3 text-[#9aa1ad]" />
@@ -158,8 +158,8 @@ function ChildAgeSelector({
               className={cn(
                 "grid h-7 min-w-[30px] place-items-center rounded-lg border text-[12px] font-semibold transition",
                 age === a
-                  ? "border-[#0f766e] bg-[#f0fdfa] text-[#0f766e]"
-                  : "border-[#e4e7ed] bg-white text-[#5a5f72] hover:border-[#0f766e]/50 hover:text-[#0f766e]",
+                  ? "border-[#0745d9] bg-[#f0fdfa] text-[#0745d9]"
+                  : "border-[#e4e7ed] bg-white text-[#5a5f72] hover:border-[#0745d9]/50 hover:text-[#0745d9]",
               )}
             >
               {a}
@@ -286,7 +286,7 @@ function RoomCard({
 
   // ── Expanded view ─────────────────────────────────────────────────────────
   return (
-    <div className="rounded-xl border border-[#0f766e]/30 bg-white shadow-sm">
+    <div className="rounded-xl border border-[#0745d9]/30 bg-white shadow-sm">
       {/* Room header */}
       <button
         type="button"
@@ -461,8 +461,8 @@ export function TravellerSelector({
         className={cn(
           "flex w-full items-center gap-3 text-left transition",
           compact
-            ? "hover:bg-teal-50/45 px-4 py-3 sm:px-5"
-            : "rounded-xl border border-[#e4e7ed] bg-[#f8fafc] px-3 min-h-14 hover:border-[#0f766e]/40",
+            ? "hover:bg-[#eef3ff]/45 px-4 py-3 sm:px-5"
+            : "rounded-xl border border-[#e4e7ed] bg-[#f8fafc] px-3 min-h-14 hover:border-[#0745d9]/40",
         )}
       >
         <Users
@@ -537,7 +537,7 @@ export function TravellerSelector({
               <button
                 type="button"
                 onClick={addRoom}
-                className="mt-3 flex w-full items-center justify-center gap-2 rounded-xl border-[1.5px] border-[#0f766e] bg-[#f0fdfa] py-3 text-[13px] font-bold text-[#0f766e] transition hover:bg-[#ccfbf1] hover:shadow-[0_6px_16px_-8px_rgba(15,118,110,0.55)] active:scale-[0.99]"
+                className="mt-3 flex w-full items-center justify-center gap-2 rounded-xl border-[1.5px] border-[#0745d9] bg-[#f0fdfa] py-3 text-[13px] font-bold text-[#0745d9] transition hover:bg-[#dbe6ff] hover:shadow-[0_6px_16px_-8px_rgba(7, 69, 217,0.55)] active:scale-[0.99]"
               >
                 <Plus className="h-4 w-4" strokeWidth={2.5} />
                 Add Another Room
@@ -559,7 +559,7 @@ export function TravellerSelector({
             <button
               type="button"
               onClick={handleApply}
-              className="flex h-11 w-full items-center justify-center rounded-xl bg-[#0f766e] text-[13px] font-bold text-white shadow-[0_6px_16px_-6px_rgba(15,118,110,0.5)] transition hover:bg-[#115e59]"
+              className="flex h-11 w-full items-center justify-center rounded-xl bg-[#0745d9] text-[13px] font-bold text-white shadow-[0_6px_16px_-6px_rgba(7, 69, 217,0.5)] transition hover:bg-[#0636b0]"
             >
               Apply
             </button>

@@ -174,14 +174,14 @@ function PhotoCategoryBlock({ catKey, label, images, required, done, isUploading
   isUploading?: boolean; onUpload: (f: FileList) => void; onRemove: (url: string) => void;
 }) {
   return (
-    <div className={cn("overflow-hidden rounded-xl border-2 transition-colors", done ? "border-green-300" : "border-slate-200")}>
-      <div className={cn("flex items-center justify-between px-4 py-3", done ? "bg-green-50" : "bg-slate-50")}>
+    <div className={cn("overflow-hidden rounded-xl border-2 transition-colors", done ? "border-[#8fadf0]" : "border-slate-200")}>
+      <div className={cn("flex items-center justify-between px-4 py-3", done ? "bg-[#eef3ff]" : "bg-slate-50")}>
         <div className="flex items-center gap-2.5">
           <Camera className="h-4 w-4 text-slate-500" />
           <p className="text-sm font-semibold text-slate-800">{label}</p>
           {required && <span className="rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-amber-700">Required</span>}
         </div>
-        <span className={cn("text-xs font-semibold", done ? "text-green-700" : "text-slate-400")}>
+        <span className={cn("text-xs font-semibold", done ? "text-[#0745d9]" : "text-slate-400")}>
           {images.length}/{MAX_PHOTOS} {done ? "✓" : `(min ${MIN_PHOTOS})`}
         </span>
       </div>

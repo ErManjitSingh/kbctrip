@@ -74,17 +74,17 @@ const CAB_DAY_PICKER_CLASSNAMES = {
   month_caption: "relative flex h-8 items-center justify-center",
   caption_label: "text-sm font-extrabold text-[#302934]",
   nav: "absolute inset-x-0 top-0 flex items-center justify-between",
-  button_previous: "grid h-8 w-8 place-items-center rounded-lg text-[#665d65] transition hover:bg-teal-50",
-  button_next: "grid h-8 w-8 place-items-center rounded-lg text-[#665d65] transition hover:bg-teal-50",
+  button_previous: "grid h-8 w-8 place-items-center rounded-lg text-[#665d65] transition hover:bg-[#eef3ff]",
+  button_next: "grid h-8 w-8 place-items-center rounded-lg text-[#665d65] transition hover:bg-[#eef3ff]",
   chevron: "h-4 w-4",
   month_grid: "w-full table-fixed border-collapse",
-  weekdays: "border-b border-teal-50",
+  weekdays: "border-b border-[#eef3ff]",
   weekday: "h-8 w-[14.285%] p-0 text-center text-[10px] font-bold text-[#a0969e]",
   week: "h-10",
   day: "h-10 w-[14.285%] p-0 text-center align-middle",
-  day_button: "mx-auto grid h-9 w-9 place-items-center rounded-lg text-sm font-semibold text-[#514953] transition hover:bg-teal-50",
-  selected: "[&>button]:bg-[#0f766e] [&>button]:text-white [&>button]:shadow-sm [&>button]:hover:bg-[#0d9488]",
-  today: "[&>button]:font-black [&>button]:text-[#0f766e]",
+  day_button: "mx-auto grid h-9 w-9 place-items-center rounded-lg text-sm font-semibold text-[#514953] transition hover:bg-[#eef3ff]",
+  selected: "[&>button]:bg-[#0745d9] [&>button]:text-white [&>button]:shadow-sm [&>button]:hover:bg-[#0745d9]",
+  today: "[&>button]:font-black [&>button]:text-[#0745d9]",
   disabled: "[&>button]:cursor-not-allowed [&>button]:text-[#d8d1d4] [&>button]:hover:bg-transparent",
   outside: "[&>button]:text-[#c9c2c6]",
 } as const;
@@ -572,7 +572,7 @@ export function CabsBookingExperience() {
             <div className="absolute inset-0 bg-[#0c1210]/75" />
           </div>
           <div className="relative z-10 mx-auto w-full max-w-[1120px] px-4 pb-16 pt-14 sm:px-6 sm:pb-20 sm:pt-16 lg:px-8">
-            <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#9ae8dc]">Private cabs</p>
+            <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#9db9ee]">Private cabs</p>
             <h1 className="mt-4 max-w-[14ch] text-[clamp(44px,5.4vw,72px)] font-bold leading-[0.96] tracking-[-0.05em]">Where are you going?</h1>
             <p className="mt-5 max-w-md text-[16px] leading-7 text-white/68">Airport, city, or a longer road. Post it once. Approved partners send the fare.</p>
             <form id="cab-booking-form" noValidate onFocus={() => trackOnce("cab_trip_form_started", "cab_trip_form_started", { ride_type: rideType })} onSubmit={submit} className="relative mt-10 flex w-full flex-col rounded-[28px] bg-white p-4 text-[#0c1210] shadow-[0_30px_80px_-36px_rgba(0,0,0,0.65)] sm:p-6">
@@ -595,7 +595,7 @@ export function CabsBookingExperience() {
                   const active = mobileStep === index || (index === 2 && mobileStep >= 2);
                   const done = mobileStep > index;
                   return (
-                    <li key={label} className={`rounded-lg px-2 py-1.5 text-center text-[10px] font-extrabold ${done || active ? "bg-teal-50 text-[#115e59]" : "bg-slate-50 text-slate-400"}`}>
+                    <li key={label} className={`rounded-lg px-2 py-1.5 text-center text-[10px] font-extrabold ${done || active ? "bg-[#eef3ff] text-[#0636b0]" : "bg-slate-50 text-slate-400"}`}>
                       {index + 1}. {label}
                     </li>
                   );
@@ -607,7 +607,7 @@ export function CabsBookingExperience() {
                 {/* Mobile: keep all 3 ride types in one row. */}
                 <div className="grid grid-cols-3 gap-2 sm:grid-cols-3">
                   {RIDE_TYPES.map(({ value, label, detail }) => (
-                    <label key={value} className={`cursor-pointer rounded-xl border p-2 transition ${rideType === value ? "border-[#0f766e] bg-teal-50 text-[#115e59]" : "border-[#ebe5e2] text-[#514953] hover:border-teal-200"}`}>
+                    <label key={value} className={`cursor-pointer rounded-xl border p-2 transition ${rideType === value ? "border-[#0745d9] bg-[#eef3ff] text-[#0636b0]" : "border-[#ebe5e2] text-[#514953] hover:border-[#b8cbf7]"}`}>
                       <input
                         className="sr-only"
                         type="radio"
@@ -629,9 +629,9 @@ export function CabsBookingExperience() {
 
               {routeDetailsUnlocked && rideType === "outstation" && (
                 <fieldset className={`order-3 mt-3 ${mobileStep !== 1 ? "hidden md:block" : ""}`}>
-                  <legend className="mb-1.5 text-sm font-bold text-[#403842]">Trip direction <span className="text-[#0f766e]">*</span></legend>
+                  <legend className="mb-1.5 text-sm font-bold text-[#403842]">Trip direction <span className="text-[#0745d9]">*</span></legend>
                   <div className="grid grid-cols-2 gap-2">
-                    <label className={`cursor-pointer rounded-xl border px-3 py-2 text-sm font-bold transition ${outstationDirection === "one_way" ? "border-[#0f766e] bg-teal-50 text-[#115e59]" : "border-[#ebe5e2]"}`}>
+                    <label className={`cursor-pointer rounded-xl border px-3 py-2 text-sm font-bold transition ${outstationDirection === "one_way" ? "border-[#0745d9] bg-[#eef3ff] text-[#0636b0]" : "border-[#ebe5e2]"}`}>
                       <input
                         className="sr-only"
                         type="radio"
@@ -642,7 +642,7 @@ export function CabsBookingExperience() {
                       One-way
                       <span className="mt-0.5 block text-xs font-normal text-[#766d74]">Drop at destination</span>
                     </label>
-                    <label className={`cursor-pointer rounded-xl border px-3 py-2 text-sm font-bold transition ${outstationDirection === "round_trip" ? "border-[#0f766e] bg-teal-50 text-[#115e59]" : "border-[#ebe5e2]"}`}>
+                    <label className={`cursor-pointer rounded-xl border px-3 py-2 text-sm font-bold transition ${outstationDirection === "round_trip" ? "border-[#0745d9] bg-[#eef3ff] text-[#0636b0]" : "border-[#ebe5e2]"}`}>
                       <input
                         className="sr-only"
                         type="radio"
@@ -665,24 +665,24 @@ export function CabsBookingExperience() {
                 <div>
                   <label htmlFor="cab-pickup" className="mb-1.5 block text-[13px] font-semibold text-[#3d4744]">Pickup</label>
                   <div className="relative">
-                    <MapPin className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#0f766e]" />
+                    <MapPin className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#0745d9]" />
                     <input id="cab-pickup" value={pickup} onChange={(event) => { setPickup(event.target.value); setPickupLocation(null); setLocationError(""); setSubmitted(false); }} placeholder="City or landmark" autoComplete="off" className="h-12 w-full rounded-2xl border border-[#e4ece8] bg-[#f6faf8] pl-10 pr-11 text-[15px] outline-none transition placeholder:text-[#8b9692] focus:border-[#0c1210] focus:bg-white focus:ring-4 focus:ring-black/5" />
-                    {pickupLoading ? <span role="status" aria-label="Loading pickup suggestions" className="absolute right-4 top-1/2 -translate-y-1/2"><span className="block h-4 w-4 animate-spin rounded-full border-2 border-teal-200 border-t-[#0f766e]" /></span> : <button type="button" onClick={useCurrentLocation} aria-label="Use current location" className="absolute right-2 top-1/2 grid h-8 w-8 -translate-y-1/2 place-items-center rounded-lg text-[#0f766e] hover:bg-teal-50 disabled:opacity-50" disabled={locating}>
+                    {pickupLoading ? <span role="status" aria-label="Loading pickup suggestions" className="absolute right-4 top-1/2 -translate-y-1/2"><span className="block h-4 w-4 animate-spin rounded-full border-2 border-[#b8cbf7] border-t-[#0745d9]" /></span> : <button type="button" onClick={useCurrentLocation} aria-label="Use current location" className="absolute right-2 top-1/2 grid h-8 w-8 -translate-y-1/2 place-items-center rounded-lg text-[#0745d9] hover:bg-[#eef3ff] disabled:opacity-50" disabled={locating}>
                       <LocateFixed className="h-4 w-4" />
                     </button>}
-                    {pickupSuggestions.length > 0 && <ul className="absolute inset-x-0 top-[calc(100%+6px)] z-30 overflow-hidden rounded-xl border border-teal-100 bg-white py-1 shadow-[0_18px_36px_-18px_rgba(12,18,16,0.35)]">{pickupSuggestions.map((place) => <li key={place.place_id}><button type="button" onClick={() => { setPickup(place.label); setPickupLocation(place); setPickupSuggestions([]); setLocationError(""); setSubmitted(false); }} className="flex w-full items-start gap-2 px-3 py-2.5 text-left hover:bg-teal-50"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#0f766e]" /><span><strong className="block text-sm text-[#403842]">{place.locality || place.label.split(",")[0]}</strong><small className="mt-0.5 block text-xs text-[#766d74]">{[place.district, place.state, place.country].filter(Boolean).join(", ") || place.label}</small></span></button></li>)}</ul>}
+                    {pickupSuggestions.length > 0 && <ul className="absolute inset-x-0 top-[calc(100%+6px)] z-30 overflow-hidden rounded-xl border border-[#dbe6ff] bg-white py-1 shadow-[0_18px_36px_-18px_rgba(12,18,16,0.35)]">{pickupSuggestions.map((place) => <li key={place.place_id}><button type="button" onClick={() => { setPickup(place.label); setPickupLocation(place); setPickupSuggestions([]); setLocationError(""); setSubmitted(false); }} className="flex w-full items-start gap-2 px-3 py-2.5 text-left hover:bg-[#eef3ff]"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#0745d9]" /><span><strong className="block text-sm text-[#403842]">{place.locality || place.label.split(",")[0]}</strong><small className="mt-0.5 block text-xs text-[#766d74]">{[place.district, place.state, place.country].filter(Boolean).join(", ") || place.label}</small></span></button></li>)}</ul>}
                   </div>
                 </div>
-                <button type="button" onClick={swapRoute} aria-label="Swap pickup and drop locations" className="mx-auto grid h-8 w-8 place-items-center rounded-full border border-[#d7e2dd] bg-white text-[#0f766e] shadow-sm transition hover:bg-[#f3f7f5] md:mb-2">
+                <button type="button" onClick={swapRoute} aria-label="Swap pickup and drop locations" className="mx-auto grid h-8 w-8 place-items-center rounded-full border border-[#d7e2dd] bg-white text-[#0745d9] shadow-sm transition hover:bg-[#f3f7f5] md:mb-2">
                   <SwitchCamera className="h-3.5 w-3.5 rotate-90" />
                 </button>
                 <div>
                   <label htmlFor="cab-drop" className="mb-1.5 block text-[13px] font-semibold text-[#3d4744]">{rideType === "hourly" ? "Area" : "Drop"}</label>
                   <div className="relative">
-                    <MapPin className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#0f766e]" />
+                    <MapPin className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#0745d9]" />
                     <input id="cab-drop" value={drop} onChange={(event) => { setDrop(event.target.value); setDropLocation(null); setLocationError(""); setSubmitted(false); }} placeholder="City or landmark" autoComplete="off" className="h-12 w-full rounded-2xl border border-[#e4ece8] bg-[#f6faf8] pl-10 pr-4 text-[15px] outline-none transition placeholder:text-[#8b9692] focus:border-[#0c1210] focus:bg-white focus:ring-4 focus:ring-black/5" />
-                    {dropLoading && <span role="status" aria-label="Loading destination suggestions" className="absolute right-4 top-1/2 -translate-y-1/2"><span className="block h-4 w-4 animate-spin rounded-full border-2 border-teal-200 border-t-[#0f766e]" /></span>}
-                    {dropSuggestions.length > 0 && <ul className="absolute inset-x-0 top-[calc(100%+6px)] z-30 overflow-hidden rounded-xl border border-teal-100 bg-white py-1 shadow-[0_18px_36px_-18px_rgba(12,18,16,0.35)]">{dropSuggestions.map((place) => <li key={place.place_id}><button type="button" onClick={() => { setDrop(place.label); setDropLocation(place); setDropSuggestions([]); setLocationError(""); setSubmitted(false); }} className="flex w-full items-start gap-2 px-3 py-2.5 text-left hover:bg-teal-50"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#0f766e]" /><span><strong className="block text-sm text-[#403842]">{place.locality || place.label.split(",")[0]}</strong><small className="mt-0.5 block text-xs text-[#766d74]">{[place.district, place.state, place.country].filter(Boolean).join(", ") || place.label}</small></span></button></li>)}</ul>}
+                    {dropLoading && <span role="status" aria-label="Loading destination suggestions" className="absolute right-4 top-1/2 -translate-y-1/2"><span className="block h-4 w-4 animate-spin rounded-full border-2 border-[#b8cbf7] border-t-[#0745d9]" /></span>}
+                    {dropSuggestions.length > 0 && <ul className="absolute inset-x-0 top-[calc(100%+6px)] z-30 overflow-hidden rounded-xl border border-[#dbe6ff] bg-white py-1 shadow-[0_18px_36px_-18px_rgba(12,18,16,0.35)]">{dropSuggestions.map((place) => <li key={place.place_id}><button type="button" onClick={() => { setDrop(place.label); setDropLocation(place); setDropSuggestions([]); setLocationError(""); setSubmitted(false); }} className="flex w-full items-start gap-2 px-3 py-2.5 text-left hover:bg-[#eef3ff]"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#0745d9]" /><span><strong className="block text-sm text-[#403842]">{place.locality || place.label.split(",")[0]}</strong><small className="mt-0.5 block text-xs text-[#766d74]">{[place.district, place.state, place.country].filter(Boolean).join(", ") || place.label}</small></span></button></li>)}</ul>}
                   </div>
                 </div>
                 <div className="hidden md:block">
@@ -698,12 +698,12 @@ export function CabsBookingExperience() {
                 </div>
                 <p className="hidden text-center text-[12px] leading-5 text-[#7c8682] md:col-span-4 md:block">Nothing is booked until you choose a quote.</p>
               </div>
-              {(routeLoading || routeEstimate) && <div className={`order-4 mt-3 flex items-center justify-between gap-3 rounded-xl border border-emerald-100 bg-emerald-50/60 px-3 py-2.5 ${mobileStep > 0 ? "hidden md:flex" : ""}`}><span className="flex items-center gap-2 text-xs font-bold text-emerald-800"><MapPin className="h-4 w-4 text-emerald-600" />{routeLoading ? "Calculating driving distance…" : "Driving route ready"}</span>{routeEstimate && <strong className="text-xs text-emerald-900">{routeEstimate.distance_km.toLocaleString("en-IN", { maximumFractionDigits: 1 })} km · about {routeEstimate.duration_minutes < 60 ? `${routeEstimate.duration_minutes} min` : `${Math.floor(routeEstimate.duration_minutes / 60)}h ${routeEstimate.duration_minutes % 60 ? `${routeEstimate.duration_minutes % 60}m` : ""}`}</strong>}</div>}
+              {(routeLoading || routeEstimate) && <div className={`order-4 mt-3 flex items-center justify-between gap-3 rounded-xl border border-[#dbe6ff] bg-[#eef3ff]/60 px-3 py-2.5 ${mobileStep > 0 ? "hidden md:flex" : ""}`}><span className="flex items-center gap-2 text-xs font-bold text-[#0636b0]"><MapPin className="h-4 w-4 text-[#0745d9]" />{routeLoading ? "Calculating driving distance…" : "Driving route ready"}</span>{routeEstimate && <strong className="text-xs text-[#052a8a]">{routeEstimate.distance_km.toLocaleString("en-IN", { maximumFractionDigits: 1 })} km · about {routeEstimate.duration_minutes < 60 ? `${routeEstimate.duration_minutes} min` : `${Math.floor(routeEstimate.duration_minutes / 60)}h ${routeEstimate.duration_minutes % 60 ? `${routeEstimate.duration_minutes % 60}m` : ""}`}</strong>}</div>}
 
               {routeDetailsUnlocked && <>
               <section aria-label="Number of travellers" className={`order-8 mt-3 flex items-center justify-between gap-4 rounded-xl border border-[#eee3dc] bg-[#f3f7f5] px-3 py-2 sm:px-3.5 ${mobileStep !== 1 ? "hidden md:flex" : ""}`}>
-                <span className="flex items-center gap-2"><span className="grid h-10 w-10 place-items-center rounded-lg bg-white text-[#0f766e] shadow-sm"><UserRoundCheck className="h-4 w-4" /></span><span className="flex items-baseline gap-1.5"><strong className="text-sm text-[#403842]">Travellers</strong><small className="text-xs text-[#766d74]">incl. children</small></span></span>
-                <span className="flex items-center gap-1.5"><button type="button" onClick={() => setTravellers((count) => Math.max(1, count - 1))} disabled={travellers <= 1} aria-label="Remove traveller" className="grid h-11 w-11 place-items-center rounded-xl border border-[#e4dcd8] bg-white text-[#655b64] transition hover:border-teal-300 hover:text-[#0f766e] disabled:cursor-not-allowed disabled:opacity-35"><Minus className="h-4 w-4" /></button><output aria-live="polite" className="min-w-7 text-center text-sm font-extrabold text-[#302934]">{travellers}</output><button type="button" onClick={() => setTravellers((count) => Math.min(50, count + 1))} aria-label="Add traveller" className="grid h-11 w-11 place-items-center rounded-xl border border-teal-200 bg-white text-[#0f766e] transition hover:bg-teal-50"><Plus className="h-4 w-4" /></button></span>
+                <span className="flex items-center gap-2"><span className="grid h-10 w-10 place-items-center rounded-lg bg-white text-[#0745d9] shadow-sm"><UserRoundCheck className="h-4 w-4" /></span><span className="flex items-baseline gap-1.5"><strong className="text-sm text-[#403842]">Travellers</strong><small className="text-xs text-[#766d74]">incl. children</small></span></span>
+                <span className="flex items-center gap-1.5"><button type="button" onClick={() => setTravellers((count) => Math.max(1, count - 1))} disabled={travellers <= 1} aria-label="Remove traveller" className="grid h-11 w-11 place-items-center rounded-xl border border-[#e4dcd8] bg-white text-[#655b64] transition hover:border-[#8fadf0] hover:text-[#0745d9] disabled:cursor-not-allowed disabled:opacity-35"><Minus className="h-4 w-4" /></button><output aria-live="polite" className="min-w-7 text-center text-sm font-extrabold text-[#302934]">{travellers}</output><button type="button" onClick={() => setTravellers((count) => Math.min(50, count + 1))} aria-label="Add traveller" className="grid h-11 w-11 place-items-center rounded-xl border border-[#b8cbf7] bg-white text-[#0745d9] transition hover:bg-[#eef3ff]"><Plus className="h-4 w-4" /></button></span>
               </section>
 
               <fieldset className={`order-8 mt-3 ${mobileStep !== 1 ? "hidden md:block" : ""}`}>
@@ -722,8 +722,8 @@ export function CabsBookingExperience() {
                         key={value}
                         className={`relative flex cursor-pointer flex-col overflow-hidden rounded-2xl border bg-white transition ${
                           selected
-                            ? "border-[#0f766e] ring-2 ring-teal-100"
-                            : "border-[#d7e2de] hover:border-teal-200"
+                            ? "border-[#0745d9] ring-2 ring-[#dbe6ff]"
+                            : "border-[#d7e2de] hover:border-[#b8cbf7]"
                         }`}
                       >
                         <input
@@ -752,7 +752,7 @@ export function CabsBookingExperience() {
                           />
                           <span className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent" />
                           {selected && (
-                            <span className="absolute right-2 top-2 grid h-5 w-5 place-items-center rounded-full bg-[#0f766e] text-white shadow-sm">
+                            <span className="absolute right-2 top-2 grid h-5 w-5 place-items-center rounded-full bg-[#0745d9] text-white shadow-sm">
                               <Check className="h-3 w-3" strokeWidth={3} />
                             </span>
                           )}
@@ -760,8 +760,8 @@ export function CabsBookingExperience() {
                             {label}
                           </strong>
                         </span>
-                        <span className={`border-t px-2 py-2 text-center ${selected ? "border-teal-100 bg-teal-50/70" : "border-[#e8f0ed]"}`}>
-                          <small className={`block text-[10px] font-semibold ${selected ? "text-[#115e59]" : "text-[#5c6662]"}`}>
+                        <span className={`border-t px-2 py-2 text-center ${selected ? "border-[#dbe6ff] bg-[#eef3ff]/70" : "border-[#e8f0ed]"}`}>
+                          <small className={`block text-[10px] font-semibold ${selected ? "text-[#0636b0]" : "text-[#5c6662]"}`}>
                             {seats}
                           </small>
                         </span>
@@ -773,7 +773,7 @@ export function CabsBookingExperience() {
                   <button
                     type="button"
                     onClick={() => setShowAllCabTypes((open) => !open)}
-                    className="mt-2.5 inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-xl border border-dashed border-teal-200 bg-teal-50/40 text-sm font-extrabold text-[#115e59] transition hover:bg-teal-50 sm:w-auto sm:px-4"
+                    className="mt-2.5 inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-xl border border-dashed border-[#b8cbf7] bg-[#eef3ff]/40 text-sm font-extrabold text-[#0636b0] transition hover:bg-[#eef3ff] sm:w-auto sm:px-4"
                   >
                     {showAllCabTypes
                       ? "Show less"
@@ -782,17 +782,17 @@ export function CabsBookingExperience() {
                   </button>
                 )}
                 {preferredCategories.length > 0 && (
-                  <p className="mt-2 text-[11px] font-semibold text-[#115e59]">
+                  <p className="mt-2 text-[11px] font-semibold text-[#0636b0]">
                     {preferredCategories.length} selected · leave empty for any cab type
                   </p>
                 )}
               </fieldset>
 
               <fieldset className={`order-5 mt-3 ${mobileStep !== 1 ? "hidden md:block" : ""}`}>
-                <legend className="mb-1.5 text-sm font-bold text-[#403842]">Pickup time <span className="text-[#0f766e]">*</span></legend>
+                <legend className="mb-1.5 text-sm font-bold text-[#403842]">Pickup time <span className="text-[#0745d9]">*</span></legend>
                 <div className="grid grid-cols-2 gap-2">
-                  <label className={`cursor-pointer rounded-xl border px-3 py-2 text-sm font-bold transition ${scheduleMode === "now" ? "border-[#0f766e] bg-teal-50 text-[#115e59]" : "border-[#ebe5e2]"}`}><input className="sr-only" type="radio" name="schedule" checked={scheduleMode === "now"} onChange={() => { setScheduleMode("now"); setSubmitted(false); }} />ASAP (~20 min) <span className="mt-0.5 block text-xs font-normal text-[#766d74]">Soonest partner pickup</span></label>
-                  <label className={`cursor-pointer rounded-xl border px-3 py-2 text-sm font-bold transition ${scheduleMode === "schedule" ? "border-[#0f766e] bg-teal-50 text-[#115e59]" : "border-[#ebe5e2]"}`}><input className="sr-only" type="radio" name="schedule" checked={scheduleMode === "schedule"} onChange={() => {
+                  <label className={`cursor-pointer rounded-xl border px-3 py-2 text-sm font-bold transition ${scheduleMode === "now" ? "border-[#0745d9] bg-[#eef3ff] text-[#0636b0]" : "border-[#ebe5e2]"}`}><input className="sr-only" type="radio" name="schedule" checked={scheduleMode === "now"} onChange={() => { setScheduleMode("now"); setSubmitted(false); }} />ASAP (~20 min) <span className="mt-0.5 block text-xs font-normal text-[#766d74]">Soonest partner pickup</span></label>
+                  <label className={`cursor-pointer rounded-xl border px-3 py-2 text-sm font-bold transition ${scheduleMode === "schedule" ? "border-[#0745d9] bg-[#eef3ff] text-[#0636b0]" : "border-[#ebe5e2]"}`}><input className="sr-only" type="radio" name="schedule" checked={scheduleMode === "schedule"} onChange={() => {
                     setScheduleMode("schedule");
                     const slot = tomorrowNineSlot();
                     setTravelDate(slot.date);
@@ -802,11 +802,11 @@ export function CabsBookingExperience() {
                 </div>
               </fieldset>
 
-              {scheduleMode === "schedule" && <section aria-label="Schedule your pickup" className={`order-6 mt-2 overflow-visible rounded-xl border border-teal-100 bg-teal-50/40 p-2.5 ${mobileStep !== 1 ? "hidden md:block" : ""}`}>
+              {scheduleMode === "schedule" && <section aria-label="Schedule your pickup" className={`order-6 mt-2 overflow-visible rounded-xl border border-[#dbe6ff] bg-[#eef3ff]/40 p-2.5 ${mobileStep !== 1 ? "hidden md:block" : ""}`}>
                 <div className="grid gap-2 sm:grid-cols-[auto_1fr_1fr] sm:items-end">
-                  <div className="flex items-center gap-2 pb-0.5"><span className="grid h-8 w-8 place-items-center rounded-lg bg-white text-[#0f766e] shadow-sm"><CalendarDays className="h-4 w-4" /></span><div><h3 className="text-sm font-extrabold text-[#403842]">Schedule pickup</h3><p className="text-[11px] text-[#766d74]">Prefilled: tomorrow 09:00 AM</p></div></div>
-                  <div className="relative"><label id="cab-date-label" className="mb-1 block text-xs font-bold text-[#514953]">Date <span className="text-[#0f766e]">*</span></label><button type="button" aria-labelledby="cab-date-label" aria-haspopup="dialog" aria-expanded={calendarOpen} onClick={() => { setCalendarOpen((open) => !open); setReturnCalendarOpen(false); }} className="flex h-11 w-full items-center justify-between rounded-lg border border-[#ddd5d1] bg-white px-3 text-left text-sm font-semibold text-[#403842] outline-none transition hover:border-teal-300 focus:border-[#0f766e] focus:ring-4 focus:ring-teal-100"><span className="flex items-center gap-2"><CalendarDays className="h-4 w-4 text-[#0f766e]" />{displayDate(travelDate)}</span><ChevronRight className={`h-4 w-4 text-[#766d74] transition ${calendarOpen ? "rotate-90" : ""}`} /></button>{calendarOpen && <div role="dialog" aria-label="Choose pickup date" className={CAB_DATE_POPOVER_CLASS}><DayPicker mode="single" animate selected={parseDateValue(travelDate || earliestScheduleDate)} disabled={{ before: parseDateValue(earliestScheduleDate) }} onSelect={(date) => { if (date) { const next = toDateValue(date); setTravelDate(next); if (next === earliestScheduleDate) { setTravelTime((current) => (!current || current < earliestScheduleTimeOnMinDay ? earliestScheduleTimeOnMinDay : current)); } if (returnDate && returnDate < next) setReturnDate(next); setCalendarOpen(false); setSubmitted(false); } }} classNames={CAB_DAY_PICKER_CLASSNAMES} /></div>}</div>
-                  <div><label htmlFor="cab-time" className="mb-1 block text-xs font-bold text-[#514953]">Time <span className="text-[#0f766e]">*</span></label><div className="relative min-w-0"><Clock3 className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#0f766e]" /><input id="cab-time" type="time" value={travelTime} min={travelDate === earliestScheduleDate ? earliestScheduleTimeOnMinDay : undefined} onChange={(event) => { const next = event.target.value; if (travelDate === earliestScheduleDate && next < earliestScheduleTimeOnMinDay) { setTravelTime(earliestScheduleTimeOnMinDay); setError("Pickup must be at least 30 minutes from now."); } else { setTravelTime(next); setError(""); } setSubmitted(false); }} className="h-11 min-w-0 w-full max-w-full overflow-hidden rounded-lg border border-[#ddd5d1] bg-white pl-9 pr-3 text-left text-sm font-semibold text-[#403842] outline-none focus:border-[#0f766e] focus:ring-4 focus:ring-teal-100 [&::-webkit-date-and-time-value]:min-w-0 [&::-webkit-datetime-edit-fields-wrapper]:min-w-0 [&::-webkit-datetime-edit]:min-w-0" /></div></div>
+                  <div className="flex items-center gap-2 pb-0.5"><span className="grid h-8 w-8 place-items-center rounded-lg bg-white text-[#0745d9] shadow-sm"><CalendarDays className="h-4 w-4" /></span><div><h3 className="text-sm font-extrabold text-[#403842]">Schedule pickup</h3><p className="text-[11px] text-[#766d74]">Prefilled: tomorrow 09:00 AM</p></div></div>
+                  <div className="relative"><label id="cab-date-label" className="mb-1 block text-xs font-bold text-[#514953]">Date <span className="text-[#0745d9]">*</span></label><button type="button" aria-labelledby="cab-date-label" aria-haspopup="dialog" aria-expanded={calendarOpen} onClick={() => { setCalendarOpen((open) => !open); setReturnCalendarOpen(false); }} className="flex h-11 w-full items-center justify-between rounded-lg border border-[#ddd5d1] bg-white px-3 text-left text-sm font-semibold text-[#403842] outline-none transition hover:border-[#8fadf0] focus:border-[#0745d9] focus:ring-4 focus:ring-[#dbe6ff]"><span className="flex items-center gap-2"><CalendarDays className="h-4 w-4 text-[#0745d9]" />{displayDate(travelDate)}</span><ChevronRight className={`h-4 w-4 text-[#766d74] transition ${calendarOpen ? "rotate-90" : ""}`} /></button>{calendarOpen && <div role="dialog" aria-label="Choose pickup date" className={CAB_DATE_POPOVER_CLASS}><DayPicker mode="single" animate selected={parseDateValue(travelDate || earliestScheduleDate)} disabled={{ before: parseDateValue(earliestScheduleDate) }} onSelect={(date) => { if (date) { const next = toDateValue(date); setTravelDate(next); if (next === earliestScheduleDate) { setTravelTime((current) => (!current || current < earliestScheduleTimeOnMinDay ? earliestScheduleTimeOnMinDay : current)); } if (returnDate && returnDate < next) setReturnDate(next); setCalendarOpen(false); setSubmitted(false); } }} classNames={CAB_DAY_PICKER_CLASSNAMES} /></div>}</div>
+                  <div><label htmlFor="cab-time" className="mb-1 block text-xs font-bold text-[#514953]">Time <span className="text-[#0745d9]">*</span></label><div className="relative min-w-0"><Clock3 className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#0745d9]" /><input id="cab-time" type="time" value={travelTime} min={travelDate === earliestScheduleDate ? earliestScheduleTimeOnMinDay : undefined} onChange={(event) => { const next = event.target.value; if (travelDate === earliestScheduleDate && next < earliestScheduleTimeOnMinDay) { setTravelTime(earliestScheduleTimeOnMinDay); setError("Pickup must be at least 30 minutes from now."); } else { setTravelTime(next); setError(""); } setSubmitted(false); }} className="h-11 min-w-0 w-full max-w-full overflow-hidden rounded-lg border border-[#ddd5d1] bg-white pl-9 pr-3 text-left text-sm font-semibold text-[#403842] outline-none focus:border-[#0745d9] focus:ring-4 focus:ring-[#dbe6ff] [&::-webkit-date-and-time-value]:min-w-0 [&::-webkit-datetime-edit-fields-wrapper]:min-w-0 [&::-webkit-datetime-edit]:min-w-0" /></div></div>
                 </div>
                 {!scheduleIsValid && (
                   <p role="status" className="mt-2 text-xs font-medium text-amber-800">
@@ -816,10 +816,10 @@ export function CabsBookingExperience() {
               </section>}
 
               {isRoundTrip && (
-                <section aria-label="Schedule your return" className={`order-7 mt-2 overflow-visible rounded-xl border border-teal-100 bg-teal-50/40 p-2.5 ${mobileStep !== 1 ? "hidden md:block" : ""}`}>
+                <section aria-label="Schedule your return" className={`order-7 mt-2 overflow-visible rounded-xl border border-[#dbe6ff] bg-[#eef3ff]/40 p-2.5 ${mobileStep !== 1 ? "hidden md:block" : ""}`}>
                   <div className="grid gap-2 sm:grid-cols-[auto_1fr_1fr] sm:items-end">
                     <div className="flex items-center gap-2 pb-0.5">
-                      <span className="grid h-8 w-8 place-items-center rounded-lg bg-white text-[#0f766e] shadow-sm">
+                      <span className="grid h-8 w-8 place-items-center rounded-lg bg-white text-[#0745d9] shadow-sm">
                         <CalendarDays className="h-4 w-4" />
                       </span>
                       <div>
@@ -829,7 +829,7 @@ export function CabsBookingExperience() {
                     </div>
                     <div className="relative">
                       <label id="cab-return-date-label" className="mb-1 block text-xs font-bold text-[#514953]">
-                        Return date <span className="text-[#0f766e]">*</span>
+                        Return date <span className="text-[#0745d9]">*</span>
                       </label>
                       <button
                         type="button"
@@ -837,10 +837,10 @@ export function CabsBookingExperience() {
                         aria-haspopup="dialog"
                         aria-expanded={returnCalendarOpen}
                         onClick={() => { setReturnCalendarOpen((open) => !open); setCalendarOpen(false); }}
-                        className="flex h-10 w-full items-center justify-between rounded-lg border border-[#ddd5d1] bg-white px-3 text-left text-sm font-semibold text-[#403842] outline-none transition hover:border-teal-300 focus:border-[#0f766e] focus:ring-4 focus:ring-teal-100"
+                        className="flex h-10 w-full items-center justify-between rounded-lg border border-[#ddd5d1] bg-white px-3 text-left text-sm font-semibold text-[#403842] outline-none transition hover:border-[#8fadf0] focus:border-[#0745d9] focus:ring-4 focus:ring-[#dbe6ff]"
                       >
                         <span className="flex items-center gap-2">
-                          <CalendarDays className="h-4 w-4 text-[#0f766e]" />
+                          <CalendarDays className="h-4 w-4 text-[#0745d9]" />
                           {displayDate(returnDate)}
                         </span>
                         <ChevronRight className={`h-4 w-4 text-[#766d74] transition ${returnCalendarOpen ? "rotate-90" : ""}`} />
@@ -870,16 +870,16 @@ export function CabsBookingExperience() {
                     </div>
                     <div>
                       <label htmlFor="cab-return-time" className="mb-1 block text-xs font-bold text-[#514953]">
-                        Return time <span className="text-[#0f766e]">*</span>
+                        Return time <span className="text-[#0745d9]">*</span>
                       </label>
                       <div className="relative min-w-0">
-                        <Clock3 className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#0f766e]" />
+                        <Clock3 className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#0745d9]" />
                         <input
                           id="cab-return-time"
                           type="time"
                           value={returnTime}
                           onChange={(event) => { setReturnTime(event.target.value); setSubmitted(false); }}
-                          className="h-10 min-w-0 w-full max-w-full overflow-hidden rounded-lg border border-[#ddd5d1] bg-white pl-9 pr-3 text-left text-sm font-semibold text-[#403842] outline-none focus:border-[#0f766e] focus:ring-4 focus:ring-teal-100 [&::-webkit-date-and-time-value]:min-w-0 [&::-webkit-datetime-edit-fields-wrapper]:min-w-0 [&::-webkit-datetime-edit]:min-w-0"
+                          className="h-10 min-w-0 w-full max-w-full overflow-hidden rounded-lg border border-[#ddd5d1] bg-white pl-9 pr-3 text-left text-sm font-semibold text-[#403842] outline-none focus:border-[#0745d9] focus:ring-4 focus:ring-[#dbe6ff] [&::-webkit-date-and-time-value]:min-w-0 [&::-webkit-datetime-edit-fields-wrapper]:min-w-0 [&::-webkit-datetime-edit]:min-w-0"
                         />
                       </div>
                     </div>
@@ -900,7 +900,7 @@ export function CabsBookingExperience() {
                 {preferredCategories.length > 0 && (
                   <p className="mt-3 text-xs font-semibold text-[#514953]">
                     Cab types:{" "}
-                    <span className="text-[#115e59]">
+                    <span className="text-[#0636b0]">
                       {preferredCategories
                         .map((value) => VEHICLE_CATEGORY_OPTIONS.find((opt) => opt.value === value)?.label || value)
                         .join(", ")}
@@ -917,17 +917,17 @@ export function CabsBookingExperience() {
                   onChange={(event) => setRequirements(event.target.value)}
                   rows={2}
                   placeholder="Child seat, accessibility needs, extra luggage…"
-                  className="mt-1.5 w-full resize-y rounded-xl border border-[#ddd5d1] bg-white px-3 py-2.5 text-base outline-none placeholder:text-[#9a9198] focus:border-[#0f766e] focus:ring-4 focus:ring-teal-100"
+                  className="mt-1.5 w-full resize-y rounded-xl border border-[#ddd5d1] bg-white px-3 py-2.5 text-base outline-none placeholder:text-[#9a9198] focus:border-[#0745d9] focus:ring-4 focus:ring-[#dbe6ff]"
                 />
               </details>
 
               {mobileStep >= 2 && (
-                <label className="order-9 mt-3 flex items-start gap-3 rounded-xl border border-teal-100 bg-teal-50/50 px-3 py-3 text-sm md:hidden">
+                <label className="order-9 mt-3 flex items-start gap-3 rounded-xl border border-[#dbe6ff] bg-[#eef3ff]/50 px-3 py-3 text-sm md:hidden">
                   <input
                     type="checkbox"
                     checked={notifyWhatsApp}
                     onChange={(e) => setNotifyWhatsApp(e.target.checked)}
-                    className="mt-0.5 h-5 w-5 accent-[#0f766e]"
+                    className="mt-0.5 h-5 w-5 accent-[#0745d9]"
                   />
                   <span>
                     <strong className="block font-extrabold text-[#403842]">Notify me on WhatsApp</strong>
@@ -935,12 +935,12 @@ export function CabsBookingExperience() {
                   </span>
                 </label>
               )}
-              <label className={`order-9 mt-3 hidden items-start gap-3 rounded-xl border border-teal-100 bg-teal-50/50 px-3 py-3 text-sm md:flex ${!routeDetailsUnlocked ? "md:hidden" : ""}`}>
+              <label className={`order-9 mt-3 hidden items-start gap-3 rounded-xl border border-[#dbe6ff] bg-[#eef3ff]/50 px-3 py-3 text-sm md:flex ${!routeDetailsUnlocked ? "md:hidden" : ""}`}>
                 <input
                   type="checkbox"
                   checked={notifyWhatsApp}
                   onChange={(e) => setNotifyWhatsApp(e.target.checked)}
-                  className="mt-0.5 h-5 w-5 accent-[#0f766e]"
+                  className="mt-0.5 h-5 w-5 accent-[#0745d9]"
                 />
                 <span>
                   <strong className="block font-extrabold text-[#403842]">Notify me on WhatsApp when quotes arrive</strong>
@@ -982,7 +982,7 @@ export function CabsBookingExperience() {
                     type="button"
                     disabled={!routeReady}
                     onClick={() => setMobileStep(1)}
-                    className="flex min-h-11 flex-1 items-center justify-center gap-2 rounded-xl bg-[#0f766e] px-5 text-base font-extrabold text-white disabled:opacity-45"
+                    className="flex min-h-11 flex-1 items-center justify-center gap-2 rounded-xl bg-[#0745d9] px-5 text-base font-extrabold text-white disabled:opacity-45"
                   >
                     Next · When <ArrowRight className="h-5 w-5" />
                   </button>
@@ -992,7 +992,7 @@ export function CabsBookingExperience() {
                     type="button"
                     disabled={!(scheduleMode === "now" || (travelDate && travelTime)) || (isRoundTrip && !returnIsValid)}
                     onClick={() => setMobileStep(2)}
-                    className="flex min-h-11 flex-1 items-center justify-center gap-2 rounded-xl bg-[#0f766e] px-5 text-base font-extrabold text-white disabled:opacity-45"
+                    className="flex min-h-11 flex-1 items-center justify-center gap-2 rounded-xl bg-[#0745d9] px-5 text-base font-extrabold text-white disabled:opacity-45"
                   >
                     Next · Review <ArrowRight className="h-5 w-5" />
                   </button>
@@ -1001,7 +1001,7 @@ export function CabsBookingExperience() {
                   <button
                     type="submit"
                     disabled={postingRequest || !canSubmit}
-                    className="flex min-h-11 flex-1 items-center justify-center gap-2 rounded-xl bg-[#0f766e] px-5 text-base font-extrabold text-white disabled:opacity-45"
+                    className="flex min-h-11 flex-1 items-center justify-center gap-2 rounded-xl bg-[#0745d9] px-5 text-base font-extrabold text-white disabled:opacity-45"
                   >
                     {postingRequest ? "Posting…" : "Get free quotes"} <ArrowRight className="h-5 w-5" />
                   </button>
@@ -1012,7 +1012,7 @@ export function CabsBookingExperience() {
           </div>
         </section>
 
-        {submitted && <section aria-live="polite" className="mx-auto max-w-6xl px-4 py-5 sm:px-6"><div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4"><div className="flex gap-3"><span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-white text-emerald-600"><Check className="h-5 w-5" /></span><div><h2 className="font-extrabold text-emerald-950">Your request is ready to share</h2><p className="mt-0.5 text-sm text-emerald-800">{pickup} {rideType !== "hourly" ? `→ ${drop}` : `· ${drop}`} · {summary}</p></div></div><div className="mt-4 grid gap-3 md:grid-cols-3">{PARTNER_QUOTES.map((quote) => <article key={quote.id} className={`rounded-xl border bg-white p-4 transition ${selectedCab === quote.id ? "border-emerald-500 ring-2 ring-emerald-200" : "border-emerald-100"}`}><div className="flex items-start justify-between gap-2"><div><h3 className="font-extrabold text-[#292229]">{quote.name}</h3><p className="mt-0.5 text-sm text-[#706771]">{quote.partner} · {quote.seats}</p></div><strong className="text-lg text-[#1d7a52]">{quote.fare}</strong></div><p className="mt-2 text-xs font-medium text-[#706771]">{quote.response}</p><button type="button" aria-pressed={selectedCab === quote.id} onClick={() => setSelectedCab(quote.id)} className={`mt-3 min-h-10 w-full rounded-lg text-sm font-bold transition ${selectedCab === quote.id ? "bg-emerald-600 text-white" : "border border-emerald-300 text-emerald-800 hover:bg-emerald-50"}`}>{selectedCab === quote.id ? "Quote preference saved" : "Prefer this quote"}</button></article>)}</div>{selectedCab && <p className="mt-3 text-sm font-semibold text-emerald-900">Preference saved. We&apos;ll connect you with the relevant cab partner to confirm the final quote and driver details.</p>}</div></section>}
+        {submitted && <section aria-live="polite" className="mx-auto max-w-6xl px-4 py-5 sm:px-6"><div className="rounded-2xl border border-[#b8cbf7] bg-[#eef3ff] p-4"><div className="flex gap-3"><span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-white text-[#0745d9]"><Check className="h-5 w-5" /></span><div><h2 className="font-extrabold text-[#041f66]">Your request is ready to share</h2><p className="mt-0.5 text-sm text-[#0636b0]">{pickup} {rideType !== "hourly" ? `→ ${drop}` : `· ${drop}`} · {summary}</p></div></div><div className="mt-4 grid gap-3 md:grid-cols-3">{PARTNER_QUOTES.map((quote) => <article key={quote.id} className={`rounded-xl border bg-white p-4 transition ${selectedCab === quote.id ? "border-[#0745d9] ring-2 ring-[#b8cbf7]" : "border-[#dbe6ff]"}`}><div className="flex items-start justify-between gap-2"><div><h3 className="font-extrabold text-[#292229]">{quote.name}</h3><p className="mt-0.5 text-sm text-[#706771]">{quote.partner} · {quote.seats}</p></div><strong className="text-lg text-[#0636b0]">{quote.fare}</strong></div><p className="mt-2 text-xs font-medium text-[#706771]">{quote.response}</p><button type="button" aria-pressed={selectedCab === quote.id} onClick={() => setSelectedCab(quote.id)} className={`mt-3 min-h-10 w-full rounded-lg text-sm font-bold transition ${selectedCab === quote.id ? "bg-[#0745d9] text-white" : "border border-[#8fadf0] text-[#0636b0] hover:bg-[#eef3ff]"}`}>{selectedCab === quote.id ? "Quote preference saved" : "Prefer this quote"}</button></article>)}</div>{selectedCab && <p className="mt-3 text-sm font-semibold text-[#052a8a]">Preference saved. We&apos;ll connect you with the relevant cab partner to confirm the final quote and driver details.</p>}</div></section>}
 
         <CabsPageStages />
       </main>

@@ -9,7 +9,7 @@ const ICONS: Record<ToastType, string> = {
 };
 
 const COLORS: Record<ToastType, { bg: string; border: string; icon: string }> = {
-  success: { bg: "#f0fdf4", border: "#bbf7d0", icon: "#16a34a" },
+  success: { bg: "#f0fdf4", border: "#dbe6ff", icon: "#0745d9" },
   error:   { bg: "#fef2f2", border: "#fecaca", icon: "#dc2626" },
   info:    { bg: "#f0f9ff", border: "#bae6fd", icon: "#0284c7" },
   warning: { bg: "#fffbeb", border: "#fde68a", icon: "#d97706" },

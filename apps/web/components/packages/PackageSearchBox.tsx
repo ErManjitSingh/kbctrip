@@ -469,11 +469,11 @@ export function PackageSearchBox({
                         onClick={() => selectDest(d)}
                         className={cn(
                           "flex w-full items-center gap-3 px-3 py-2.5 text-left transition",
-                          focusedIdx === i ? "bg-teal-50" : "hover:bg-[#fafafa]",
+                          focusedIdx === i ? "bg-[#eef3ff]" : "hover:bg-[#fafafa]",
                         )}
                         aria-selected={focusedIdx === i}
                       >
-                        <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-teal-50">
+                        <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#eef3ff]">
                           <MapPin className="h-4 w-4 text-primary" aria-hidden />
                         </div>
                         <div className="min-w-0 flex-1">

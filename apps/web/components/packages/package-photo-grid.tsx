@@ -149,7 +149,7 @@ function Lightbox({
 
 // Placeholder SVG shapes per tile index (shown when no real image)
 function PlaceholderTile({ idx }: { idx: number }) {
-  const fills = ["#EA580C", "#C8955C", "#F59E0B", "#6EE7B7", "#FDE68A"];
+  const fills = ["#EA580C", "#C8955C", "#F59E0B", "#9db9ee", "#FDE68A"];
   const color = fills[idx % fills.length]!;
   return (
     <div

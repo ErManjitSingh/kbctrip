@@ -6,16 +6,16 @@
 :root {
   --kbc-ink: #0c1210;
   --kbc-ink-soft: #1a2420;
-  --kbc-teal: #0f766e;
-  --kbc-teal-deep: #115e59;
-  --kbc-teal-bright: #5eead4;
+  --kbc-teal: #0745d9;
+  --kbc-teal-deep: #0636b0;
+  --kbc-teal-bright: #9db9ee;
   --kbc-muted: #5c6562;
   --kbc-line: #d9e3df;
   --kbc-paper: #f3f7f5;
   --kbc-paper-warm: #f7faf8;
   --kbc-surface: #ffffff;
   --kbc-danger: #b42318;
-  --kbc-success: #15803d;
+  --kbc-success: #0636b0;
 
   --kbc-radius-sm: 10px;
   --kbc-radius: 16px;

@@ -6,8 +6,8 @@
 
 .kbc-cab-hero-stage {
   background:
-    radial-gradient(ellipse 42% 70% at 92% -10%, rgba(15, 118, 110, 0.28), transparent 58%),
-    radial-gradient(ellipse 36% 50% at 0% 100%, rgba(15, 118, 110, 0.12), transparent 60%),
+    radial-gradient(ellipse 42% 70% at 92% -10%, rgba(7, 69, 217, 0.28), transparent 58%),
+    radial-gradient(ellipse 36% 50% at 0% 100%, rgba(7, 69, 217, 0.12), transparent 60%),
     #0c1210;
 }
 
@@ -46,7 +46,7 @@
 
 .kbc-cab-showroom {
   background:
-    radial-gradient(ellipse at 20% 0%, rgba(15, 118, 110, 0.28), transparent 42%),
+    radial-gradient(ellipse at 20% 0%, rgba(7, 69, 217, 0.28), transparent 42%),
     #0c1210;
 }
 

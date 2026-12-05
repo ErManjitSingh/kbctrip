@@ -105,7 +105,7 @@ export function CabResultCard({ cab, onBook, className }: CabResultCardProps) {
                 key={f}
                 className="flex items-center gap-1 rounded-full border border-[#EEEEEE] px-2.5 py-0.5 text-[11px] text-[#616161]"
               >
-                <CheckCircle2 className="h-3 w-3 shrink-0 text-[#4CAF50]" strokeWidth={2} />
+                <CheckCircle2 className="h-3 w-3 shrink-0 text-[#0745d9]" strokeWidth={2} />
                 {f}
               </li>
             ))}

@@ -192,7 +192,7 @@ function pickNextTrip(bookings: UserBooking[]): UserBooking | null {
 function statusStyles(status: string): { badge: string; dot: string } {
   const s = status.toLowerCase();
   if (s === "confirmed" || s === "completed") {
-    return { badge: "bg-emerald-500/15 text-emerald-700 ring-emerald-500/20", dot: "bg-emerald-500" };
+    return { badge: "bg-[#0745d9]/15 text-[#0745d9] ring-[#0745d9]/20", dot: "bg-[#0745d9]" };
   }
   if (s === "cancelled" || s === "failed") {
     return { badge: "bg-red-500/15 text-red-700 ring-red-500/20", dot: "bg-red-500" };
@@ -314,7 +314,7 @@ function NextTripSpotlight({ booking }: { booking: UserBooking }) {
               {days !== null && days >= 0 ? (
                 <span className={cn(
                   "inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-[12px] font-bold",
-                  days === 0 ? "bg-emerald-100 text-emerald-700" : "bg-[#FFF3E0] text-[#EF6614]"
+                  days === 0 ? "bg-[#dbe6ff] text-[#0745d9]" : "bg-[#FFF3E0] text-[#EF6614]"
                 )}>
                   <Clock className="h-3.5 w-3.5" aria-hidden />
                   {days === 0 ? "Check-in today!" : `${days} day${days !== 1 ? "s" : ""} to go`}
@@ -855,7 +855,7 @@ export function AccountDashboard({ onLogout, initialTab = "bookings" }: AccountD
         <div className="grid grid-cols-2 overflow-hidden rounded-2xl border border-[#e8e8e8] bg-white shadow-sm sm:grid-cols-4">
           {[
             { label: "Trips", value: confirmedBookings.length, color: "text-[#0745d9]", bg: "bg-[#E3F2FD]", icon: Plane },
-            { label: "Upcoming", value: upcomingCount, color: "text-emerald-700", bg: "bg-emerald-50", icon: TrendingUp },
+            { label: "Upcoming", value: upcomingCount, color: "text-[#0745d9]", bg: "bg-[#eef3ff]", icon: TrendingUp },
             { label: "Pending", value: incompleteCount, color: "text-[#E65100]", bg: "bg-[#FFF3E0]", icon: AlertTriangle },
             { label: "Spent", value: confirmedBookings.length ? formatMoney(totalSpent, confirmedBookings[0]?.currency ?? "INR") : "—", color: "text-[#7B1FA2]", bg: "bg-purple-50", icon: Wallet },
           ].map((s, i) => (
@@ -1018,7 +1018,7 @@ export function AccountDashboard({ onLogout, initialTab = "bookings" }: AccountD
                     </div>
                   </div>
                   {saveError ? <p className="rounded-lg bg-red-50 px-3 py-2 text-[12px] text-red-600">{saveError}</p> : null}
-                  {saveMessage ? <p className="rounded-lg bg-emerald-50 px-3 py-2 text-[12px] text-emerald-700">{saveMessage}</p> : null}
+                  {saveMessage ? <p className="rounded-lg bg-[#eef3ff] px-3 py-2 text-[12px] text-[#0745d9]">{saveMessage}</p> : null}
                   <div className="flex gap-3">
                     <Button type="submit" disabled={saveLoading} className="h-11 flex-1 rounded-xl bg-[#EF6614] font-bold hover:bg-[#E65100]">
                       {saveLoading ? <><Loader2 className="mr-2 h-4 w-4 animate-spin" />Saving…</> : "Save changes"}
@@ -1046,8 +1046,8 @@ export function AccountDashboard({ onLogout, initialTab = "bookings" }: AccountD
                     </div>
                   ))}
                   <div className="flex gap-3 rounded-xl border border-[#f0f0f0] bg-[#fafafa] p-4 sm:col-span-2">
-                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-emerald-50">
-                      <BadgeCheck className="h-[18px] w-[18px] text-emerald-600" aria-hidden />
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#eef3ff]">
+                      <BadgeCheck className="h-[18px] w-[18px] text-[#0745d9]" aria-hidden />
                     </div>
                     <div>
                       <p className="text-[10px] font-bold uppercase tracking-wider text-[#9E9E9E]">Verification</p>
@@ -1056,8 +1056,8 @@ export function AccountDashboard({ onLogout, initialTab = "bookings" }: AccountD
                           { label: "Email", ok: displayUser.email_verified },
                           { label: "Phone", ok: displayUser.phone_verified },
                         ].map(({ label, ok }) => (
-                          <span key={label} className={cn("inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-bold", ok ? "bg-emerald-100 text-emerald-800" : "bg-amber-100 text-amber-800")}>
-                            <span className={cn("h-1.5 w-1.5 rounded-full", ok ? "bg-emerald-500" : "bg-amber-500")} />
+                          <span key={label} className={cn("inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-bold", ok ? "bg-[#dbe6ff] text-[#0636b0]" : "bg-amber-100 text-amber-800")}>
+                            <span className={cn("h-1.5 w-1.5 rounded-full", ok ? "bg-[#0745d9]" : "bg-amber-500")} />
                             {label} {ok ? "verified" : "pending"}
                           </span>
                         ))}

@@ -530,7 +530,7 @@ h1, .section-heading h2, .discover-hero h1, .discover-results-head h2, .discover
 .trip-summary-total strong { font-size: 22px; letter-spacing: -.6px; }
 .trip-state { padding: 40px 0; color: #6f6b76; }
 .trip-error { margin: 0; color: #c43b2e; font-size: 13px; }
-.trip-ok { margin: 0; color: #2f7a4f; font-size: 13px; }
+.trip-ok { margin: 0; color: #0745d9; font-size: 13px; }
 .trip-warning { margin: 0; padding: 10px 12px; border-radius: 10px; background: #fff6e8; color: #8a6416; font-size: 12px; }
 .trip-card-fake { display: flex; align-items: center; gap: 8px; padding: 12px 13px; border: 1px solid #ecebf0; border-radius: 10px; background: #f7f7f9; color: #6f6b76; font-family: ui-monospace, monospace; }
 .trip-card-fake b { margin-left: auto; padding: 2px 6px; border-radius: 4px; background: #1a1f71; color: #fff; font-size: 10px; }
@@ -724,8 +724,8 @@ h1, .section-heading h2, .discover-hero h1, .discover-results-head h2, .discover
 .book-hero .book-stepper { margin: 0; }
 .book-hero .book-stepper li { border-color: rgba(255,255,255,.14); background: rgba(255,255,255,.08); color: #d7d3ce; backdrop-filter: blur(12px); }
 .book-hero .book-stepper b { background: rgba(255,255,255,.14); color: #fff; }
-.book-hero .book-stepper .done { color: #b7f0c9; }
-.book-hero .book-stepper .done b { background: #2f7a4f; color: #fff; }
+.book-hero .book-stepper .done { color: #dbe6ff; }
+.book-hero .book-stepper .done b { background: #0745d9; color: #fff; }
 .book-hero .book-stepper .active { border-color: transparent; background: #fff; color: var(--ink); }
 .book-hero .book-stepper .active b { background: var(--orange); color: #fff; }
 .book-flow { padding: 28px 0 88px; }
@@ -736,8 +736,8 @@ h1, .section-heading h2, .discover-hero h1, .discover-results-head h2, .discover
 .book-stepper { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 0 0 28px; padding: 0; list-style: none; }
 .book-stepper li { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border: 1px solid #ece7e2; border-radius: 16px; background: #fff; color: #8a7f78; font-size: 13px; font-weight: 700; }
 .book-stepper b { display: grid; width: 26px; height: 26px; place-items: center; border-radius: 50%; background: #f4f0ec; color: #5f564f; font-size: 12px; }
-.book-stepper .done { color: #2f7a4f; }
-.book-stepper .done b { background: #e7f6ee; color: #2f7a4f; }
+.book-stepper .done { color: #0745d9; }
+.book-stepper .done b { background: #e7f6ee; color: #0745d9; }
 .book-stepper .active { border-color: #ffd2c2; background: #fff7f3; color: var(--ink); }
 .book-stepper .active b { background: var(--orange); color: #fff; }
 .book-layout, .book-pay { display: grid; grid-template-columns: minmax(0, 1.45fr) 340px; gap: 20px; align-items: start; }
@@ -899,7 +899,7 @@ h1, .section-heading h2, .discover-hero h1, .discover-results-head h2, .discover
 .account-actions { display: flex; gap: 10px; margin-top: 18px; }
 .account-actions button, .account-empty a { padding: 13px 18px; border-radius: 14px; background: var(--orange); color: #fff; font-size: 14px; font-weight: 800; }
 .account-ghost { background: #1f2230 !important; }
-.account-ok { margin: 12px 0 0; color: #2f7a4f; font-size: 13px; font-weight: 700; }
+.account-ok { margin: 12px 0 0; color: #0745d9; font-size: 13px; font-weight: 700; }
 .account-side { display: grid; gap: 12px; }
 .account-next { display: grid; gap: 8px; background: linear-gradient(180deg, #fff 0%, #fff7f3 100%); }
 .account-next span { display: inline-flex; align-items: center; gap: 6px; color: #6f675f; font-size: 13px; font-weight: 600; }
@@ -912,7 +912,7 @@ h1, .section-heading h2, .discover-hero h1, .discover-results-head h2, .discover
 .trip-ticket-list { display: grid; gap: 12px; }
 .trip-ticket { display: grid; grid-template-columns: 140px minmax(0, 1fr) 160px; gap: 16px; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--line); background: transparent; }
 .trip-ticket-status { display: grid; gap: 8px; padding-right: 16px; border-right: 1px dashed #eadfd6; }
-.trip-ticket-status em { width: max-content; padding: 5px 8px; border-radius: 999px; background: #e7f6ee; color: #2f7a4f; font-size: 11px; font-style: normal; font-weight: 800; text-transform: capitalize; }
+.trip-ticket-status em { width: max-content; padding: 5px 8px; border-radius: 999px; background: #e7f6ee; color: #0745d9; font-size: 11px; font-style: normal; font-weight: 800; text-transform: capitalize; }
 .trip-ticket.status-held .trip-ticket-status em, .trip-ticket.status-quote .trip-ticket-status em { background: #fff6e8; color: #8a6416; }
 .trip-ticket.status-cancelled .trip-ticket-status em, .trip-ticket.status-expired .trip-ticket-status em { background: #fdeeee; color: #c43b2e; }
 .trip-ticket-status b { font-size: 13px; letter-spacing: .6px; }

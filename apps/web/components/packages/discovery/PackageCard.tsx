@@ -74,7 +74,7 @@ export function PackageCard({ tour, showPopularTag, priority, className }: Packa
     <article
       onClick={() => router.push(href)}
       className={cn(
-        "group flex cursor-pointer flex-col overflow-hidden rounded-2xl border border-[#d5e0dc] bg-white shadow-[0_1px_3px_rgba(12,18,16,0.04)] transition duration-300 hover:-translate-y-0.5 hover:border-[#0f766e]/25 hover:shadow-[0_10px_28px_-14px_rgba(12,18,16,0.16)]",
+        "group flex cursor-pointer flex-col overflow-hidden rounded-2xl border border-[#d5e0dc] bg-white shadow-[0_1px_3px_rgba(12,18,16,0.04)] transition duration-300 hover:-translate-y-0.5 hover:border-[#0745d9]/25 hover:shadow-[0_10px_28px_-14px_rgba(12,18,16,0.16)]",
         className,
       )}
     >

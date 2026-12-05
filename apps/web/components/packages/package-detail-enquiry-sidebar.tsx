@@ -104,7 +104,7 @@ export function PackageDetailEnquirySidebar({
         </Button>
 
         {sent ? (
-          <p className="text-center text-[11px] text-emerald-700" role="status">
+          <p className="text-center text-[11px] text-[#0745d9]" role="status">
             Thank you — we&apos;ll be in touch shortly.
           </p>
         ) : null}

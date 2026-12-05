@@ -29,7 +29,7 @@ const CATEGORIES = [
 ];
 
 const DIFFICULTY_COLORS: Record<string, string> = {
-  easy:     "bg-green-100 text-green-700",
+  easy:     "bg-[#dbe6ff] text-[#0745d9]",
   moderate: "bg-yellow-100 text-yellow-700",
   hard:     "bg-red-100 text-red-700",
 };

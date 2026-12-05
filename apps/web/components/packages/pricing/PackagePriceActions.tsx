@@ -67,7 +67,7 @@ export function PackagePriceActions({
         form={formId}
         onClick={formId ? undefined : onClick}
         disabled={disabled || busy}
-        className="flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-primary text-[14px] font-extrabold text-white shadow-[0_8px_20px_-8px_rgba(15,118,110,0.45)] transition hover:-translate-y-0.5 hover:shadow-[0_12px_24px_-8px_rgba(15,118,110,0.5)] disabled:pointer-events-none disabled:opacity-60"
+        className="flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-primary text-[14px] font-extrabold text-white shadow-[0_8px_20px_-8px_rgba(7, 69, 217,0.45)] transition hover:-translate-y-0.5 hover:shadow-[0_12px_24px_-8px_rgba(7, 69, 217,0.5)] disabled:pointer-events-none disabled:opacity-60"
       >
         {busy ? (
           busyLabel
@@ -80,7 +80,7 @@ export function PackagePriceActions({
       </button>
 
       {showToken ? (
-        <p className="text-center text-[11px] font-semibold text-emerald-700">
+        <p className="text-center text-[11px] font-semibold text-[#0745d9]">
           Pay just ₹{fmtINR(tokenAmountInr!)} today to confirm
         </p>
       ) : null}

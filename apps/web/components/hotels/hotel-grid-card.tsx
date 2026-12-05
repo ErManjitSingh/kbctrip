@@ -111,7 +111,7 @@ export function HotelGridCard({ hotel }: HotelGridCardProps) {
   return (
     <Link
       href={href}
-      className="group/card flex h-full flex-col overflow-hidden rounded-2xl border border-[#e6eeec] bg-white transition hover:border-[#cceae4] hover:shadow-[0_18px_40px_-28px_rgba(15,118,110,0.35)]"
+      className="group/card flex h-full flex-col overflow-hidden rounded-2xl border border-[#e6eeec] bg-white transition hover:border-[#cceae4] hover:shadow-[0_18px_40px_-28px_rgba(7, 69, 217,0.35)]"
     >
       <div
         className="hotel-card-gallery swiper-no-swiping relative overflow-hidden bg-[#1a2420]"
@@ -155,7 +155,7 @@ export function HotelGridCard({ hotel }: HotelGridCardProps) {
         </Swiper>
 
         {showLastRoom && (
-          <span className="pointer-events-none absolute left-2.5 top-2.5 z-20 rounded-full bg-[#0f766e]/95 px-2.5 py-1 text-[11px] font-semibold text-white backdrop-blur-sm">
+          <span className="pointer-events-none absolute left-2.5 top-2.5 z-20 rounded-full bg-[#0745d9]/95 px-2.5 py-1 text-[11px] font-semibold text-white backdrop-blur-sm">
             Last room
           </span>
         )}
@@ -205,15 +205,15 @@ export function HotelGridCard({ hotel }: HotelGridCardProps) {
             {hotel.name}
           </h3>
           {hotel.rating > 0 ? (
-            <span className="inline-flex shrink-0 items-center gap-0.5 rounded-full bg-[#ecfdf5] px-2 py-0.5 text-[11px] font-bold text-[#0f766e]">
-              <Star className="h-3 w-3 fill-[#0f766e] text-[#0f766e]" aria-hidden />
+            <span className="inline-flex shrink-0 items-center gap-0.5 rounded-full bg-[#ecfdf5] px-2 py-0.5 text-[11px] font-bold text-[#0745d9]">
+              <Star className="h-3 w-3 fill-[#0745d9] text-[#0745d9]" aria-hidden />
               {hotel.rating.toFixed(1)}
             </span>
           ) : null}
         </div>
 
         <p className="mt-1.5 flex items-center gap-1 text-[12px] text-[#667085]">
-          <MapPin className="h-3.5 w-3.5 shrink-0 text-[#0f766e]" strokeWidth={2.2} aria-hidden />
+          <MapPin className="h-3.5 w-3.5 shrink-0 text-[#0745d9]" strokeWidth={2.2} aria-hidden />
           <span className="truncate">
             <span className="font-medium text-[#5d6673]">{hotel.area}</span>
             {hotel.stars > 0 ? (
@@ -237,7 +237,7 @@ export function HotelGridCard({ hotel }: HotelGridCardProps) {
               );
             })}
             {overflowCount > 0 && (
-              <span className="shrink-0 rounded-full bg-[#f0fdfa] px-2 py-0.5 text-[10px] font-semibold text-[#0f766e]">
+              <span className="shrink-0 rounded-full bg-[#f0fdfa] px-2 py-0.5 text-[10px] font-semibold text-[#0745d9]">
                 +{overflowCount}
               </span>
             )}
@@ -250,7 +250,7 @@ export function HotelGridCard({ hotel }: HotelGridCardProps) {
               <p className="text-[9px] font-semibold uppercase tracking-[0.1em] text-[#98a2b3]">
                 Starting from
               </p>
-              <p className="mt-1 text-[22px] font-extrabold leading-none tracking-tight text-[#0f766e]">
+              <p className="mt-1 text-[22px] font-extrabold leading-none tracking-tight text-[#0745d9]">
                 ₹{formatInrAmount(hotel.price)}
                 <span className="ml-1 text-[11px] font-medium text-[#98a2b3]">/night</span>
               </p>
@@ -264,13 +264,13 @@ export function HotelGridCard({ hotel }: HotelGridCardProps) {
                   <span className="text-[11px] text-[#98a2b3] line-through">
                     ₹{formatInrAmount(hotel.originalPrice)}
                   </span>
-                  <span className="rounded-full bg-[#ecfdf5] px-2 py-0.5 text-[10px] font-extrabold text-[#0f766e]">
+                  <span className="rounded-full bg-[#ecfdf5] px-2 py-0.5 text-[10px] font-extrabold text-[#0745d9]">
                     -{discount}%
                   </span>
                 </div>
               )}
               {savings > 0 && (
-                <div className="rounded-full bg-white px-2.5 py-1 text-[10px] font-bold text-[#0f766e] ring-1 ring-[#d9ebe7]">
+                <div className="rounded-full bg-white px-2.5 py-1 text-[10px] font-bold text-[#0745d9] ring-1 ring-[#d9ebe7]">
                   Save ₹{formatInrAmount(savings)}
                 </div>
               )}
@@ -279,7 +279,7 @@ export function HotelGridCard({ hotel }: HotelGridCardProps) {
         </div>
 
         <div className="mt-auto pt-3">
-          <span className="flex w-full items-center justify-center rounded-xl bg-[#0f766e] py-2.5 text-[13px] font-extrabold tracking-wide text-white transition group-hover/card:bg-[#0d9488]">
+          <span className="flex w-full items-center justify-center rounded-xl bg-[#0745d9] py-2.5 text-[13px] font-extrabold tracking-wide text-white transition group-hover/card:bg-[#0745d9]">
             Book Now
           </span>
         </div>

@@ -91,14 +91,14 @@ export function PartnerShell({ application, pendingQuotes, children, onLogout }:
                   href={href}
                   className={`flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold transition ${
                     active
-                      ? "border-l-[3px] border-[#0f766e] bg-teal-50 text-[#0f766e]"
+                      ? "border-l-[3px] border-[#0745d9] bg-[#eef3ff] text-[#0745d9]"
                       : "border-l-[3px] border-transparent text-slate-600 hover:bg-slate-50"
                   }`}
                 >
                   <Icon className="h-4 w-4 shrink-0" />
                   <span className="flex-1">{label}</span>
                   {typeof badge === "number" && badge > 0 && (
-                    <span className="rounded-full bg-teal-100 px-1.5 py-0.5 text-[10px] font-extrabold text-[#0f766e]">
+                    <span className="rounded-full bg-[#dbe6ff] px-1.5 py-0.5 text-[10px] font-extrabold text-[#0745d9]">
                       {badge}
                     </span>
                   )}
@@ -115,21 +115,21 @@ export function PartnerShell({ application, pendingQuotes, children, onLogout }:
               </p>
               <Link
                 href="/cabs/partner/settings"
-                className="mt-3 inline-flex rounded-md border border-[#0f766e] px-3 py-2 text-xs font-bold text-[#0f766e] transition hover:bg-teal-50"
+                className="mt-3 inline-flex rounded-md border border-[#0745d9] px-3 py-2 text-xs font-bold text-[#0745d9] transition hover:bg-[#eef3ff]"
               >
                 Open settings
               </Link>
             </div>
 
             <div className="flex items-center gap-2.5 border-t border-slate-100 pt-4">
-              <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-teal-100 text-sm font-black text-[#0f766e]">
+              <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-[#dbe6ff] text-sm font-black text-[#0745d9]">
                 {name.slice(0, 1).toUpperCase()}
               </span>
               <span className="min-w-0">
                 <strong className="block truncate text-xs font-extrabold">{name}</strong>
                 <small className="block text-[10px] text-slate-500">{typeLabel}</small>
-                <small className="mt-0.5 flex items-center gap-1 text-[10px] font-bold text-emerald-600">
-                  <span className="inline-block h-1.5 w-1.5 rounded-full bg-emerald-500" />
+                <small className="mt-0.5 flex items-center gap-1 text-[10px] font-bold text-[#0745d9]">
+                  <span className="inline-block h-1.5 w-1.5 rounded-full bg-[#0745d9]" />
                   Verified Partner
                 </small>
               </span>
@@ -138,7 +138,7 @@ export function PartnerShell({ application, pendingQuotes, children, onLogout }:
             <button
               type="button"
               onClick={onLogout}
-              className="flex items-center gap-2 text-xs font-bold text-slate-500 transition hover:text-[#0f766e]"
+              className="flex items-center gap-2 text-xs font-bold text-slate-500 transition hover:text-[#0745d9]"
             >
               <LogOut className="h-4 w-4" />
               Logout
@@ -165,25 +165,25 @@ export function PartnerShell({ application, pendingQuotes, children, onLogout }:
                 </button>
               </div>
 
-              <div className="mx-4 flex items-center gap-3 rounded-2xl bg-teal-50 p-3">
-                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-teal-100 text-sm font-black text-[#0f766e]">{name.slice(0, 1).toUpperCase()}</span>
-                <span className="min-w-0"><strong className="block truncate text-sm font-extrabold">{name}</strong><small className="block text-[11px] text-slate-500">{typeLabel} · <span className="font-bold text-emerald-600">Verified</span></small></span>
+              <div className="mx-4 flex items-center gap-3 rounded-2xl bg-[#eef3ff] p-3">
+                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-[#dbe6ff] text-sm font-black text-[#0745d9]">{name.slice(0, 1).toUpperCase()}</span>
+                <span className="min-w-0"><strong className="block truncate text-sm font-extrabold">{name}</strong><small className="block text-[11px] text-slate-500">{typeLabel} · <span className="font-bold text-[#0745d9]">Verified</span></small></span>
               </div>
 
               <nav className="mt-4 min-h-0 flex-1 space-y-1 overflow-y-auto overscroll-contain px-3 pb-3" aria-label="Partner navigation">
                 {nav.map(({ href, label, icon: Icon, badge }) => {
                   const active = pathname === href || pathname.startsWith(`${href}/`);
                   return (
-                    <Link key={href} href={href} onClick={() => setMobileNavOpen(false)} className={`flex min-h-12 items-center gap-3 rounded-xl px-3 text-sm font-bold transition ${active ? "bg-teal-50 text-[#0f766e]" : "text-slate-600 hover:bg-slate-50"}`}>
+                    <Link key={href} href={href} onClick={() => setMobileNavOpen(false)} className={`flex min-h-12 items-center gap-3 rounded-xl px-3 text-sm font-bold transition ${active ? "bg-[#eef3ff] text-[#0745d9]" : "text-slate-600 hover:bg-slate-50"}`}>
                       <Icon className="h-5 w-5 shrink-0" /><span className="flex-1">{label}</span>
-                      {typeof badge === "number" && badge > 0 && <span className="rounded-full bg-[#0f766e] px-2 py-0.5 text-[10px] font-extrabold text-white">{badge}</span>}
+                      {typeof badge === "number" && badge > 0 && <span className="rounded-full bg-[#0745d9] px-2 py-0.5 text-[10px] font-extrabold text-white">{badge}</span>}
                     </Link>
                   );
                 })}
               </nav>
 
               <div className="shrink-0 border-t border-slate-100 bg-white p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
-                <Link href="/cabs/partner/settings" onClick={() => setMobileNavOpen(false)} className="flex min-h-11 items-center justify-center rounded-xl border border-teal-200 text-sm font-extrabold text-[#0f766e]">Open settings</Link>
+                <Link href="/cabs/partner/settings" onClick={() => setMobileNavOpen(false)} className="flex min-h-11 items-center justify-center rounded-xl border border-[#b8cbf7] text-sm font-extrabold text-[#0745d9]">Open settings</Link>
                 <button type="button" onClick={onLogout} className="mt-3 flex min-h-10 w-full items-center justify-center gap-2 text-sm font-bold text-slate-500"><LogOut className="h-4 w-4" /> Sign out</button>
               </div>
             </aside>
@@ -204,7 +204,7 @@ export function PartnerShell({ application, pendingQuotes, children, onLogout }:
             <div className="flex shrink-0 items-center gap-2 sm:gap-3">
               <Link
                 href="/cabs/partner/quotes"
-                className="relative grid h-10 w-10 place-items-center rounded-full border border-slate-200 text-slate-500 transition hover:border-teal-200 hover:text-[#0f766e]"
+                className="relative grid h-10 w-10 place-items-center rounded-full border border-slate-200 text-slate-500 transition hover:border-[#b8cbf7] hover:text-[#0745d9]"
                 aria-label={`${pendingQuotes} trip requests needing reply`}
               >
                 <Bell className="h-5 w-5" />
@@ -216,7 +216,7 @@ export function PartnerShell({ application, pendingQuotes, children, onLogout }:
               </Link>
               <Link
                 href="/cabs/partner/support"
-                className="hidden items-center gap-1.5 rounded-lg border border-slate-200 px-3 py-2 text-xs font-bold text-slate-600 transition hover:border-teal-200 hover:text-[#0f766e] sm:inline-flex"
+                className="hidden items-center gap-1.5 rounded-lg border border-slate-200 px-3 py-2 text-xs font-bold text-slate-600 transition hover:border-[#b8cbf7] hover:text-[#0745d9] sm:inline-flex"
               >
                 <CircleHelp className="h-3.5 w-3.5" />
                 Help
@@ -228,7 +228,7 @@ export function PartnerShell({ application, pendingQuotes, children, onLogout }:
 
           <footer className="hidden border-t border-slate-200 bg-white px-5 py-3 text-center text-[11px] text-slate-500 sm:px-8 lg:block">
             Need help? Email{" "}
-            <a href="mailto:hello@kbctrip.com" className="font-semibold text-[#0f766e]">
+            <a href="mailto:hello@kbctrip.com" className="font-semibold text-[#0745d9]">
               hello@kbctrip.com
             </a>{" "}
             or open{" "}
@@ -243,8 +243,8 @@ export function PartnerShell({ application, pendingQuotes, children, onLogout }:
               const shortLabel =
                 label === "Trip requests" ? "Requests" : label === "My trips" ? "Trips" : label === "My cars" ? "Cars" : label;
               return (
-                <Link key={href} href={href} className={`relative flex min-h-14 flex-col items-center justify-center gap-1 rounded-xl text-[10px] font-bold ${active ? "text-[#0f766e]" : "text-slate-500"}`}>
-                  <span className={`grid h-7 w-9 place-items-center rounded-lg ${active ? "bg-teal-50" : ""}`}><Icon className="h-4.5 w-4.5" /></span>
+                <Link key={href} href={href} className={`relative flex min-h-14 flex-col items-center justify-center gap-1 rounded-xl text-[10px] font-bold ${active ? "text-[#0745d9]" : "text-slate-500"}`}>
+                  <span className={`grid h-7 w-9 place-items-center rounded-lg ${active ? "bg-[#eef3ff]" : ""}`}><Icon className="h-4.5 w-4.5" /></span>
                   <span>{shortLabel}</span>
                   {typeof badge === "number" && badge > 0 && <span className="absolute right-[22%] top-1 grid h-4 min-w-4 place-items-center rounded-full bg-red-500 px-1 text-[9px] text-white">{badge}</span>}
                 </Link>
@@ -269,12 +269,12 @@ export function PartnerComingSoon({
 }) {
   return (
     <section className="mx-auto max-w-lg rounded-2xl border border-slate-200 bg-white p-8 text-center shadow-sm">
-      <p className="text-xs font-extrabold uppercase tracking-[0.14em] text-[#0f766e]">Coming soon</p>
+      <p className="text-xs font-extrabold uppercase tracking-[0.14em] text-[#0745d9]">Coming soon</p>
       <h2 className="mt-2 text-2xl font-black tracking-tight">{title}</h2>
       <p className="mt-2 text-sm leading-6 text-slate-500">{detail}</p>
       <Link
         href="/cabs/partner/dashboard"
-        className="mt-6 inline-flex rounded-lg bg-[#0f766e] px-4 py-2.5 text-xs font-extrabold text-white"
+        className="mt-6 inline-flex rounded-lg bg-[#0745d9] px-4 py-2.5 text-xs font-extrabold text-white"
       >
         Back to Dashboard
       </Link>

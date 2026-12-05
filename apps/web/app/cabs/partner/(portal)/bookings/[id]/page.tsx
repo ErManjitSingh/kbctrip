@@ -20,7 +20,7 @@ import { buildDriverRows } from "@/lib/partner-drivers";
 function statusTone(status: string) {
   switch (status) {
     case "confirmed":
-      return "bg-emerald-50 text-emerald-700";
+      return "bg-[#eef3ff] text-[#0745d9]";
     case "completed":
       return "bg-sky-50 text-sky-700";
     case "cancelled":
@@ -182,7 +182,7 @@ export default function PartnerBookingDetailPage() {
   if (loading) {
     return (
       <div className="grid min-h-40 place-items-center">
-        <span className="h-7 w-7 animate-spin rounded-full border-4 border-teal-100 border-t-[#0f766e]" />
+        <span className="h-7 w-7 animate-spin rounded-full border-4 border-[#dbe6ff] border-t-[#0745d9]" />
       </div>
     );
   }
@@ -194,7 +194,7 @@ export default function PartnerBookingDetailPage() {
         <button
           type="button"
           onClick={() => router.push("/cabs/partner/bookings")}
-          className="mt-4 text-xs font-extrabold text-[#0f766e]"
+          className="mt-4 text-xs font-extrabold text-[#0745d9]"
         >
           Back to bookings
         </button>
@@ -208,7 +208,7 @@ export default function PartnerBookingDetailPage() {
         <div>
           <Link
             href="/cabs/partner/bookings"
-            className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-500 hover:text-[#0f766e]"
+            className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-500 hover:text-[#0745d9]"
           >
             <ArrowLeft className="h-3.5 w-3.5" /> Bookings
           </Link>
@@ -231,7 +231,7 @@ export default function PartnerBookingDetailPage() {
               type="button"
               disabled={working}
               onClick={() => void markDone()}
-              className="rounded-lg bg-emerald-600 px-3 py-2 text-xs font-extrabold text-white disabled:opacity-50"
+              className="rounded-lg bg-[#0745d9] px-3 py-2 text-xs font-extrabold text-white disabled:opacity-50"
             >
               {working ? "Updating…" : "Mark completed"}
             </button>
@@ -316,7 +316,7 @@ export default function PartnerBookingDetailPage() {
               </div>
               <div className="mt-2 flex items-center justify-between border-t border-slate-200 pt-2 text-sm">
                 <span className="font-extrabold text-[#192131]">Your net</span>
-                <span className="font-black text-[#0f766e]">
+                <span className="font-black text-[#0745d9]">
                   {formatMoney(booking.subtotal_net, booking.currency)}
                 </span>
               </div>
@@ -425,7 +425,7 @@ export default function PartnerBookingDetailPage() {
             type="button"
             disabled={savingDriver || !driverName.trim() || !driverPhone.trim()}
             onClick={() => void saveDriver()}
-            className="mt-3 rounded-lg bg-[#0f766e] px-3 py-2 text-xs font-extrabold text-white disabled:opacity-50"
+            className="mt-3 rounded-lg bg-[#0745d9] px-3 py-2 text-xs font-extrabold text-white disabled:opacity-50"
           >
             {savingDriver ? "Saving…" : "Save driver"}
           </button>

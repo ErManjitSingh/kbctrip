@@ -34,7 +34,7 @@ export default function AppDownloadPage() {
                 <svg viewBox="0 0 40 40" fill="none">
                   <rect width="40" height="40" rx="9" fill="#10243f" />
                   <path fill="#fff" d="M10.5 8h5.4v8.6L24.2 8h5.8L22 18.2 30.6 28.5H24.6L15.9 19.2V28.5h-5.4V8Z" />
-                  <rect x="10.5" y="31.2" width="19" height="2.2" rx="1.1" fill="#2dd4bf" />
+                  <rect x="10.5" y="31.2" width="19" height="2.2" rx="1.1" fill="#9db9ee" />
                 </svg>
               </span>
             </div>
@@ -109,7 +109,7 @@ function AppScene() {
       <svg className="app-person" viewBox="0 0 360 420">
         <ellipse cx="176" cy="392" rx="92" ry="14" fill="#1e3a8a" opacity="0.28" />
         <path d="M118 250c8-46 28-70 58-70s52 24 60 70l18 118H100l18-118Z" fill="#14b8a6" />
-        <path d="M128 268c18 10 34 12 52 8 14-3 28 2 40 12l8 18-96 22-18-28 14-32Z" fill="#0f766e" />
+        <path d="M128 268c18 10 34 12 52 8 14-3 28 2 40 12l8 18-96 22-18-28 14-32Z" fill="#0745d9" />
         <path d="M154 196c-6 22-2 40 8 52 8-16 10-30 8-46 6 2 14 8 16 18 8-20 2-40-10-52-8 8-16 16-22 28Z" fill="#f6c7a8" />
         <circle cx="176" cy="132" r="40" fill="#f6c7a8" />
         <path d="M140 128c2-36 22-58 48-58 20 0 34 12 40 32 6 4 10 14 8 24-8-6-16-8-26-6-4 16-16 28-32 30-16 2-28-6-34-16-6 2-8 0-4-6Z" fill="#1f2937" />

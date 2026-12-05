@@ -57,7 +57,7 @@
 
 .kbc-note-cta {
   flex: none;
-  color: #9ae6d6;
+  color: #9db9ee;
   font-weight: 700;
 }
 
@@ -122,13 +122,13 @@
 }
 
 .kbc-site-nav a:hover {
-  background: rgba(15, 118, 110, 0.08);
-  color: #0f766e;
+  background: rgba(7, 69, 217, 0.08);
+  color: #0745d9;
 }
 
 .kbc-site-nav a.is-active {
-  background: rgba(15, 118, 110, 0.12);
-  color: #0f766e;
+  background: rgba(7, 69, 217, 0.12);
+  color: #0745d9;
 }
 
 .kbc-site-header-actions {
@@ -152,7 +152,7 @@
 
 .kbc-site-header .kbc-app-link:hover,
 .kbc-site-header .kbc-app-link.is-active {
-  color: #0f766e;
+  color: #0745d9;
 }
 
 .kbc-site-header .kbc-tool {
@@ -164,7 +164,7 @@
 }
 
 .kbc-site-header .kbc-tool:hover {
-  color: #0f766e;
+  color: #0745d9;
 }
 
 .kbc-site-header .currency {
@@ -206,7 +206,7 @@
 }
 
 .kbc-site-header .login-button:hover {
-  background: #0f766e;
+  background: #0745d9;
 }
 
 .kbc-site-header .auth-session {
@@ -230,7 +230,7 @@
 
 .kbc-site-header .auth-session a:hover,
 .kbc-site-header .auth-session button:hover {
-  color: #0f766e;
+  color: #0745d9;
 }
 
 .kbc-site-header .auth-avatar {
@@ -245,7 +245,7 @@
   width: 28px;
   height: 28px;
   border-radius: 999px;
-  background: #0f766e;
+  background: #0745d9;
   color: #fff;
   font-size: 12px;
 }

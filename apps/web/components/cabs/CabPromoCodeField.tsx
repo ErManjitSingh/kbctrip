@@ -55,18 +55,18 @@ export function CabPromoCodeField({ className = "", compact = false }: CabPromoC
   if (promo.isApplied) {
     return (
       <div
-        className={`flex items-center justify-between gap-3 rounded-xl border border-emerald-200 bg-emerald-50/70 px-3 py-2.5 ${className}`}
+        className={`flex items-center justify-between gap-3 rounded-xl border border-[#b8cbf7] bg-[#eef3ff]/70 px-3 py-2.5 ${className}`}
       >
         <div className="flex min-w-0 items-center gap-2">
-          <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-emerald-100 text-emerald-700">
+          <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-[#dbe6ff] text-[#0745d9]">
             <Check className="h-4 w-4" />
           </span>
           <div className="min-w-0">
-            <p className="truncate text-xs font-extrabold text-emerald-900">
+            <p className="truncate text-xs font-extrabold text-[#052a8a]">
               {promo.code} applied · {promo.discountPercent}% off
             </p>
             {!compact && (
-              <p className="text-[11px] font-medium text-emerald-800/80">Discount shown in your fare total.</p>
+              <p className="text-[11px] font-medium text-[#0636b0]/80">Discount shown in your fare total.</p>
             )}
           </div>
         </div>
@@ -77,7 +77,7 @@ export function CabPromoCodeField({ className = "", compact = false }: CabPromoC
             setInput("");
             setError("");
           }}
-          className="shrink-0 rounded-lg p-1.5 text-emerald-800/70 transition hover:bg-emerald-100 hover:text-emerald-900"
+          className="shrink-0 rounded-lg p-1.5 text-[#0636b0]/70 transition hover:bg-[#dbe6ff] hover:text-[#052a8a]"
           aria-label="Remove promo code"
         >
           <X className="h-4 w-4" />
@@ -90,7 +90,7 @@ export function CabPromoCodeField({ className = "", compact = false }: CabPromoC
   return (
     <div className={`space-y-2 ${className}`}>
       <label className="flex items-center gap-1.5 text-xs font-extrabold text-[#514954]">
-        <Tag className="h-3.5 w-3.5 text-[#0f766e]" />
+        <Tag className="h-3.5 w-3.5 text-[#0745d9]" />
         Have a promo code?
       </label>
       <div className="flex gap-2">
@@ -102,7 +102,7 @@ export function CabPromoCodeField({ className = "", compact = false }: CabPromoC
           }}
           onKeyDown={onKeyDown}
           placeholder={CAB_WELCOME_PROMO_CODE}
-          className="min-w-0 flex-1 rounded-xl border border-[#eee9e5] px-3 py-2.5 text-sm font-semibold uppercase tracking-wide outline-none focus:border-[#0f766e] focus:ring-4 focus:ring-teal-100"
+          className="min-w-0 flex-1 rounded-xl border border-[#eee9e5] px-3 py-2.5 text-sm font-semibold uppercase tracking-wide outline-none focus:border-[#0745d9] focus:ring-4 focus:ring-[#dbe6ff]"
           autoComplete="off"
           spellCheck={false}
         />

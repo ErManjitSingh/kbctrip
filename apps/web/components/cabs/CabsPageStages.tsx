@@ -52,7 +52,7 @@ export function CabsPageStages() {
       <section className="bg-[#f3f7f5] pb-20 pt-14 sm:pb-24 sm:pt-16" aria-labelledby="cab-how-title">
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6">
           <Reveal>
-            <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#0f766e]">How it works</p>
+            <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#0745d9]">How it works</p>
             <h2 id="cab-how-title" className="mt-4 max-w-xl text-[clamp(36px,4.4vw,60px)] font-bold leading-[0.98] tracking-[-0.045em] text-[#0c1210]">
               Send it once. Pick from the replies.
             </h2>
@@ -67,7 +67,7 @@ export function CabsPageStages() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.7, delay: index * 0.1, ease: EASE }}
               >
-                <span className="text-[12px] font-bold tracking-[0.16em] text-[#0f766e]">{n}</span>
+                <span className="text-[12px] font-bold tracking-[0.16em] text-[#0745d9]">{n}</span>
                 <h3 className="mt-6 text-[26px] font-bold tracking-[-0.03em] text-[#0c1210]">{title}</h3>
                 <p className="mt-3 max-w-xs text-[15px] leading-7 text-[#5c6562]">{body}</p>
               </motion.li>
@@ -87,7 +87,7 @@ export function CabsPageStages() {
         <div className="absolute inset-0 bg-gradient-to-t from-[#070b0a] via-[#070b0a]/55 to-[#070b0a]/10" />
         <div className="relative z-10 mx-auto flex min-h-[78vh] max-w-[1240px] flex-col justify-end px-4 py-14 sm:px-6 sm:py-16">
           <Reveal>
-            <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#9ae8dc]">The cars</p>
+            <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#9db9ee]">The cars</p>
             <h2 id="cab-fleet-title" className="mt-4 max-w-lg text-[clamp(36px,4.4vw,60px)] font-bold leading-[0.98] tracking-[-0.045em] text-white">
               Three replies. One of them is yours.
             </h2>
@@ -101,7 +101,7 @@ export function CabsPageStages() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.08 * index, ease: EASE }}
               >
-                <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#9ae8dc]">{use}</p>
+                <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#9db9ee]">{use}</p>
                 <h3 className="mt-2 text-[28px] font-bold tracking-[-0.03em] text-white">{name}</h3>
                 <p className="mt-2 text-sm leading-6 text-white/70">{note}</p>
               </motion.li>
@@ -113,7 +113,7 @@ export function CabsPageStages() {
       <section className="bg-[#0c1210] text-white">
         <div className="mx-auto grid max-w-[1240px] items-end gap-10 px-4 py-20 sm:px-6 lg:grid-cols-[1.3fr_0.7fr] lg:py-24">
           <Reveal>
-            <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#9ae8dc]">For operators</p>
+            <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#9db9ee]">For operators</p>
             <h2 className="mt-4 max-w-xl text-[clamp(36px,4.4vw,60px)] font-bold leading-[0.98] tracking-[-0.045em]">
               Put your cars in front of trips that are ready to book.
             </h2>
@@ -132,9 +132,9 @@ export function CabsPageStages() {
       <section className="bg-[#f3f7f5] py-20 sm:py-24">
         <div className="mx-auto grid max-w-[1240px] gap-12 px-4 sm:px-6 lg:grid-cols-[0.7fr_1.3fr]">
           <Reveal>
-            <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#0f766e]">Help</p>
+            <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#0745d9]">Help</p>
             <h2 className="mt-4 text-[clamp(32px,3.6vw,48px)] font-bold leading-[1] tracking-[-0.04em] text-[#0c1210]">Before you post.</h2>
-            <a href="mailto:hello@kbctrip.com" className="mt-5 inline-flex text-sm font-semibold text-[#0f766e]">hello@kbctrip.com</a>
+            <a href="mailto:hello@kbctrip.com" className="mt-5 inline-flex text-sm font-semibold text-[#0745d9]">hello@kbctrip.com</a>
           </Reveal>
           <div className="divide-y divide-[#d5e0db] border-y border-[#d5e0db]">
             {[
@@ -145,7 +145,7 @@ export function CabsPageStages() {
               <details key={q} className="group py-5">
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-[16px] font-semibold text-[#0c1210]">
                   <span>{q}</span>
-                  <ChevronRight className="h-4 w-4 shrink-0 text-[#0f766e] transition duration-300 group-open:rotate-90" />
+                  <ChevronRight className="h-4 w-4 shrink-0 text-[#0745d9] transition duration-300 group-open:rotate-90" />
                 </summary>
                 <p className="mt-3 max-w-xl pr-8 text-[15px] leading-7 text-[#5c6562]">{a}</p>
               </details>

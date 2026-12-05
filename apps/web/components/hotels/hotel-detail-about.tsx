@@ -14,8 +14,8 @@ type HotelDetailAboutProps = {
 
 const PHOTO_CATEGORY_COLORS: Record<string, string> = {
   exterior:  "bg-[#e8f4fd] text-[#0636b0]",
-  rooms:     "bg-[#fff3eb] text-[#115e59]",
-  dining:    "bg-[#e8f5e9] text-[#2E7D32]",
+  rooms:     "bg-[#fff3eb] text-[#0636b0]",
+  dining:    "bg-[#e8f5e9] text-[#0636b0]",
   pool:      "bg-[#e3f2fd] text-[#0636b0]",
   spa:       "bg-[#f3e5f5] text-[#6A1B9A]",
   lobby:     "bg-[#fff8e1] text-[#F57F17]",
@@ -52,7 +52,7 @@ export function HotelDetailAbout({ hotel, city, photoCategories, className }: Ho
           </span>
         </div>
         <p className="mt-2 flex items-start gap-1.5 text-[13px] text-[#616161]">
-          <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#0f766e]" strokeWidth={2} aria-hidden />
+          <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#0745d9]" strokeWidth={2} aria-hidden />
           <span>{hotel.address?.trim() || `${city.name}, ${hotel.state}`}</span>
         </p>
 
@@ -63,7 +63,7 @@ export function HotelDetailAbout({ hotel, city, photoCategories, className }: Ho
             <span className="text-[12px] font-semibold text-[#424242]">{hotel.stars}-Star Hotel</span>
           </div>
           <div className="flex items-center gap-1.5 rounded-lg border border-[#eee] bg-[#fafafa] px-3 py-2">
-            <MapPin className="h-3.5 w-3.5 text-[#0f766e]" aria-hidden />
+            <MapPin className="h-3.5 w-3.5 text-[#0745d9]" aria-hidden />
             <span className="text-[12px] font-semibold text-[#424242]">{hotel.area}</span>
           </div>
           <div className="flex items-center gap-1.5 rounded-lg border border-[#eee] bg-[#fafafa] px-3 py-2">
@@ -93,7 +93,7 @@ export function HotelDetailAbout({ hotel, city, photoCategories, className }: Ho
           <button
             type="button"
             onClick={() => setExpanded((v) => !v)}
-            className="mt-2 text-[13px] font-semibold text-[#0f766e] hover:underline"
+            className="mt-2 text-[13px] font-semibold text-[#0745d9] hover:underline"
           >
             {expanded ? "Read less" : "Read more"}
           </button>

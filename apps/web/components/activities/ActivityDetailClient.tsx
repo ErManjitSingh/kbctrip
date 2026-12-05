@@ -35,7 +35,7 @@ export type ActivityDetail = {
 };
 
 const DIFFICULTY_COLORS: Record<string, string> = {
-  easy:     "bg-green-100 text-green-700",
+  easy:     "bg-[#dbe6ff] text-[#0745d9]",
   moderate: "bg-yellow-100 text-yellow-700",
   hard:     "bg-red-100 text-red-700",
 };
@@ -153,7 +153,7 @@ export function ActivityDetailClient({ activity }: { activity: ActivityDetail })
                 <ul className="space-y-2">
                   {activity.included.map((item) => (
                     <li key={item} className="flex items-start gap-2 text-[13px] text-[#616161]">
-                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-green-500" strokeWidth={2.5}/>{item}
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#0745d9]" strokeWidth={2.5}/>{item}
                     </li>
                   ))}
                 </ul>

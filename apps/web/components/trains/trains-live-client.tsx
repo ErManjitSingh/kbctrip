@@ -69,7 +69,7 @@ export function TrainsLiveClient() {
       <div className="grid gap-6 lg:grid-cols-2">
         <form onSubmit={loadBoard} className="rounded-2xl border border-[#e6ebf2] bg-white p-5 shadow-sm">
           <div className="flex items-center gap-2 font-bold text-[#0f294d]">
-            <Activity className="h-5 w-5 text-[#16a34a]" />
+            <Activity className="h-5 w-5 text-[#0745d9]" />
             Live at station
           </div>
           <div className="mt-4 grid gap-3 sm:grid-cols-[1fr_auto_auto]">
@@ -88,7 +88,7 @@ export function TrainsLiveClient() {
               <option value={4}>4h</option>
               <option value={8}>8h</option>
             </select>
-            <button type="submit" disabled={busy} className="rounded-xl bg-[#16a34a] px-4 py-2.5 font-bold text-white disabled:opacity-60">
+            <button type="submit" disabled={busy} className="rounded-xl bg-[#0745d9] px-4 py-2.5 font-bold text-white disabled:opacity-60">
               {busy ? <Loader2 className="mx-auto h-4 w-4 animate-spin" /> : 'Load'}
             </button>
           </div>

@@ -108,7 +108,7 @@ export function ForgotPasswordClient() {
   if (step === "done") {
     return (
       <div className="space-y-4 text-center">
-        <p className="text-sm font-medium text-emerald-700">{info}</p>
+        <p className="text-sm font-medium text-[#0745d9]">{info}</p>
         <Button
           type="button"
           onClick={() => router.push("/login")}
@@ -183,7 +183,7 @@ export function ForgotPasswordClient() {
               />
             </div>
           )}
-          {info ? <p className="text-[12px] font-medium text-emerald-700">{info}</p> : null}
+          {info ? <p className="text-[12px] font-medium text-[#0745d9]">{info}</p> : null}
           {error ? <p className="text-[12px] font-medium text-red-600">{error}</p> : null}
           <Button
             type="submit"
@@ -218,7 +218,7 @@ export function ForgotPasswordClient() {
           >
             Change {channel === "phone" ? "number" : "email"}
           </button>
-          {info ? <p className="text-[12px] font-medium text-emerald-700">{info}</p> : null}
+          {info ? <p className="text-[12px] font-medium text-[#0745d9]">{info}</p> : null}
           {error ? <p className="text-[12px] font-medium text-red-600">{error}</p> : null}
           <Button
             type="submit"
@@ -254,7 +254,7 @@ export function ForgotPasswordClient() {
               placeholder="Repeat password"
             />
           </div>
-          {info ? <p className="text-[12px] font-medium text-emerald-700">{info}</p> : null}
+          {info ? <p className="text-[12px] font-medium text-[#0745d9]">{info}</p> : null}
           {error ? <p className="text-[12px] font-medium text-red-600">{error}</p> : null}
           <Button
             type="submit"

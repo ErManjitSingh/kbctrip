@@ -48,7 +48,7 @@ export function ResetPasswordClient() {
   if (done) {
     return (
       <div className="space-y-4 text-center">
-        <p className="text-sm font-medium text-emerald-700">Password updated successfully.</p>
+        <p className="text-sm font-medium text-[#0745d9]">Password updated successfully.</p>
         <Button
           type="button"
           onClick={() => router.push("/login")}

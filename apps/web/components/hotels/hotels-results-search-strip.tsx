@@ -376,7 +376,7 @@ export function HotelsResultsSearchStrip({
                 type="submit"
                 disabled={searching}
                 aria-label={searching ? "Searching" : "Search hotels"}
-                className="flex h-12 w-full shrink-0 items-center justify-center rounded-xl bg-primary px-4 text-sm font-bold tracking-wide text-white shadow-[0_4px_16px_-4px_rgba(15,118,110,0.5)] transition hover:bg-primary/90 disabled:cursor-wait disabled:opacity-80 sm:h-[60px] sm:w-[60px] sm:rounded-2xl sm:px-0"
+                className="flex h-12 w-full shrink-0 items-center justify-center rounded-xl bg-primary px-4 text-sm font-bold tracking-wide text-white shadow-[0_4px_16px_-4px_rgba(7, 69, 217,0.5)] transition hover:bg-primary/90 disabled:cursor-wait disabled:opacity-80 sm:h-[60px] sm:w-[60px] sm:rounded-2xl sm:px-0"
               >
                 <ArrowRight className="h-5 w-5" strokeWidth={2.5} aria-hidden />
                 <span className="sr-only">{searching ? "Searching" : "Search hotels"}</span>
