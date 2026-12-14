@@ -9,6 +9,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { MarketingTracking } from "@/components/marketing/MarketingTracking";
 import { HERO_SLIDES, SITE } from "@/lib/constants";
 import { ButtonShine } from "@/components/ButtonShine";
+import { FestiveTheme } from "@/components/FestiveTheme";
 import "./kbc-tokens.css";
 import "./globals.css";
 
@@ -139,6 +140,7 @@ export default function RootLayout({
         <JsonLd />
         <AppProviders>
           <TopBanner />
+          <FestiveTheme />
           <KbcSiteHeader />
           {children}
           <RightFloatingRail />

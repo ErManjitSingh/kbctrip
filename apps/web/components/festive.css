@@ -1,0 +1,76 @@
+.festive-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px 14px;
+  padding: 8px 12px;
+  color: #fff;
+  font-size: 13px;
+  text-align: center;
+}
+.festive-strip p { margin: 0; }
+.festive-strip strong { font-weight: 800; }
+.festive-strip a {
+  border-radius: 999px;
+  background: #ffd45c;
+  color: #2b1a00;
+  font-weight: 800;
+  padding: 3px 12px;
+}
+.festive-christmas .festive-strip { background: linear-gradient(90deg, #0d5c3a, #b3202e 50%, #0d5c3a); }
+.festive-newyear .festive-strip { background: linear-gradient(90deg, #0b1650, #3a1f7a 50%, #0b1650); }
+
+.festive-lights {
+  display: flex;
+  justify-content: space-between;
+  height: 14px;
+  overflow: hidden;
+  border-top: 2px solid #1f3a2e;
+  background: #fff;
+}
+.festive-lights i {
+  flex: none;
+  width: 7px;
+  height: 11px;
+  border-radius: 40% 40% 50% 50%;
+  background: #e5303d;
+  box-shadow: 0 0 8px currentColor;
+  color: #e5303d;
+  animation: festive-blink 1.8s ease-in-out infinite;
+}
+.festive-lights i:nth-child(4n + 2) { background: #ffb400; color: #ffb400; animation-delay: 0.45s; }
+.festive-lights i:nth-child(4n + 3) { background: #17a05d; color: #17a05d; animation-delay: 0.9s; }
+.festive-lights i:nth-child(4n) { background: #0745d9; color: #0745d9; animation-delay: 1.35s; }
+
+/* Decoration only: never blocks clicks. */
+.festive-fall { position: fixed; inset: 0; z-index: 60; overflow: hidden; pointer-events: none; }
+.festive-fall i {
+  position: absolute;
+  top: -12px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 4px #5b8def;
+  opacity: 0.85;
+  animation: festive-drop linear infinite;
+}
+.festive-newyear .festive-fall i { border-radius: 2px; background: #ffc93c; box-shadow: none; }
+.festive-newyear .festive-fall i:nth-child(3n) { background: #ff5c8a; }
+.festive-newyear .festive-fall i:nth-child(3n + 1) { background: #4f8cff; }
+
+@keyframes festive-drop {
+  to { transform: translate3d(30px, 105vh, 0) rotate(340deg); }
+}
+@keyframes festive-blink {
+  50% { opacity: 0.35; box-shadow: none; }
+}
+
+@media (max-width: 640px) {
+  .festive-strip { font-size: 12px; }
+  .festive-sub { display: none; }
+  .festive-fall i:nth-child(n + 13) { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .festive-fall { display: none; }
+  .festive-lights i { animation: none; }
+}
