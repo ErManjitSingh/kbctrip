@@ -12,6 +12,7 @@ import {
 import { HomePackagesSection, HomeStaysSection } from '@/components/home/home-catalog-sections';
 import { HomeBoardSlider } from '@/components/home/HomeBoardSlider';
 import { MobileTripHome } from '@/components/home/MobileTripHome';
+import { FestiveScene } from '@/components/FestiveScene';
 import './kbc-home.css';
 import './home-redesign.css';
 
@@ -40,6 +41,7 @@ export default function HomePage() {
             fill
             sizes="100vw"
           />
+          <FestiveScene variant="banner" />
           <p className="trip-kicker">Explore the world</p>
           <h1>
             <span className="trip-h1-desk">Book everything. Travel everywhere.</span>

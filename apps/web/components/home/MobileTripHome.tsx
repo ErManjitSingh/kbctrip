@@ -14,6 +14,7 @@ import {
   Tag,
   TrainFront,
 } from 'lucide-react';
+import { FestiveScene } from '@/components/FestiveScene';
 
 const SERVICES = [
   { label: 'Hotels', href: '/hotels', Icon: BedDouble, soft: false },
@@ -71,6 +72,8 @@ export function MobileTripHome() {
         </span>
         <span className="mtrip-app-btn">Download</span>
       </Link>
+
+      <FestiveScene variant="card" />
 
       <nav className="mtrip-grid" aria-label="Travel services">
         {SERVICES.map((service) => (
