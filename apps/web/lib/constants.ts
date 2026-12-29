@@ -32,9 +32,9 @@ export const SITE = {
   name: "KBC Trip",
   tagline: "Book everything. Travel everywhere.",
   url: resolveSiteUrl(),
-  phone: "+91 98100 23449",
+  phone: "+91 93100 23449",
   /** For `https://wa.me/{digits}` — India country code + 10-digit mobile, no plus. */
-  whatsappPhoneDigits: "919810023449",
+  whatsappPhoneDigits: "919310023449",
   email: "hello@kbctrip.com",
   /** Office address shown in footer, schema.org, and contact blocks. */
   address: "New Delhi, Delhi",
